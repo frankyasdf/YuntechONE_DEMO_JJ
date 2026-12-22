@@ -1,0 +1,23 @@
+[
+  {
+    "branch": "control",
+    "prompt": "請開啟天窗",
+    "path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/three_branch_20261105/control.wav",
+    "audio_s": 1.344,
+    "sha256": "31afd7c42028ede885aaaf214bf38472d74f1803a049c3b24d3865b291e5e788"
+  },
+  {
+    "branch": "repair",
+    "prompt": "電動車無法充電，要怎麼檢查",
+    "path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/three_branch_20261105/repair_retry/repair.wav",
+    "audio_s": 2.656,
+    "sha256": "5ede9defd8721eb2b0f4da3f26c902367e0847e2a77d2fe0b2566bd889152288"
+  },
+  {
+    "branch": "conversation",
+    "prompt": "你好，請介紹一下你自己",
+    "path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/three_branch_20261105/conversation.wav",
+    "audio_s": 2.064,
+    "sha256": "932014335bcde44e9ae3af1ff0fa292df05715eb865613df2481e76ed915a935"
+  }
+]

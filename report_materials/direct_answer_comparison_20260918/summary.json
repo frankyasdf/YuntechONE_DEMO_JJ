@@ -1,0 +1,69 @@
+{
+  "two_stage": {
+    "mean_ms": 4916.1,
+    "median_ms": 4827.5,
+    "min_ms": 4800.6,
+    "max_ms": 5120.2,
+    "answer_tokens": [
+      64,
+      64,
+      64
+    ],
+    "mean_stages_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1397.9,
+      "Projector": 25.266666666666666,
+      "GGUF model load": 1995.6666666666667,
+      "GGUF speech prefill": 447.96666666666664,
+      "GGUF transcript decode": 317.6666666666667,
+      "Qwen text LLM": 2727.3333333333335,
+      "Warm transcript total": 2188.8,
+      "Warm full pipeline total": 4916.1,
+      "One-shot total": 10382.666666666666
+    }
+  },
+  "direct": {
+    "mean_ms": 3808.1666666666665,
+    "median_ms": 4336.5,
+    "min_ms": 2594.0,
+    "max_ms": 4494.0,
+    "answer_tokens": [
+      64,
+      64,
+      15
+    ],
+    "mean_stages_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1367.5333333333333,
+      "Projector": 23.866666666666667,
+      "GGUF model load": 1977.3333333333333,
+      "Text prefix decode": 291.43333333333334,
+      "GGUF speech prefill": 188.16666666666666,
+      "Text suffix decode": 36.06666666666667,
+      "Answer generation": 1901.1333333333334,
+      "Warm single-pass total": 3808.1666666666665,
+      "One-shot total": 10128.666666666666
+    }
+  },
+  "direct_reduction_percent": 22.536834753836043,
+  "speedup": 1.2909361460020135,
+  "conditions": {
+    "audio": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+    "system_prompt": "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+    "max_answer_tokens": 64,
+    "repetitions": 3,
+    "method": "Existing CLI programs; separate process/model loads per run, alternating order; reported Warm component sums exclude model loading, not resident-model warmed latency. Each script retains its own chat-template behavior."
+  },
+  "matched_64_token_pairs": {
+    "repeats": [
+      1,
+      2
+    ],
+    "two_stage_mean_ms": 4960.4,
+    "direct_mean_ms": 4415.25,
+    "reduction_percent": 10.990041125715667,
+    "speedup": 1.1234697921974972,
+    "note": "Post-hoc descriptive subset of equal output length; not an unbiased estimate of overall speed or reliability. All three trials must be reported."
+  },
+  "quality_observation": "Two-stage transcripts: all three 溫度過高怎麼辦？. Direct runs 1–2 quote the request; run 3 emits a generic greeting and ends after 15 tokens. Do not interpret the all-run 22.5% latency reduction as an equal-quality speedup."
+}

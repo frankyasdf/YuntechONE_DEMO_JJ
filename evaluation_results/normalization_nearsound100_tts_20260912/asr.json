@@ -1,0 +1,6602 @@
+[
+  {
+    "id": "P01_clean",
+    "pair_id": "P01",
+    "group": "clean",
+    "reference": "幫我打開車窗。",
+    "intended_reference": "幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P01_clean.wav",
+    "audio_sha256": "52ad656a18f4e18741cb32173be61b8e39779a0ba508f995f1c875ff40d17ff7",
+    "sample_rate": 16000,
+    "frames": 23808,
+    "seconds_audio": 1.488,
+    "peak": 0.404052734375,
+    "rms": 0.07567423605322458,
+    "tts_seconds": 0.9629161960911006,
+    "whisper_seconds": 5.285661992966197,
+    "whisper_text": "幫我打開車窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開車窗",
+        "start": 0.0,
+        "end": 1.5
+      }
+    ]
+  },
+  {
+    "id": "P01_near_sound",
+    "pair_id": "P01",
+    "group": "near_sound",
+    "reference": "幫我打開車匡。",
+    "intended_reference": "幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P01_near_sound.wav",
+    "audio_sha256": "11ddfe0ffb552aa84ec6fb7f1722b6c38b044f81c668b0ac583bcee426df1152",
+    "sample_rate": 16000,
+    "frames": 23808,
+    "seconds_audio": 1.488,
+    "peak": 0.654388427734375,
+    "rms": 0.09655031210785403,
+    "tts_seconds": 0.6145166630158201,
+    "whisper_seconds": 2.4187072950880975,
+    "whisper_text": "幫我打開車框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開車框",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P02_near_sound",
+    "pair_id": "P02",
+    "group": "near_sound",
+    "reference": "請幫我打開車匡。",
+    "intended_reference": "請幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P02_near_sound.wav",
+    "audio_sha256": "fb56a815f243250fd2bed0fa7f7323ddb8121473b4b741ac5a99ce366df81457",
+    "sample_rate": 16000,
+    "frames": 28672,
+    "seconds_audio": 1.792,
+    "peak": 0.517608642578125,
+    "rms": 0.08291724381914371,
+    "tts_seconds": 0.6521084519336,
+    "whisper_seconds": 2.505391265032813,
+    "whisper_text": "请帮我打开车筐",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开车筐",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P02_clean",
+    "pair_id": "P02",
+    "group": "clean",
+    "reference": "請幫我打開車窗。",
+    "intended_reference": "請幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P02_clean.wav",
+    "audio_sha256": "d49aaf81671ac0b0c8b464ed8542539c44ac41357521b734f61fd8d786619752",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.4569091796875,
+    "rms": 0.0807599577791825,
+    "tts_seconds": 0.6636532919947058,
+    "whisper_seconds": 2.4364486649865285,
+    "whisper_text": "请帮我打开车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P03_clean",
+    "pair_id": "P03",
+    "group": "clean",
+    "reference": "麻煩你打開車窗。",
+    "intended_reference": "麻煩你打開車窗。",
+    "intent_index": 1,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P03_clean.wav",
+    "audio_sha256": "6c2f5ee0a6069e722931343a7dce3fa152eb0787b7f97a426542c2a07807f58d",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.441864013671875,
+    "rms": 0.07444462406364068,
+    "tts_seconds": 0.6076016830047593,
+    "whisper_seconds": 2.4685161070665345,
+    "whisper_text": "麻烦你打开车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开车窗",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P03_near_sound",
+    "pair_id": "P03",
+    "group": "near_sound",
+    "reference": "麻煩你打開車匡。",
+    "intended_reference": "麻煩你打開車窗。",
+    "intent_index": 1,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P03_near_sound.wav",
+    "audio_sha256": "01d61c232e7509aef7ff895cd43ce453cb764dc86ac6030f8d9d790531c5cb2f",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.419036865234375,
+    "rms": 0.07324118672871809,
+    "tts_seconds": 0.5974841159768403,
+    "whisper_seconds": 2.471509409020655,
+    "whisper_text": "麻烦你打开车筐",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开车筐",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P04_near_sound",
+    "pair_id": "P04",
+    "group": "near_sound",
+    "reference": "現在幫我打開車匡。",
+    "intended_reference": "現在幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P04_near_sound.wav",
+    "audio_sha256": "a80d6ec58c459c348a68fb95711719dc53734510f7a020d3e0b764ebb2f236c4",
+    "sample_rate": 16000,
+    "frames": 30720,
+    "seconds_audio": 1.92,
+    "peak": 0.496063232421875,
+    "rms": 0.0854702211446605,
+    "tts_seconds": 0.6271458229748532,
+    "whisper_seconds": 2.424489671946503,
+    "whisper_text": "现在帮我打开车筐",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开车筐",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P04_clean",
+    "pair_id": "P04",
+    "group": "clean",
+    "reference": "現在幫我打開車窗。",
+    "intended_reference": "現在幫我打開車窗。",
+    "intent_index": 1,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P04_clean.wav",
+    "audio_sha256": "86bef892b84578029885fa21022a3c7e64347c5ae4c575f218a8db264e884919",
+    "sample_rate": 16000,
+    "frames": 30720,
+    "seconds_audio": 1.92,
+    "peak": 0.535736083984375,
+    "rms": 0.08029824265798002,
+    "tts_seconds": 0.6335869029862806,
+    "whisper_seconds": 2.447675228002481,
+    "whisper_text": "现在帮我打开车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P05_clean",
+    "pair_id": "P05",
+    "group": "clean",
+    "reference": "請把車窗打開。",
+    "intended_reference": "請把車窗打開。",
+    "intent_index": 1,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P05_clean.wav",
+    "audio_sha256": "5061a2840ec4c9a9e985e81cbd39943aa30fdc0bc13b5638843f1389d555f504",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.5655517578125,
+    "rms": 0.07852283549873539,
+    "tts_seconds": 0.6583427099976689,
+    "whisper_seconds": 2.422306922962889,
+    "whisper_text": "请把车窗打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把车窗打开",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P05_near_sound",
+    "pair_id": "P05",
+    "group": "near_sound",
+    "reference": "請把車匡打開。",
+    "intended_reference": "請把車窗打開。",
+    "intent_index": 1,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P05_near_sound.wav",
+    "audio_sha256": "4767b9c7523575033da7b9603ebfc03c51246060c1f3c701efa79cf0f649895a",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.556488037109375,
+    "rms": 0.07822116519769703,
+    "tts_seconds": 0.6643052789149806,
+    "whisper_seconds": 2.4130206130212173,
+    "whisper_text": "请把车筐打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把车筐打开",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P06_near_sound",
+    "pair_id": "P06",
+    "group": "near_sound",
+    "reference": "幫我關閉車匡。",
+    "intended_reference": "幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P06_near_sound.wav",
+    "audio_sha256": "d415d57ca9e2450fe695eba1a5f60965febab5150e907ce811ae12b66edd46ea",
+    "sample_rate": 16000,
+    "frames": 23552,
+    "seconds_audio": 1.472,
+    "peak": 0.645355224609375,
+    "rms": 0.10395124083743398,
+    "tts_seconds": 0.583441796945408,
+    "whisper_seconds": 2.4371835089987144,
+    "whisper_text": "幫我關閉車框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉車框",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P06_clean",
+    "pair_id": "P06",
+    "group": "clean",
+    "reference": "幫我關閉車窗。",
+    "intended_reference": "幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P06_clean.wav",
+    "audio_sha256": "ea41df39cbbee401e7e3c2cd8ee8465d7cef614ac7320284a36520932d83c2e8",
+    "sample_rate": 16000,
+    "frames": 24064,
+    "seconds_audio": 1.504,
+    "peak": 0.546875,
+    "rms": 0.10122977319192529,
+    "tts_seconds": 0.5832252789987251,
+    "whisper_seconds": 2.3435011960100383,
+    "whisper_text": "幫我關閉車窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉車窗",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P07_clean",
+    "pair_id": "P07",
+    "group": "clean",
+    "reference": "請幫我關閉車窗。",
+    "intended_reference": "請幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P07_clean.wav",
+    "audio_sha256": "a9cdd575b55759e2361cff64b0d2a3b7a35445d1f202ddc78ff575c6dfbe4454",
+    "sample_rate": 16000,
+    "frames": 28160,
+    "seconds_audio": 1.76,
+    "peak": 0.467987060546875,
+    "rms": 0.07561717054579582,
+    "tts_seconds": 0.636640460928902,
+    "whisper_seconds": 2.497848724015057,
+    "whisper_text": "请帮我关闭车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭车窗",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P07_near_sound",
+    "pair_id": "P07",
+    "group": "near_sound",
+    "reference": "請幫我關閉車匡。",
+    "intended_reference": "請幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P07_near_sound.wav",
+    "audio_sha256": "b977a9be9b222c9889c9ffbfa8ce4b2e3458696a079931e54336bf9ae2690d3c",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.596954345703125,
+    "rms": 0.08552556866470393,
+    "tts_seconds": 0.6351085139904171,
+    "whisper_seconds": 2.490745706949383,
+    "whisper_text": "请帮我关闭车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭车框",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P08_near_sound",
+    "pair_id": "P08",
+    "group": "near_sound",
+    "reference": "麻煩你關閉車匡。",
+    "intended_reference": "麻煩你關閉車窗。",
+    "intent_index": 2,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P08_near_sound.wav",
+    "audio_sha256": "dd4dab43528ffb6f1b2a1fead2d5830b3204bb91d60abc61123ce65ae13b3f79",
+    "sample_rate": 16000,
+    "frames": 27392,
+    "seconds_audio": 1.712,
+    "peak": 0.47186279296875,
+    "rms": 0.08227629295377481,
+    "tts_seconds": 0.6002586269751191,
+    "whisper_seconds": 2.4651484040077776,
+    "whisper_text": "麻烦你关闭车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭车框",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P08_clean",
+    "pair_id": "P08",
+    "group": "clean",
+    "reference": "麻煩你關閉車窗。",
+    "intended_reference": "麻煩你關閉車窗。",
+    "intent_index": 2,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P08_clean.wav",
+    "audio_sha256": "735262df009c5b35aa362580537b07a928a853b9c4a69aba103eb14fe4b69d51",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.50421142578125,
+    "rms": 0.07659412718240576,
+    "tts_seconds": 0.6026951130479574,
+    "whisper_seconds": 2.4859857979463413,
+    "whisper_text": "麻烦你关闭车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭车窗",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P09_clean",
+    "pair_id": "P09",
+    "group": "clean",
+    "reference": "現在幫我關閉車窗。",
+    "intended_reference": "現在幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P09_clean.wav",
+    "audio_sha256": "6e5c0db604594fabd9ad3fef72523ebc92b0221034f9b903eae60fd02197e517",
+    "sample_rate": 16000,
+    "frames": 32000,
+    "seconds_audio": 2.0,
+    "peak": 0.57012939453125,
+    "rms": 0.08744782705662268,
+    "tts_seconds": 0.643418509978801,
+    "whisper_seconds": 2.50170301401522,
+    "whisper_text": "现在帮我关闭车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P09_near_sound",
+    "pair_id": "P09",
+    "group": "near_sound",
+    "reference": "現在幫我關閉車匡。",
+    "intended_reference": "現在幫我關閉車窗。",
+    "intent_index": 2,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P09_near_sound.wav",
+    "audio_sha256": "aa8d6fe344098e7904fca5512cfd601ebf3b2bf6e0db8b2ee485966a0ed4ed2a",
+    "sample_rate": 16000,
+    "frames": 31232,
+    "seconds_audio": 1.952,
+    "peak": 0.537139892578125,
+    "rms": 0.0961287495390471,
+    "tts_seconds": 0.6398996580392122,
+    "whisper_seconds": 2.4936016959836707,
+    "whisper_text": "现在帮我关闭车筐",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭车筐",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P10_near_sound",
+    "pair_id": "P10",
+    "group": "near_sound",
+    "reference": "請把車匡關閉。",
+    "intended_reference": "請把車窗關閉。",
+    "intent_index": 2,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P10_near_sound.wav",
+    "audio_sha256": "edd258d46d81e98875c0de870d7ebb88f3bff41eebacfd8f5f4e3fe7a6d2541a",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.586151123046875,
+    "rms": 0.0771963535647118,
+    "tts_seconds": 0.6925825629150495,
+    "whisper_seconds": 2.4174816750455648,
+    "whisper_text": "請把車框關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把車框關閉",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P10_clean",
+    "pair_id": "P10",
+    "group": "clean",
+    "reference": "請把車窗關閉。",
+    "intended_reference": "請把車窗關閉。",
+    "intent_index": 2,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P10_clean.wav",
+    "audio_sha256": "91e4f9fa40116b497b84138e37964c08160836a5246bc5af4922ede8190dd28e",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.43115234375,
+    "rms": 0.07701898928064041,
+    "tts_seconds": 0.6854201840469614,
+    "whisper_seconds": 2.434658356010914,
+    "whisper_text": "请把车窗关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把车窗关闭",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P11_clean",
+    "pair_id": "P11",
+    "group": "clean",
+    "reference": "幫我打開左邊車窗。",
+    "intended_reference": "幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P11_clean.wav",
+    "audio_sha256": "2d6fc6b5d4b1a4106c5a7fcf5653a214537b3211f52fea91f7946fb1228bb2fd",
+    "sample_rate": 16000,
+    "frames": 30720,
+    "seconds_audio": 1.92,
+    "peak": 0.538482666015625,
+    "rms": 0.0873379013701894,
+    "tts_seconds": 0.6547563690692186,
+    "whisper_seconds": 2.442212171969004,
+    "whisper_text": "幫我打開左邊車窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開左邊車窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P11_near_sound",
+    "pair_id": "P11",
+    "group": "near_sound",
+    "reference": "幫我打開左邊車匡。",
+    "intended_reference": "幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P11_near_sound.wav",
+    "audio_sha256": "7b8d8e827984e02440ca81927577bb906561b109d683c8c63448ae685cf19941",
+    "sample_rate": 16000,
+    "frames": 30976,
+    "seconds_audio": 1.936,
+    "peak": 0.629150390625,
+    "rms": 0.0886334484692839,
+    "tts_seconds": 0.6540767969563603,
+    "whisper_seconds": 2.4508095369674265,
+    "whisper_text": "按我打開左邊側框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "按我打開左邊側框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P12_near_sound",
+    "pair_id": "P12",
+    "group": "near_sound",
+    "reference": "請幫我打開左邊車匡。",
+    "intended_reference": "請幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P12_near_sound.wav",
+    "audio_sha256": "54c3f60c0fd62ea1bc91ea6a2e8882f12ce1b16a6975775cc8f4be7e5044350b",
+    "sample_rate": 16000,
+    "frames": 35840,
+    "seconds_audio": 2.24,
+    "peak": 0.446014404296875,
+    "rms": 0.07850455152189101,
+    "tts_seconds": 0.7108462189789861,
+    "whisper_seconds": 2.481408104998991,
+    "whisper_text": "请帮我打开左边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开左边车框",
+        "start": 0.0,
+        "end": 2.3
+      }
+    ]
+  },
+  {
+    "id": "P12_clean",
+    "pair_id": "P12",
+    "group": "clean",
+    "reference": "請幫我打開左邊車窗。",
+    "intended_reference": "請幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P12_clean.wav",
+    "audio_sha256": "439249333eaf563bd5fa02f526af2915f5a60fd2edc0d1f6fc0e2e9e1bd193a8",
+    "sample_rate": 16000,
+    "frames": 35584,
+    "seconds_audio": 2.224,
+    "peak": 0.435638427734375,
+    "rms": 0.07805668965024337,
+    "tts_seconds": 0.7093331520445645,
+    "whisper_seconds": 2.4696416270453483,
+    "whisper_text": "请帮我打开左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开左边车窗",
+        "start": 0.0,
+        "end": 2.24
+      }
+    ]
+  },
+  {
+    "id": "P13_clean",
+    "pair_id": "P13",
+    "group": "clean",
+    "reference": "麻煩你打開左邊車窗。",
+    "intended_reference": "麻煩你打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P13_clean.wav",
+    "audio_sha256": "0186c3aeb1328298265bc16d9492c045364768f4f4fbb7cb2010f8901e77d4b4",
+    "sample_rate": 16000,
+    "frames": 32768,
+    "seconds_audio": 2.048,
+    "peak": 0.482147216796875,
+    "rms": 0.07439773171137681,
+    "tts_seconds": 0.6372474239906296,
+    "whisper_seconds": 2.5391407900024205,
+    "whisper_text": "麻烦你打开左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开左边车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P13_near_sound",
+    "pair_id": "P13",
+    "group": "near_sound",
+    "reference": "麻煩你打開左邊車匡。",
+    "intended_reference": "麻煩你打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P13_near_sound.wav",
+    "audio_sha256": "c7a0a54ed34796fcd871d384f4a2773f48ea892ce24e4516a03c64521baac422",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.49127197265625,
+    "rms": 0.08503383969341351,
+    "tts_seconds": 0.6618611469166353,
+    "whisper_seconds": 2.5208313739858568,
+    "whisper_text": "麻烦你打开左边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开左边车框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P14_near_sound",
+    "pair_id": "P14",
+    "group": "near_sound",
+    "reference": "現在幫我打開左邊車匡。",
+    "intended_reference": "現在幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P14_near_sound.wav",
+    "audio_sha256": "8c6231306f3bb46811fb3c1b442847be2f79d31bc7e26f95006a33ae0eab801c",
+    "sample_rate": 16000,
+    "frames": 37376,
+    "seconds_audio": 2.336,
+    "peak": 0.503326416015625,
+    "rms": 0.08719995364315995,
+    "tts_seconds": 0.6972562010632828,
+    "whisper_seconds": 2.531874696025625,
+    "whisper_text": "现在帮我打开左边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开左边车框",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P14_clean",
+    "pair_id": "P14",
+    "group": "clean",
+    "reference": "現在幫我打開左邊車窗。",
+    "intended_reference": "現在幫我打開左邊車窗。",
+    "intent_index": 3,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P14_clean.wav",
+    "audio_sha256": "629b09e346731a4933b5f894c26cfe7a67dc6e29421c88ba54da724d6460c5c1",
+    "sample_rate": 16000,
+    "frames": 37632,
+    "seconds_audio": 2.352,
+    "peak": 0.453857421875,
+    "rms": 0.0843850439315527,
+    "tts_seconds": 0.6892663741018623,
+    "whisper_seconds": 2.5698623380158097,
+    "whisper_text": "现在帮我打开左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开左边车窗",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P15_clean",
+    "pair_id": "P15",
+    "group": "clean",
+    "reference": "請把左邊車窗打開。",
+    "intended_reference": "請把左邊車窗打開。",
+    "intent_index": 3,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P15_clean.wav",
+    "audio_sha256": "0ac25e1fd7715d58aed783db228489909f5b67c87a17d22841a9492d3b21f3db",
+    "sample_rate": 16000,
+    "frames": 33536,
+    "seconds_audio": 2.096,
+    "peak": 0.5283203125,
+    "rms": 0.07838593827719847,
+    "tts_seconds": 0.7294710049172863,
+    "whisper_seconds": 2.4782217800384387,
+    "whisper_text": "请把左边车窗打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把左边车窗打开",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P15_near_sound",
+    "pair_id": "P15",
+    "group": "near_sound",
+    "reference": "請把左邊車匡打開。",
+    "intended_reference": "請把左邊車窗打開。",
+    "intent_index": 3,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P15_near_sound.wav",
+    "audio_sha256": "bb94800d32066c702a60b25a3a71134851d911cecd57e77d145cefd98a4ccb71",
+    "sample_rate": 16000,
+    "frames": 33280,
+    "seconds_audio": 2.08,
+    "peak": 0.464996337890625,
+    "rms": 0.07912234682966061,
+    "tts_seconds": 0.7355035289656371,
+    "whisper_seconds": 2.4686755560105667,
+    "whisper_text": "请把左边车框打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把左边车框打开",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P16_near_sound",
+    "pair_id": "P16",
+    "group": "near_sound",
+    "reference": "幫我關閉左邊車匡。",
+    "intended_reference": "幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P16_near_sound.wav",
+    "audio_sha256": "7e374e166ae6c943a34f0b81870aad3828d15ffffebf00b549939dc3084f5bfb",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.638702392578125,
+    "rms": 0.09537755886657956,
+    "tts_seconds": 0.6303885410306975,
+    "whisper_seconds": 2.4884147440316156,
+    "whisper_text": "幫我關閉左邊車框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉左邊車框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P16_clean",
+    "pair_id": "P16",
+    "group": "clean",
+    "reference": "幫我關閉左邊車窗。",
+    "intended_reference": "幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P16_clean.wav",
+    "audio_sha256": "8c5fabba4fce1146251ffb77add10b6d0d64b7fa4de061c16d2e204950e3c1dc",
+    "sample_rate": 16000,
+    "frames": 30976,
+    "seconds_audio": 1.936,
+    "peak": 0.5447998046875,
+    "rms": 0.07478924348150372,
+    "tts_seconds": 0.6385403888998553,
+    "whisper_seconds": 2.473666036967188,
+    "whisper_text": "幫我關閉左邊車窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉左邊車窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P17_clean",
+    "pair_id": "P17",
+    "group": "clean",
+    "reference": "請幫我關閉左邊車窗。",
+    "intended_reference": "請幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P17_clean.wav",
+    "audio_sha256": "924ebebf07e6507f5254d35318bb0eaa68432aad4b9d27b862beb617fac18580",
+    "sample_rate": 16000,
+    "frames": 35328,
+    "seconds_audio": 2.208,
+    "peak": 0.483489990234375,
+    "rms": 0.07513258036373922,
+    "tts_seconds": 0.7338380420114845,
+    "whisper_seconds": 2.5620671769138426,
+    "whisper_text": "请帮我关闭左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭左边车窗",
+        "start": 0.0,
+        "end": 2.3
+      }
+    ]
+  },
+  {
+    "id": "P17_near_sound",
+    "pair_id": "P17",
+    "group": "near_sound",
+    "reference": "請幫我關閉左邊車匡。",
+    "intended_reference": "請幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P17_near_sound.wav",
+    "audio_sha256": "9e100623cec72916aeab8efefb102560aad9999ec9bab7337a0bc1591b2bb446",
+    "sample_rate": 16000,
+    "frames": 35584,
+    "seconds_audio": 2.224,
+    "peak": 0.496124267578125,
+    "rms": 0.0909448573956995,
+    "tts_seconds": 0.7111693009501323,
+    "whisper_seconds": 2.5173114399658516,
+    "whisper_text": "请帮我关闭左边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭左边车框",
+        "start": 0.0,
+        "end": 2.3
+      }
+    ]
+  },
+  {
+    "id": "P18_near_sound",
+    "pair_id": "P18",
+    "group": "near_sound",
+    "reference": "麻煩你關閉左邊車匡。",
+    "intended_reference": "麻煩你關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P18_near_sound.wav",
+    "audio_sha256": "fe4fcbe0492a2eccec942f3b5d02f2a3733d22c4857a08034202e15d231fa41e",
+    "sample_rate": 16000,
+    "frames": 33280,
+    "seconds_audio": 2.08,
+    "peak": 0.56231689453125,
+    "rms": 0.08680328830788721,
+    "tts_seconds": 0.6774283751146868,
+    "whisper_seconds": 2.5567399550927803,
+    "whisper_text": "麻烦你关闭左边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭左边车框",
+        "start": 0.0,
+        "end": 2.16
+      }
+    ]
+  },
+  {
+    "id": "P18_clean",
+    "pair_id": "P18",
+    "group": "clean",
+    "reference": "麻煩你關閉左邊車窗。",
+    "intended_reference": "麻煩你關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P18_clean.wav",
+    "audio_sha256": "b0645929a7e6ae1ff469468270e6dfc8477a92a31c4a0824d2345d96e6496791",
+    "sample_rate": 16000,
+    "frames": 33280,
+    "seconds_audio": 2.08,
+    "peak": 0.49560546875,
+    "rms": 0.08245318861700736,
+    "tts_seconds": 0.6669270519632846,
+    "whisper_seconds": 2.5447597739985213,
+    "whisper_text": "麻烦你关闭左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭左边车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P19_clean",
+    "pair_id": "P19",
+    "group": "clean",
+    "reference": "現在幫我關閉左邊車窗。",
+    "intended_reference": "現在幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P19_clean.wav",
+    "audio_sha256": "61fcb0300e0f580708b5028820802393dc1f61fd46e4e015679fb3bd816ceda3",
+    "sample_rate": 16000,
+    "frames": 38400,
+    "seconds_audio": 2.4,
+    "peak": 0.5218505859375,
+    "rms": 0.08073546859858996,
+    "tts_seconds": 0.7225862659979612,
+    "whisper_seconds": 2.5507398169720545,
+    "whisper_text": "现在帮我关闭左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭左边车窗",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P19_near_sound",
+    "pair_id": "P19",
+    "group": "near_sound",
+    "reference": "現在幫我關閉左邊車匡。",
+    "intended_reference": "現在幫我關閉左邊車窗。",
+    "intent_index": 4,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P19_near_sound.wav",
+    "audio_sha256": "30ea44b768cb2e591c4267dfb2ae7dbf66f043fd7e849b0571b11c97b91e59e8",
+    "sample_rate": 16000,
+    "frames": 38656,
+    "seconds_audio": 2.416,
+    "peak": 0.553558349609375,
+    "rms": 0.09075839110242243,
+    "tts_seconds": 0.7051089060259983,
+    "whisper_seconds": 2.547217959072441,
+    "whisper_text": "现在帮我关闭左边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭左边车窗",
+        "start": 0.0,
+        "end": 2.48
+      }
+    ]
+  },
+  {
+    "id": "P20_near_sound",
+    "pair_id": "P20",
+    "group": "near_sound",
+    "reference": "請把左邊車匡關閉。",
+    "intended_reference": "請把左邊車窗關閉。",
+    "intent_index": 4,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P20_near_sound.wav",
+    "audio_sha256": "920be7bc622bc034ee0fbcf84f7688f397d63bd0f52fe07f6c04da5d9f3d147f",
+    "sample_rate": 16000,
+    "frames": 32768,
+    "seconds_audio": 2.048,
+    "peak": 0.542877197265625,
+    "rms": 0.08379183660635287,
+    "tts_seconds": 0.7425621630391106,
+    "whisper_seconds": 2.4547800000291318,
+    "whisper_text": "请把左边抽空关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把左边抽空关闭",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P20_clean",
+    "pair_id": "P20",
+    "group": "clean",
+    "reference": "請把左邊車窗關閉。",
+    "intended_reference": "請把左邊車窗關閉。",
+    "intent_index": 4,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P20_clean.wav",
+    "audio_sha256": "115ed58df8133296167ae1d0ae56a650e65129c95964cfc1575bfc4f1316bb83",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.435699462890625,
+    "rms": 0.07361552020379925,
+    "tts_seconds": 0.753842419013381,
+    "whisper_seconds": 2.4935518249403685,
+    "whisper_text": "请把左边车窗关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把左边车窗关闭",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P21_clean",
+    "pair_id": "P21",
+    "group": "clean",
+    "reference": "幫我打開右邊車窗。",
+    "intended_reference": "幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P21_clean.wav",
+    "audio_sha256": "c996e23524bea50c442f0fab74ba1180765eb5f51e6373048bc0936de51dc9fb",
+    "sample_rate": 16000,
+    "frames": 30976,
+    "seconds_audio": 1.936,
+    "peak": 0.42498779296875,
+    "rms": 0.08331832094769766,
+    "tts_seconds": 0.6611290309811011,
+    "whisper_seconds": 2.485069504007697,
+    "whisper_text": "帮我打开右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我打开右边车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P21_near_sound",
+    "pair_id": "P21",
+    "group": "near_sound",
+    "reference": "幫我打開右邊車匡。",
+    "intended_reference": "幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P21_near_sound.wav",
+    "audio_sha256": "0469cd6390737afe4b13ad3250c9444cae753c698ba591f8375bd2b76832f6d1",
+    "sample_rate": 16000,
+    "frames": 30976,
+    "seconds_audio": 1.936,
+    "peak": 0.54241943359375,
+    "rms": 0.08586504082520248,
+    "tts_seconds": 0.649623072007671,
+    "whisper_seconds": 2.4969956369604915,
+    "whisper_text": "帮我打开右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我打开右边车框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P22_near_sound",
+    "pair_id": "P22",
+    "group": "near_sound",
+    "reference": "請幫我打開右邊車匡。",
+    "intended_reference": "請幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P22_near_sound.wav",
+    "audio_sha256": "ca9e221c8dc7ae6d2f4158cae7440784991d6d7d147af9fe07af745b894d0d4e",
+    "sample_rate": 16000,
+    "frames": 34816,
+    "seconds_audio": 2.176,
+    "peak": 0.455169677734375,
+    "rms": 0.07780077681584259,
+    "tts_seconds": 0.7382658800343052,
+    "whisper_seconds": 2.5029342060443014,
+    "whisper_text": "请帮我打开右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开右边车框",
+        "start": 0.0,
+        "end": 2.3
+      }
+    ]
+  },
+  {
+    "id": "P22_clean",
+    "pair_id": "P22",
+    "group": "clean",
+    "reference": "請幫我打開右邊車窗。",
+    "intended_reference": "請幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P22_clean.wav",
+    "audio_sha256": "24f61b19a7db79bae42cc71764b2505c30b2a67e7027cb409fc3991847da9de8",
+    "sample_rate": 16000,
+    "frames": 35072,
+    "seconds_audio": 2.192,
+    "peak": 0.568115234375,
+    "rms": 0.08553407079645443,
+    "tts_seconds": 0.7390171019360423,
+    "whisper_seconds": 2.4903503289679065,
+    "whisper_text": "请帮我打开右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开右边车窗",
+        "start": 0.0,
+        "end": 2.24
+      }
+    ]
+  },
+  {
+    "id": "P23_clean",
+    "pair_id": "P23",
+    "group": "clean",
+    "reference": "麻煩你打開右邊車窗。",
+    "intended_reference": "麻煩你打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P23_clean.wav",
+    "audio_sha256": "85cca2e48bc3c4e488d11d140c4a0accd1882f9c79ae9050065201359503e42b",
+    "sample_rate": 16000,
+    "frames": 32000,
+    "seconds_audio": 2.0,
+    "peak": 0.500091552734375,
+    "rms": 0.07674212901788657,
+    "tts_seconds": 0.6567521720426157,
+    "whisper_seconds": 2.5176808359101415,
+    "whisper_text": "麻烦你打开右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开右边车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P23_near_sound",
+    "pair_id": "P23",
+    "group": "near_sound",
+    "reference": "麻煩你打開右邊車匡。",
+    "intended_reference": "麻煩你打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P23_near_sound.wav",
+    "audio_sha256": "8addec1fc0ffbb34e6e23f95f4d0a2c9bfc96940f94d5a2d7b9d9f3fe1d7eea4",
+    "sample_rate": 16000,
+    "frames": 32512,
+    "seconds_audio": 2.032,
+    "peak": 0.494873046875,
+    "rms": 0.0806292150747994,
+    "tts_seconds": 0.6577742490917444,
+    "whisper_seconds": 2.5222457670606673,
+    "whisper_text": "麻烦你打开右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开右边车框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P24_near_sound",
+    "pair_id": "P24",
+    "group": "near_sound",
+    "reference": "現在幫我打開右邊車匡。",
+    "intended_reference": "現在幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P24_near_sound.wav",
+    "audio_sha256": "013766e2f72439f08b6ef831f48e9d850873918817b37e0132d4251a51b938eb",
+    "sample_rate": 16000,
+    "frames": 37888,
+    "seconds_audio": 2.368,
+    "peak": 0.4361572265625,
+    "rms": 0.082435522814804,
+    "tts_seconds": 0.6957115199184045,
+    "whisper_seconds": 2.499150838004425,
+    "whisper_text": "现在帮我打开右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开右边车框",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P24_clean",
+    "pair_id": "P24",
+    "group": "clean",
+    "reference": "現在幫我打開右邊車窗。",
+    "intended_reference": "現在幫我打開右邊車窗。",
+    "intent_index": 5,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P24_clean.wav",
+    "audio_sha256": "19c656cce223ebd7806eb14a395ed4e306f995c706c4e93c3435f092ef1d885f",
+    "sample_rate": 16000,
+    "frames": 38144,
+    "seconds_audio": 2.384,
+    "peak": 0.40240478515625,
+    "rms": 0.07380457065303711,
+    "tts_seconds": 0.7117158470209688,
+    "whisper_seconds": 2.5198264030041173,
+    "whisper_text": "现在帮我打开右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开右边车窗",
+        "start": 0.0,
+        "end": 2.48
+      }
+    ]
+  },
+  {
+    "id": "P25_clean",
+    "pair_id": "P25",
+    "group": "clean",
+    "reference": "請把右邊車窗打開。",
+    "intended_reference": "請把右邊車窗打開。",
+    "intent_index": 5,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P25_clean.wav",
+    "audio_sha256": "413c50f309e5b06a87718ab04736668f430042f9f9b073f2027345a32c9a5f8c",
+    "sample_rate": 16000,
+    "frames": 32512,
+    "seconds_audio": 2.032,
+    "peak": 0.532623291015625,
+    "rms": 0.09264198224598669,
+    "tts_seconds": 0.727662188000977,
+    "whisper_seconds": 2.428384760976769,
+    "whisper_text": "请把右边车窗打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把右边车窗打开",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P25_near_sound",
+    "pair_id": "P25",
+    "group": "near_sound",
+    "reference": "請把右邊車匡打開。",
+    "intended_reference": "請把右邊車窗打開。",
+    "intent_index": 5,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P25_near_sound.wav",
+    "audio_sha256": "dc03e754b8307bf88498192b43e5a65844a9d54c0476378ae0c8ca20fae5a4ee",
+    "sample_rate": 16000,
+    "frames": 32512,
+    "seconds_audio": 2.032,
+    "peak": 0.467041015625,
+    "rms": 0.08082578367980803,
+    "tts_seconds": 0.73023512493819,
+    "whisper_seconds": 2.4319727040128782,
+    "whisper_text": "请把右边车框打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把右边车框打开",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P26_near_sound",
+    "pair_id": "P26",
+    "group": "near_sound",
+    "reference": "幫我關閉右邊車匡。",
+    "intended_reference": "幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P26_near_sound.wav",
+    "audio_sha256": "9e04ca1ffcbcd39704024baa0bbe138a37201d3f6a822f31df7d4c245cf2f332",
+    "sample_rate": 16000,
+    "frames": 29440,
+    "seconds_audio": 1.84,
+    "peak": 0.645050048828125,
+    "rms": 0.10043569985618092,
+    "tts_seconds": 0.6267380081117153,
+    "whisper_seconds": 2.4515905109001324,
+    "whisper_text": "幫我關閉右邊車框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉右邊車框",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P26_clean",
+    "pair_id": "P26",
+    "group": "clean",
+    "reference": "幫我關閉右邊車窗。",
+    "intended_reference": "幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P26_clean.wav",
+    "audio_sha256": "52fe5ca42d48f21ce751eff084ed30c6bf0f372f16f6e6bc01822775fd4bd406",
+    "sample_rate": 16000,
+    "frames": 29184,
+    "seconds_audio": 1.824,
+    "peak": 0.424530029296875,
+    "rms": 0.07472589462110947,
+    "tts_seconds": 0.6552829790161923,
+    "whisper_seconds": 2.4864998259581625,
+    "whisper_text": "幫我關閉油邊車窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉油邊車窗",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P27_clean",
+    "pair_id": "P27",
+    "group": "clean",
+    "reference": "請幫我關閉右邊車窗。",
+    "intended_reference": "請幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P27_clean.wav",
+    "audio_sha256": "96a0bf5aaa4cdbbac974ec50176e30c07baee9a09c69fe3dd31fd27981d2b713",
+    "sample_rate": 16000,
+    "frames": 34816,
+    "seconds_audio": 2.176,
+    "peak": 0.50653076171875,
+    "rms": 0.07588596006429732,
+    "tts_seconds": 0.713404054986313,
+    "whisper_seconds": 2.519166292040609,
+    "whisper_text": "请帮我关闭右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭右边车窗",
+        "start": 0.0,
+        "end": 2.3
+      }
+    ]
+  },
+  {
+    "id": "P27_near_sound",
+    "pair_id": "P27",
+    "group": "near_sound",
+    "reference": "請幫我關閉右邊車匡。",
+    "intended_reference": "請幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P27_near_sound.wav",
+    "audio_sha256": "8c51bc2e5ab017e713b6af899463c23723c6626faf98f9e38e9e1245368b880f",
+    "sample_rate": 16000,
+    "frames": 34816,
+    "seconds_audio": 2.176,
+    "peak": 0.473907470703125,
+    "rms": 0.076052056905537,
+    "tts_seconds": 0.7099840539740399,
+    "whisper_seconds": 2.50117742898874,
+    "whisper_text": "请帮我关闭右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭右边车框",
+        "start": 0.0,
+        "end": 2.24
+      }
+    ]
+  },
+  {
+    "id": "P28_near_sound",
+    "pair_id": "P28",
+    "group": "near_sound",
+    "reference": "麻煩你關閉右邊車匡。",
+    "intended_reference": "麻煩你關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P28_near_sound.wav",
+    "audio_sha256": "33c0f5f042c7d7123a049082cdae56b62ba19aa5f1b65037aceb2c6641ab28e9",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.445831298828125,
+    "rms": 0.08135303661603052,
+    "tts_seconds": 0.6754624650347978,
+    "whisper_seconds": 2.5092979490291327,
+    "whisper_text": "麻烦你关闭右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭右边车框",
+        "start": 0.0,
+        "end": 2.16
+      }
+    ]
+  },
+  {
+    "id": "P28_clean",
+    "pair_id": "P28",
+    "group": "clean",
+    "reference": "麻煩你關閉右邊車窗。",
+    "intended_reference": "麻煩你關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P28_clean.wav",
+    "audio_sha256": "eb675245088926a61927f012d9654e011f1e426871f0ccd347f9d25cc29c826f",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.440185546875,
+    "rms": 0.07256134644967421,
+    "tts_seconds": 0.672380264964886,
+    "whisper_seconds": 2.576881280983798,
+    "whisper_text": "麻烦你关闭油边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭油边车窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P29_clean",
+    "pair_id": "P29",
+    "group": "clean",
+    "reference": "現在幫我關閉右邊車窗。",
+    "intended_reference": "現在幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P29_clean.wav",
+    "audio_sha256": "987bc6c8ac22f387561ace3be3b3339a3ace626fda27fbb86712123486e5f99f",
+    "sample_rate": 16000,
+    "frames": 37120,
+    "seconds_audio": 2.32,
+    "peak": 0.526275634765625,
+    "rms": 0.08484376012654707,
+    "tts_seconds": 0.7181624619988725,
+    "whisper_seconds": 2.5183232619892806,
+    "whisper_text": "现在帮我关闭右边车窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭右边车窗",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P29_near_sound",
+    "pair_id": "P29",
+    "group": "near_sound",
+    "reference": "現在幫我關閉右邊車匡。",
+    "intended_reference": "現在幫我關閉右邊車窗。",
+    "intent_index": 6,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P29_near_sound.wav",
+    "audio_sha256": "27bd839a225cadab0fbbbb9e769ca4af9b46395f2508b05a1df6a511acaab1db",
+    "sample_rate": 16000,
+    "frames": 37120,
+    "seconds_audio": 2.32,
+    "peak": 0.504791259765625,
+    "rms": 0.09081927365811424,
+    "tts_seconds": 0.7047902420163155,
+    "whisper_seconds": 2.5304890499683097,
+    "whisper_text": "现在帮我关闭右边车框",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭右边车框",
+        "start": 0.0,
+        "end": 2.44
+      }
+    ]
+  },
+  {
+    "id": "P30_near_sound",
+    "pair_id": "P30",
+    "group": "near_sound",
+    "reference": "請把右邊車匡關閉。",
+    "intended_reference": "請把右邊車窗關閉。",
+    "intent_index": 6,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P30_near_sound.wav",
+    "audio_sha256": "bc4214740da9ef10e6b870523bf5c585548a666298ef8103275dd1d7d09bc76d",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.531524658203125,
+    "rms": 0.08144651359574712,
+    "tts_seconds": 0.750954786897637,
+    "whisper_seconds": 2.4735242929309607,
+    "whisper_text": "请把右边车框关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把右边车框关闭",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P30_clean",
+    "pair_id": "P30",
+    "group": "clean",
+    "reference": "請把右邊車窗關閉。",
+    "intended_reference": "請把右邊車窗關閉。",
+    "intent_index": 6,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P30_clean.wav",
+    "audio_sha256": "f44e03785489e6d9015f10cd41b37ef0188938ff70024eb3ef2322c710921868",
+    "sample_rate": 16000,
+    "frames": 33024,
+    "seconds_audio": 2.064,
+    "peak": 0.53759765625,
+    "rms": 0.08486664478136187,
+    "tts_seconds": 0.756668068934232,
+    "whisper_seconds": 2.48017712298315,
+    "whisper_text": "请把右边车窗关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把右边车窗关闭",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P31_clean",
+    "pair_id": "P31",
+    "group": "clean",
+    "reference": "幫我打開天窗。",
+    "intended_reference": "幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P31_clean.wav",
+    "audio_sha256": "ee90548c9d1bd89f76f04ae348d8dcde8c346b3d79920de2983539f407c458f5",
+    "sample_rate": 16000,
+    "frames": 23040,
+    "seconds_audio": 1.44,
+    "peak": 0.463714599609375,
+    "rms": 0.08206887430795701,
+    "tts_seconds": 0.5460680350661278,
+    "whisper_seconds": 2.361859611934051,
+    "whisper_text": "幫我打開天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P31_near_sound",
+    "pair_id": "P31",
+    "group": "near_sound",
+    "reference": "幫我打開天創。",
+    "intended_reference": "幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P31_near_sound.wav",
+    "audio_sha256": "7cd7756ce03ef33cbf8bf11481f5aee76e6c7ff7dd3cc8a1f544131f66fb4034",
+    "sample_rate": 16000,
+    "frames": 23296,
+    "seconds_audio": 1.456,
+    "peak": 0.56671142578125,
+    "rms": 0.0949241049614708,
+    "tts_seconds": 0.5889222450787202,
+    "whisper_seconds": 2.4116049649892375,
+    "whisper_text": "幫我打開天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開天窗",
+        "start": 0.0,
+        "end": 1.42
+      }
+    ]
+  },
+  {
+    "id": "P32_near_sound",
+    "pair_id": "P32",
+    "group": "near_sound",
+    "reference": "請幫我打開天創。",
+    "intended_reference": "請幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P32_near_sound.wav",
+    "audio_sha256": "f8b747957b9ee60dbec39004ace93d2c05704fe53bc48491347c697274f9fe1d",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.494232177734375,
+    "rms": 0.0832430002929982,
+    "tts_seconds": 0.6765528640244156,
+    "whisper_seconds": 2.423257297021337,
+    "whisper_text": "请帮我打开天创",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开天创",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P32_clean",
+    "pair_id": "P32",
+    "group": "clean",
+    "reference": "請幫我打開天窗。",
+    "intended_reference": "請幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P32_clean.wav",
+    "audio_sha256": "b8ae7f88ddf3780102ffcb34c3034e7fb89dc9bb00cc3816b886a7697db0e85a",
+    "sample_rate": 16000,
+    "frames": 29184,
+    "seconds_audio": 1.824,
+    "peak": 0.540863037109375,
+    "rms": 0.08074895519143105,
+    "tts_seconds": 0.63981642795261,
+    "whisper_seconds": 2.4164559199707583,
+    "whisper_text": "请帮我打开天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P33_clean",
+    "pair_id": "P33",
+    "group": "clean",
+    "reference": "麻煩你打開天窗。",
+    "intended_reference": "麻煩你打開天窗。",
+    "intent_index": 7,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P33_clean.wav",
+    "audio_sha256": "145d1af8904605948cafe42da7f0b408b712cd134132ed2f9c2831981038ddf0",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.5264892578125,
+    "rms": 0.07628133221154879,
+    "tts_seconds": 0.5697456040652469,
+    "whisper_seconds": 2.4143858780153096,
+    "whisper_text": "麻烦你打开天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开天窗",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P33_near_sound",
+    "pair_id": "P33",
+    "group": "near_sound",
+    "reference": "麻煩你打開天創。",
+    "intended_reference": "麻煩你打開天窗。",
+    "intent_index": 7,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P33_near_sound.wav",
+    "audio_sha256": "97b1f60068a7b66d67799325336a7da30110d88c93ed40faca779732d67897b8",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.465789794921875,
+    "rms": 0.07548438536081806,
+    "tts_seconds": 0.6206293869763613,
+    "whisper_seconds": 2.435764470952563,
+    "whisper_text": "麻烦你打开天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开天窗",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P34_near_sound",
+    "pair_id": "P34",
+    "group": "near_sound",
+    "reference": "現在幫我打開天創。",
+    "intended_reference": "現在幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P34_near_sound.wav",
+    "audio_sha256": "cf5c68dd8eda0c8daf0d3000a02225696dba8b444d01a050f7e7986cd6174df3",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.4298095703125,
+    "rms": 0.07870706401241769,
+    "tts_seconds": 0.6762002470204607,
+    "whisper_seconds": 2.4242916009388864,
+    "whisper_text": "现在帮我打开天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P34_clean",
+    "pair_id": "P34",
+    "group": "clean",
+    "reference": "現在幫我打開天窗。",
+    "intended_reference": "現在幫我打開天窗。",
+    "intent_index": 7,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P34_clean.wav",
+    "audio_sha256": "606c235df45172ef2d83f87a72e682b7efacbd8cc726e2206000b4da1fbb4999",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.5015869140625,
+    "rms": 0.07462154546462679,
+    "tts_seconds": 0.6091666609281674,
+    "whisper_seconds": 2.4364686850458384,
+    "whisper_text": "现在帮我打开天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P35_clean",
+    "pair_id": "P35",
+    "group": "clean",
+    "reference": "請把天窗打開。",
+    "intended_reference": "請把天窗打開。",
+    "intent_index": 7,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P35_clean.wav",
+    "audio_sha256": "37cb07f8973d345e6a57297b9af12e23c2d558dd5f20e97cc7fdc9f55f12bc12",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.421295166015625,
+    "rms": 0.06755887130677266,
+    "tts_seconds": 0.6416748170740902,
+    "whisper_seconds": 2.391461771912873,
+    "whisper_text": "请把天窗打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把天窗打开",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P35_near_sound",
+    "pair_id": "P35",
+    "group": "near_sound",
+    "reference": "請把天創打開。",
+    "intended_reference": "請把天窗打開。",
+    "intent_index": 7,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P35_near_sound.wav",
+    "audio_sha256": "13cc3b012a94964ccdc82eff65ee492741f9cbcc9395615c1eeb32aaf7a61b33",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.48419189453125,
+    "rms": 0.07069399188281353,
+    "tts_seconds": 0.6673617870546877,
+    "whisper_seconds": 2.3516667829826474,
+    "whisper_text": "请把天窗打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把天窗打开",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P36_near_sound",
+    "pair_id": "P36",
+    "group": "near_sound",
+    "reference": "幫我關閉天創。",
+    "intended_reference": "幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P36_near_sound.wav",
+    "audio_sha256": "704757a7d14322f303c40883ff3c084e0d776014aa0f530706069cb268cb3697",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.52545166015625,
+    "rms": 0.08377821076547586,
+    "tts_seconds": 0.597154927905649,
+    "whisper_seconds": 2.4423158610006794,
+    "whisper_text": "幫我關閉天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉天窗",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P36_clean",
+    "pair_id": "P36",
+    "group": "clean",
+    "reference": "幫我關閉天窗。",
+    "intended_reference": "幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P36_clean.wav",
+    "audio_sha256": "d9799403723c483100171b066ce39fb5f2efe9c410f1fd92d2dfa6eb1159afe8",
+    "sample_rate": 16000,
+    "frames": 23296,
+    "seconds_audio": 1.456,
+    "peak": 0.536163330078125,
+    "rms": 0.08164307006615484,
+    "tts_seconds": 0.5564323620637879,
+    "whisper_seconds": 2.417183242039755,
+    "whisper_text": "幫我關閉天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉天窗",
+        "start": 0.0,
+        "end": 1.42
+      }
+    ]
+  },
+  {
+    "id": "P37_clean",
+    "pair_id": "P37",
+    "group": "clean",
+    "reference": "請幫我關閉天窗。",
+    "intended_reference": "請幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P37_clean.wav",
+    "audio_sha256": "599b415fb65c54ff6bbce16fa2f0e26c63703603bfc118de9cf7d26039b7f591",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.491363525390625,
+    "rms": 0.078100393841615,
+    "tts_seconds": 0.6386711479863152,
+    "whisper_seconds": 2.4890739290276542,
+    "whisper_text": "请帮我关闭填窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭填窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P37_near_sound",
+    "pair_id": "P37",
+    "group": "near_sound",
+    "reference": "請幫我關閉天創。",
+    "intended_reference": "請幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P37_near_sound.wav",
+    "audio_sha256": "4e91e842326220a2f3e900452e349967b8210e1264e1047083273a17eb505e34",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.54388427734375,
+    "rms": 0.08927421628997843,
+    "tts_seconds": 0.6603680850239471,
+    "whisper_seconds": 2.4298596680164337,
+    "whisper_text": "請幫我關閉天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我關閉天窗",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P38_near_sound",
+    "pair_id": "P38",
+    "group": "near_sound",
+    "reference": "麻煩你關閉天創。",
+    "intended_reference": "麻煩你關閉天窗。",
+    "intent_index": 8,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P38_near_sound.wav",
+    "audio_sha256": "ddd88acaf6abf57b4ee6258ba685c0fef8efb8f0a72b455516984d57035fedb5",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.528289794921875,
+    "rms": 0.0726226018518724,
+    "tts_seconds": 0.6149723619455472,
+    "whisper_seconds": 2.4191141789779067,
+    "whisper_text": "麻烦你关闭天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭天窗",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P38_clean",
+    "pair_id": "P38",
+    "group": "clean",
+    "reference": "麻煩你關閉天窗。",
+    "intended_reference": "麻煩你關閉天窗。",
+    "intent_index": 8,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P38_clean.wav",
+    "audio_sha256": "af27b511279c0935e28d68731e0d85e5d13f3714b6e7f20356d2b50e43362072",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.474639892578125,
+    "rms": 0.06536118766764666,
+    "tts_seconds": 0.5697084199637175,
+    "whisper_seconds": 2.4278464920353144,
+    "whisper_text": "麻煩你關閉天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻煩你關閉天窗",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P39_clean",
+    "pair_id": "P39",
+    "group": "clean",
+    "reference": "現在幫我關閉天窗。",
+    "intended_reference": "現在幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P39_clean.wav",
+    "audio_sha256": "a7c986f0157b72ca98dc8e9869bc9fe2dff984a01148445b047cc614d3c39710",
+    "sample_rate": 16000,
+    "frames": 31232,
+    "seconds_audio": 1.952,
+    "peak": 0.534637451171875,
+    "rms": 0.07967377656692023,
+    "tts_seconds": 0.6134372469969094,
+    "whisper_seconds": 2.4707934439647943,
+    "whisper_text": "现在帮我关闭天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P39_near_sound",
+    "pair_id": "P39",
+    "group": "near_sound",
+    "reference": "現在幫我關閉天創。",
+    "intended_reference": "現在幫我關閉天窗。",
+    "intent_index": 8,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P39_near_sound.wav",
+    "audio_sha256": "d746aaee338bf4d6ed42dda8ca9e7e87eb3b1ac176fbf1d6474c59b53ddbada5",
+    "sample_rate": 16000,
+    "frames": 31232,
+    "seconds_audio": 1.952,
+    "peak": 0.5711669921875,
+    "rms": 0.09001144237872866,
+    "tts_seconds": 0.6702918560476974,
+    "whisper_seconds": 2.509694167994894,
+    "whisper_text": "现在帮我关闭天窗",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭天窗",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P40_near_sound",
+    "pair_id": "P40",
+    "group": "near_sound",
+    "reference": "請把天創關閉。",
+    "intended_reference": "請把天窗關閉。",
+    "intent_index": 8,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P40_near_sound.wav",
+    "audio_sha256": "cb2bf1d16a2f1e3a38794b7866f157af9b2e179e3dd5ac71b58974c8c1d8c6c0",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.5335693359375,
+    "rms": 0.07113476451165941,
+    "tts_seconds": 0.674839504994452,
+    "whisper_seconds": 2.4051110630389303,
+    "whisper_text": "請把天窗關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把天窗關閉",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P40_clean",
+    "pair_id": "P40",
+    "group": "clean",
+    "reference": "請把天窗關閉。",
+    "intended_reference": "請把天窗關閉。",
+    "intent_index": 8,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P40_clean.wav",
+    "audio_sha256": "1ba532af43de9c0baf83ff000f0a99b809ad1f4e84be2fcd27364b7aae0ea0b2",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.49102783203125,
+    "rms": 0.07026367944395827,
+    "tts_seconds": 0.6490238269325346,
+    "whisper_seconds": 2.4248483940027654,
+    "whisper_text": "請把天窗關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把天窗關閉",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P41_clean",
+    "pair_id": "P41",
+    "group": "clean",
+    "reference": "幫我開啟近燈。",
+    "intended_reference": "幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P41_clean.wav",
+    "audio_sha256": "01b8f3246fc959ee47321c7dbd8ea95211e496e0407040d48fcceeecd2843129",
+    "sample_rate": 16000,
+    "frames": 20992,
+    "seconds_audio": 1.312,
+    "peak": 0.6190185546875,
+    "rms": 0.08809086128732169,
+    "tts_seconds": 0.1783919190056622,
+    "whisper_seconds": 2.4137256459798664,
+    "whisper_text": "放我开启景灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "放我开启景灯",
+        "start": 0.0,
+        "end": 1.28
+      }
+    ]
+  },
+  {
+    "id": "P41_near_sound",
+    "pair_id": "P41",
+    "group": "near_sound",
+    "reference": "幫我開啟鏡登。",
+    "intended_reference": "幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P41_near_sound.wav",
+    "audio_sha256": "81be08eeb731a38ed90b65f109a4602c9d4c94ed5b2e704f9f6671d3680b3ff7",
+    "sample_rate": 16000,
+    "frames": 21248,
+    "seconds_audio": 1.328,
+    "peak": 0.557403564453125,
+    "rms": 0.08558765521480474,
+    "tts_seconds": 0.16117517405655235,
+    "whisper_seconds": 2.425371577963233,
+    "whisper_text": "幫我開啟警燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟警燈",
+        "start": 0.0,
+        "end": 1.28
+      }
+    ]
+  },
+  {
+    "id": "P42_near_sound",
+    "pair_id": "P42",
+    "group": "near_sound",
+    "reference": "請幫我開啟鏡登。",
+    "intended_reference": "請幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P42_near_sound.wav",
+    "audio_sha256": "9a7980fe187d82c28f605bdd611f51ab87c9d557df846d02b6776e0511e297f1",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.534576416015625,
+    "rms": 0.08621033003190608,
+    "tts_seconds": 0.5768067340832204,
+    "whisper_seconds": 2.4998861150816083,
+    "whisper_text": "请帮我开启静灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我开启静灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P42_clean",
+    "pair_id": "P42",
+    "group": "clean",
+    "reference": "請幫我開啟近燈。",
+    "intended_reference": "請幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P42_clean.wav",
+    "audio_sha256": "f9e1db997fb6ddbdaaf21e1b12e31a6a7ef94f08875309ca1aa17bec6f81114b",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.42718505859375,
+    "rms": 0.07046156235515341,
+    "tts_seconds": 0.5944712039781734,
+    "whisper_seconds": 2.501438768929802,
+    "whisper_text": "请帮我开启静灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我开启静灯",
+        "start": 0.0,
+        "end": 1.66
+      }
+    ]
+  },
+  {
+    "id": "P43_clean",
+    "pair_id": "P43",
+    "group": "clean",
+    "reference": "麻煩你開啟近燈。",
+    "intended_reference": "麻煩你開啟近燈。",
+    "intent_index": 9,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P43_clean.wav",
+    "audio_sha256": "75ef20db285bc3f3188e6a0a85add80feef79c4bb6c53f83b71a589b221d91bb",
+    "sample_rate": 16000,
+    "frames": 24064,
+    "seconds_audio": 1.504,
+    "peak": 0.42864990234375,
+    "rms": 0.06344427475793654,
+    "tts_seconds": 0.1937339239520952,
+    "whisper_seconds": 2.4580129240639508,
+    "whisper_text": "麻烦你开启静灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启静灯",
+        "start": 0.0,
+        "end": 1.48
+      }
+    ]
+  },
+  {
+    "id": "P43_near_sound",
+    "pair_id": "P43",
+    "group": "near_sound",
+    "reference": "麻煩你開啟鏡登。",
+    "intended_reference": "麻煩你開啟近燈。",
+    "intent_index": 9,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P43_near_sound.wav",
+    "audio_sha256": "a17ba22f780616318b4f6a0077c95e4fd1a6c1b7805320d93218a4ab67df4eb2",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.473907470703125,
+    "rms": 0.06636020856057842,
+    "tts_seconds": 0.18634033692069352,
+    "whisper_seconds": 2.4703997740289196,
+    "whisper_text": "麻烦你开启静灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启静灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P44_near_sound",
+    "pair_id": "P44",
+    "group": "near_sound",
+    "reference": "現在幫我開啟鏡登。",
+    "intended_reference": "現在幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P44_near_sound.wav",
+    "audio_sha256": "4e52fdb3019da840a62c90fc4de1bffdfb8e7d6111505b6df1d53f4598928691",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.550445556640625,
+    "rms": 0.07708830069126255,
+    "tts_seconds": 0.19961386697832495,
+    "whisper_seconds": 2.438072102027945,
+    "whisper_text": "现在帮我开启紧灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启紧灯",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P44_clean",
+    "pair_id": "P44",
+    "group": "clean",
+    "reference": "現在幫我開啟近燈。",
+    "intended_reference": "現在幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P44_clean.wav",
+    "audio_sha256": "4df943073ce933a7ae233a2851101f8d46178b777f80c6d6a18b74667052d4d8",
+    "sample_rate": 16000,
+    "frames": 27648,
+    "seconds_audio": 1.728,
+    "peak": 0.525787353515625,
+    "rms": 0.08217451390695144,
+    "tts_seconds": 0.19336415303405374,
+    "whisper_seconds": 2.4366829430218786,
+    "whisper_text": "现在帮我开启静灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启静灯",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P45_clean",
+    "pair_id": "P45",
+    "group": "clean",
+    "reference": "請把近燈開啟。",
+    "intended_reference": "請把近燈開啟。",
+    "intent_index": 9,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P45_clean.wav",
+    "audio_sha256": "fdab5547b297685166d5bd12f24b7374b00beb01d1de74f8564c8e5559207151",
+    "sample_rate": 16000,
+    "frames": 23552,
+    "seconds_audio": 1.472,
+    "peak": 0.54522705078125,
+    "rms": 0.0758584331260079,
+    "tts_seconds": 0.5761204418959096,
+    "whisper_seconds": 2.4372615210013464,
+    "whisper_text": "请把晴灯开启",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把晴灯开启",
+        "start": 0.0,
+        "end": 1.44
+      }
+    ]
+  },
+  {
+    "id": "P45_near_sound",
+    "pair_id": "P45",
+    "group": "near_sound",
+    "reference": "請把鏡登開啟。",
+    "intended_reference": "請把近燈開啟。",
+    "intent_index": 9,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P45_near_sound.wav",
+    "audio_sha256": "385f7fc91e0a7d450be9e34fc900890d4c9a58c5d8089b56b9c9b684a5eb3ecb",
+    "sample_rate": 16000,
+    "frames": 23552,
+    "seconds_audio": 1.472,
+    "peak": 0.613433837890625,
+    "rms": 0.07902099111500163,
+    "tts_seconds": 0.5985735929571092,
+    "whisper_seconds": 2.4424246759153903,
+    "whisper_text": "请把镜灯开启",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把镜灯开启",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P46_near_sound",
+    "pair_id": "P46",
+    "group": "near_sound",
+    "reference": "幫我關閉鏡登。",
+    "intended_reference": "幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P46_near_sound.wav",
+    "audio_sha256": "1420d4df0de367a86098c7589af7711a12a094b74c7e65f19a9fdb564ab0964f",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.540435791015625,
+    "rms": 0.09139282461329126,
+    "tts_seconds": 0.5669367250520736,
+    "whisper_seconds": 2.3839532519923523,
+    "whisper_text": "幫我關閉警燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉警燈",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P46_clean",
+    "pair_id": "P46",
+    "group": "clean",
+    "reference": "幫我關閉近燈。",
+    "intended_reference": "幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P46_clean.wav",
+    "audio_sha256": "2a8a3bc3956ce7440c3ee7744c660bcb30de4305fe026ba06243097ea7dadf13",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.570159912109375,
+    "rms": 0.09618158240259433,
+    "tts_seconds": 0.569161492981948,
+    "whisper_seconds": 2.425808171974495,
+    "whisper_text": "幫我關閉鏡燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉鏡燈",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P47_clean",
+    "pair_id": "P47",
+    "group": "clean",
+    "reference": "請幫我關閉近燈。",
+    "intended_reference": "請幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P47_clean.wav",
+    "audio_sha256": "4f8c36d489e0bf652f625cf5a01f744c22d1b9a8b21de77da24a10f107a41085",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.583709716796875,
+    "rms": 0.08982992469837175,
+    "tts_seconds": 0.6247873309766874,
+    "whisper_seconds": 2.446540826931596,
+    "whisper_text": "請幫我關閉鏡燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我關閉鏡燈",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P47_near_sound",
+    "pair_id": "P47",
+    "group": "near_sound",
+    "reference": "請幫我關閉鏡登。",
+    "intended_reference": "請幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P47_near_sound.wav",
+    "audio_sha256": "e154bbab658b9af46102487d094b1964e7e20c0cef8648ad557cf0b212041fb4",
+    "sample_rate": 16000,
+    "frames": 27136,
+    "seconds_audio": 1.696,
+    "peak": 0.56976318359375,
+    "rms": 0.09165239153733983,
+    "tts_seconds": 0.5984191889874637,
+    "whisper_seconds": 2.4379846160300076,
+    "whisper_text": "請幫我關閉景燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我關閉景燈",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P48_near_sound",
+    "pair_id": "P48",
+    "group": "near_sound",
+    "reference": "麻煩你關閉鏡登。",
+    "intended_reference": "麻煩你關閉近燈。",
+    "intent_index": 10,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P48_near_sound.wav",
+    "audio_sha256": "38b77c1cd010c13207c2a510c9e19874e783ce338882ed205d56a11a279a1ff2",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.382232666015625,
+    "rms": 0.06231025992590143,
+    "tts_seconds": 0.5773671990027651,
+    "whisper_seconds": 2.458228872041218,
+    "whisper_text": "麻烦你关闭镜灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭镜灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P48_clean",
+    "pair_id": "P48",
+    "group": "clean",
+    "reference": "麻煩你關閉近燈。",
+    "intended_reference": "麻煩你關閉近燈。",
+    "intent_index": 10,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P48_clean.wav",
+    "audio_sha256": "e948d4625d536ce65aabb843897e3c56f874966efa38358fb9d592bdfea4f894",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.407196044921875,
+    "rms": 0.06343083894459238,
+    "tts_seconds": 0.5847283040639013,
+    "whisper_seconds": 2.5129880970343947,
+    "whisper_text": "麻烦你关闭镜灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭镜灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P49_clean",
+    "pair_id": "P49",
+    "group": "clean",
+    "reference": "現在幫我關閉近燈。",
+    "intended_reference": "現在幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P49_clean.wav",
+    "audio_sha256": "f49864b89058b5cfb7bcd3e46908315b8b05aa5bc1a8f2f1752e7ddd32f5bcda",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.60321044921875,
+    "rms": 0.09660914371414342,
+    "tts_seconds": 0.6124017940601334,
+    "whisper_seconds": 2.525116218952462,
+    "whisper_text": "现在帮我关闭镜灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭镜灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P49_near_sound",
+    "pair_id": "P49",
+    "group": "near_sound",
+    "reference": "現在幫我關閉鏡登。",
+    "intended_reference": "現在幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P49_near_sound.wav",
+    "audio_sha256": "550e85f4a5c28d1335caff65dfe59eba14d8054a1ebb9f5d35a422bc7931cd7b",
+    "sample_rate": 16000,
+    "frames": 30720,
+    "seconds_audio": 1.92,
+    "peak": 0.561553955078125,
+    "rms": 0.08577730300187393,
+    "tts_seconds": 0.6212598390411586,
+    "whisper_seconds": 2.5143905380973592,
+    "whisper_text": "现在帮我关闭镜灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭镜灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P50_near_sound",
+    "pair_id": "P50",
+    "group": "near_sound",
+    "reference": "請把鏡登關閉。",
+    "intended_reference": "請把近燈關閉。",
+    "intent_index": 10,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P50_near_sound.wav",
+    "audio_sha256": "108fad3da70c4896b6f7c405e026dfbfb0ee839478a748df697ff78d591e9844",
+    "sample_rate": 16000,
+    "frames": 25088,
+    "seconds_audio": 1.568,
+    "peak": 0.480926513671875,
+    "rms": 0.07132551964734363,
+    "tts_seconds": 0.6490858140168712,
+    "whisper_seconds": 2.4477744980249554,
+    "whisper_text": "请把镜灯关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把镜灯关闭",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P50_clean",
+    "pair_id": "P50",
+    "group": "clean",
+    "reference": "請把近燈關閉。",
+    "intended_reference": "請把近燈關閉。",
+    "intent_index": 10,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P50_clean.wav",
+    "audio_sha256": "cdfdbf219f63899e81129b2245b5efbf0ed64b5bc3d7d4a8e9d853cb5447f036",
+    "sample_rate": 16000,
+    "frames": 25344,
+    "seconds_audio": 1.584,
+    "peak": 0.4859619140625,
+    "rms": 0.07152302846136742,
+    "tts_seconds": 0.629488360020332,
+    "whisper_seconds": 2.460763636045158,
+    "whisper_text": "请把静灯关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把静灯关闭",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P51_clean",
+    "pair_id": "P51",
+    "group": "clean",
+    "reference": "幫我開啟遠燈。",
+    "intended_reference": "幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P51_clean.wav",
+    "audio_sha256": "9078efaa45a72b728af216405f844bde4a91380a3f80f8f5cca63830b0f70dd9",
+    "sample_rate": 16000,
+    "frames": 23040,
+    "seconds_audio": 1.44,
+    "peak": 0.574981689453125,
+    "rms": 0.10193912818786877,
+    "tts_seconds": 0.5484774491051212,
+    "whisper_seconds": 2.3975594689836726,
+    "whisper_text": "幫我開啟遠燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟遠燈",
+        "start": 0.0,
+        "end": 1.48
+      }
+    ]
+  },
+  {
+    "id": "P51_near_sound",
+    "pair_id": "P51",
+    "group": "near_sound",
+    "reference": "幫我開啟圓燈。",
+    "intended_reference": "幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P51_near_sound.wav",
+    "audio_sha256": "c69b2255433ebd18fab787e0fe64743733e99d7dbd918ea58df691f702f46b09",
+    "sample_rate": 16000,
+    "frames": 21760,
+    "seconds_audio": 1.36,
+    "peak": 0.510009765625,
+    "rms": 0.07693403866813539,
+    "tts_seconds": 0.1716738409595564,
+    "whisper_seconds": 2.47173226904124,
+    "whisper_text": "幫我開啟圓燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟圓燈",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P52_near_sound",
+    "pair_id": "P52",
+    "group": "near_sound",
+    "reference": "請幫我開啟圓燈。",
+    "intended_reference": "請幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P52_near_sound.wav",
+    "audio_sha256": "8979de568a20e2b84755dc383bc64f0e25e1665234c80537e1a7a45c86c9bef1",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.581573486328125,
+    "rms": 0.08160306092762924,
+    "tts_seconds": 0.5586098979692906,
+    "whisper_seconds": 2.4469860929530114,
+    "whisper_text": "請幫我開啟圓燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我開啟圓燈",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P52_clean",
+    "pair_id": "P52",
+    "group": "clean",
+    "reference": "請幫我開啟遠燈。",
+    "intended_reference": "請幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P52_clean.wav",
+    "audio_sha256": "3760113afc0c3e26340532d68bdbf71d277b1da710adab7a8bbf15c6a2b3229e",
+    "sample_rate": 16000,
+    "frames": 26880,
+    "seconds_audio": 1.68,
+    "peak": 0.56768798828125,
+    "rms": 0.08888290920425482,
+    "tts_seconds": 0.6206267330562696,
+    "whisper_seconds": 2.5116779200034216,
+    "whisper_text": "请帮我开启远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我开启远灯",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P53_clean",
+    "pair_id": "P53",
+    "group": "clean",
+    "reference": "麻煩你開啟遠燈。",
+    "intended_reference": "麻煩你開啟遠燈。",
+    "intent_index": 11,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P53_clean.wav",
+    "audio_sha256": "7fa421b83a148eafcd4318dd356c5acf02433ac4fef907d040aadbb1fdbd149a",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.50799560546875,
+    "rms": 0.08396639690267292,
+    "tts_seconds": 0.5467440569773316,
+    "whisper_seconds": 2.493486938998103,
+    "whisper_text": "麻烦你开启远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启远灯",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P53_near_sound",
+    "pair_id": "P53",
+    "group": "near_sound",
+    "reference": "麻煩你開啟圓燈。",
+    "intended_reference": "麻煩你開啟遠燈。",
+    "intent_index": 11,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P53_near_sound.wav",
+    "audio_sha256": "765c944f4d3d68a3afe375ffa44fdfde896941dd55379d18b79c785f0bf888a3",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.45111083984375,
+    "rms": 0.0706304799792899,
+    "tts_seconds": 0.18579030595719814,
+    "whisper_seconds": 2.4754805070115253,
+    "whisper_text": "麻烦你开启原灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启原灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P54_near_sound",
+    "pair_id": "P54",
+    "group": "near_sound",
+    "reference": "現在幫我開啟圓燈。",
+    "intended_reference": "現在幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P54_near_sound.wav",
+    "audio_sha256": "f1be52a85367febc77953b3fd88f288be96899e26b13230aae2043840e378032",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.53375244140625,
+    "rms": 0.07405516784051329,
+    "tts_seconds": 0.20576050598174334,
+    "whisper_seconds": 2.4997372289653867,
+    "whisper_text": "现在帮我开启圆灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启圆灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P54_clean",
+    "pair_id": "P54",
+    "group": "clean",
+    "reference": "現在幫我開啟遠燈。",
+    "intended_reference": "現在幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P54_clean.wav",
+    "audio_sha256": "762258c65285eb1970e46111f14b4da347cb235ac7272698760ff9a59e5993e0",
+    "sample_rate": 16000,
+    "frames": 28928,
+    "seconds_audio": 1.808,
+    "peak": 0.555816650390625,
+    "rms": 0.07424648893948389,
+    "tts_seconds": 0.6000928370049223,
+    "whisper_seconds": 2.5496858849655837,
+    "whisper_text": "现在帮我开启远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启远灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P55_clean",
+    "pair_id": "P55",
+    "group": "clean",
+    "reference": "請把遠燈開啟。",
+    "intended_reference": "請把遠燈開啟。",
+    "intent_index": 11,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P55_clean.wav",
+    "audio_sha256": "9aae4fbbef264129b1ca7f98cff310e14e1a9ef2e29bc15668f882443abe1a5e",
+    "sample_rate": 16000,
+    "frames": 24064,
+    "seconds_audio": 1.504,
+    "peak": 0.49468994140625,
+    "rms": 0.08059065118064213,
+    "tts_seconds": 0.6207700329832733,
+    "whisper_seconds": 2.3868803209625185,
+    "whisper_text": "请把远灯开启",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把远灯开启",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P55_near_sound",
+    "pair_id": "P55",
+    "group": "near_sound",
+    "reference": "請把圓燈開啟。",
+    "intended_reference": "請把遠燈開啟。",
+    "intent_index": 11,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P55_near_sound.wav",
+    "audio_sha256": "78f07a19e023063f2cd61353e16ea2b338f72ef3bba4a438e52b08575f37c5ce",
+    "sample_rate": 16000,
+    "frames": 24320,
+    "seconds_audio": 1.52,
+    "peak": 0.488494873046875,
+    "rms": 0.07029036610703264,
+    "tts_seconds": 0.5746902909595519,
+    "whisper_seconds": 2.434419562923722,
+    "whisper_text": "請把原燈開啟",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把原燈開啟",
+        "start": 0.0,
+        "end": 1.5
+      }
+    ]
+  },
+  {
+    "id": "P56_near_sound",
+    "pair_id": "P56",
+    "group": "near_sound",
+    "reference": "幫我關閉圓燈。",
+    "intended_reference": "幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P56_near_sound.wav",
+    "audio_sha256": "63e1e47acbfe619d6a592fa474b1daf2baba016c99b1dabc18e310c3deeb1a44",
+    "sample_rate": 16000,
+    "frames": 22272,
+    "seconds_audio": 1.392,
+    "peak": 0.600372314453125,
+    "rms": 0.09525998226663596,
+    "tts_seconds": 0.5391713930293918,
+    "whisper_seconds": 2.4328036459628493,
+    "whisper_text": "幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉原燈",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P56_clean",
+    "pair_id": "P56",
+    "group": "clean",
+    "reference": "幫我關閉遠燈。",
+    "intended_reference": "幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P56_clean.wav",
+    "audio_sha256": "71325ebb00c95569a15d0ef80490169066d48bb455821ee186f55cde249ea8ac",
+    "sample_rate": 16000,
+    "frames": 22016,
+    "seconds_audio": 1.376,
+    "peak": 0.552886962890625,
+    "rms": 0.09810774021686032,
+    "tts_seconds": 0.5690850439714268,
+    "whisper_seconds": 2.4428279319545254,
+    "whisper_text": "幫我關閉遠燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉遠燈",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P57_clean",
+    "pair_id": "P57",
+    "group": "clean",
+    "reference": "請幫我關閉遠燈。",
+    "intended_reference": "請幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P57_clean.wav",
+    "audio_sha256": "15152a6da61fd4abe45c594ba835516f114863f7e4354fce67131c35949dd1f8",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.550140380859375,
+    "rms": 0.0911954885278109,
+    "tts_seconds": 0.6347412778995931,
+    "whisper_seconds": 2.5072135740192607,
+    "whisper_text": "请帮我关闭远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭远灯",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P57_near_sound",
+    "pair_id": "P57",
+    "group": "near_sound",
+    "reference": "請幫我關閉圓燈。",
+    "intended_reference": "請幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P57_near_sound.wav",
+    "audio_sha256": "edd0d23e1595759763ff830811e850cd4db0a7e708dc83032fbbcfb4a2ee486f",
+    "sample_rate": 16000,
+    "frames": 27136,
+    "seconds_audio": 1.696,
+    "peak": 0.530426025390625,
+    "rms": 0.08176236564765625,
+    "tts_seconds": 0.6104436920722947,
+    "whisper_seconds": 2.4505005669780076,
+    "whisper_text": "請幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我關閉原燈",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P58_near_sound",
+    "pair_id": "P58",
+    "group": "near_sound",
+    "reference": "麻煩你關閉圓燈。",
+    "intended_reference": "麻煩你關閉遠燈。",
+    "intent_index": 12,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P58_near_sound.wav",
+    "audio_sha256": "52eb4101ffe5d568f72180acf21b6abf4d0f05a2079033d840026195ea857c5b",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.412200927734375,
+    "rms": 0.07050070751215719,
+    "tts_seconds": 0.573247657972388,
+    "whisper_seconds": 2.47752345004119,
+    "whisper_text": "麻烦你关闭原灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭原灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P58_clean",
+    "pair_id": "P58",
+    "group": "clean",
+    "reference": "麻煩你關閉遠燈。",
+    "intended_reference": "麻煩你關閉遠燈。",
+    "intent_index": 12,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P58_clean.wav",
+    "audio_sha256": "cd575dc63ec0b3ed31a5ea80ab39536cf30396170d63b6f251ed4ff1768dda47",
+    "sample_rate": 16000,
+    "frames": 25344,
+    "seconds_audio": 1.584,
+    "peak": 0.530548095703125,
+    "rms": 0.07794787330272988,
+    "tts_seconds": 0.6298100659623742,
+    "whisper_seconds": 2.5310529430862516,
+    "whisper_text": "麻烦你关闭远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭远灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P59_clean",
+    "pair_id": "P59",
+    "group": "clean",
+    "reference": "現在幫我關閉遠燈。",
+    "intended_reference": "現在幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P59_clean.wav",
+    "audio_sha256": "bc9d497582bafd184bed64d64f85f4a863cff8ceacd4d7f9e978e2b3c31bda04",
+    "sample_rate": 16000,
+    "frames": 29184,
+    "seconds_audio": 1.824,
+    "peak": 0.550018310546875,
+    "rms": 0.0882625931702831,
+    "tts_seconds": 0.6331691059749573,
+    "whisper_seconds": 2.479335470008664,
+    "whisper_text": "现在帮我关闭远灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭远灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P59_near_sound",
+    "pair_id": "P59",
+    "group": "near_sound",
+    "reference": "現在幫我關閉圓燈。",
+    "intended_reference": "現在幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P59_near_sound.wav",
+    "audio_sha256": "0e88ed499ab4117d6f4785a76ac6c3151b992b6c4d6144ecab2076ee6077f463",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.455291748046875,
+    "rms": 0.08291291892812608,
+    "tts_seconds": 0.6139312480809167,
+    "whisper_seconds": 2.4235445379745215,
+    "whisper_text": "現在幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "現在幫我關閉原燈",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P60_near_sound",
+    "pair_id": "P60",
+    "group": "near_sound",
+    "reference": "請把圓燈關閉。",
+    "intended_reference": "請把遠燈關閉。",
+    "intent_index": 12,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P60_near_sound.wav",
+    "audio_sha256": "858a2b02807f398e66aa07e9c41dd0a846e01116bc7dfa1ab70d89225fbb6249",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.442474365234375,
+    "rms": 0.06829464128711632,
+    "tts_seconds": 0.6579072179738432,
+    "whisper_seconds": 2.415290414937772,
+    "whisper_text": "請把原燈關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把原燈關閉",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P60_clean",
+    "pair_id": "P60",
+    "group": "clean",
+    "reference": "請把遠燈關閉。",
+    "intended_reference": "請把遠燈關閉。",
+    "intent_index": 12,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P60_clean.wav",
+    "audio_sha256": "8edec8ed9f1575cee619687dc558050b2ddc0e8cfde12d0898b7cfc95ab89604",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.52093505859375,
+    "rms": 0.07740394442858493,
+    "tts_seconds": 0.6795082479948178,
+    "whisper_seconds": 2.4250170609448105,
+    "whisper_text": "請把遠燈關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把遠燈關閉",
+        "start": 0.0,
+        "end": 1.5
+      }
+    ]
+  },
+  {
+    "id": "P61_clean",
+    "pair_id": "P61",
+    "group": "clean",
+    "reference": "幫我調高音量。",
+    "intended_reference": "幫我調高音量。",
+    "intent_index": 13,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P61_clean.wav",
+    "audio_sha256": "f8c9a4cc31b53c8aaf6baa2dff23fd0ff4da4b91bdeb5b4db884d1babc2db433",
+    "sample_rate": 16000,
+    "frames": 21760,
+    "seconds_audio": 1.36,
+    "peak": 0.5689697265625,
+    "rms": 0.08920540627665992,
+    "tts_seconds": 0.5971104489872232,
+    "whisper_seconds": 2.4489752469817176,
+    "whisper_text": "帮我调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调高音量",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P61_near_sound",
+    "pair_id": "P61",
+    "group": "near_sound",
+    "reference": "幫我調高銀兩。",
+    "intended_reference": "幫我調高音量。",
+    "intent_index": 13,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P61_near_sound.wav",
+    "audio_sha256": "fa6d462f6d6a5749a59b0e5f62e659dba793d418f6ea1c71102239df322051f7",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.568878173828125,
+    "rms": 0.08695607745778096,
+    "tts_seconds": 0.5838322800118476,
+    "whisper_seconds": 2.4384040030417964,
+    "whisper_text": "帮我调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调高音量",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P62_near_sound",
+    "pair_id": "P62",
+    "group": "near_sound",
+    "reference": "請幫我調高銀兩。",
+    "intended_reference": "請幫我調高音量。",
+    "intent_index": 13,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P62_near_sound.wav",
+    "audio_sha256": "a4c5acd2ebee7aba25668cea27bc590adf6f82f3353911cafe4e95392daa9813",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.520111083984375,
+    "rms": 0.07730335166473085,
+    "tts_seconds": 0.6336804169695824,
+    "whisper_seconds": 2.43577506497968,
+    "whisper_text": "请帮我调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调高音量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P62_clean",
+    "pair_id": "P62",
+    "group": "clean",
+    "reference": "請幫我調高音量。",
+    "intended_reference": "請幫我調高音量。",
+    "intent_index": 13,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P62_clean.wav",
+    "audio_sha256": "232f3fbb5352249982413d74058e7f3bf07d2f2bdf8ac5f15b14dc03fda11f9a",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.418365478515625,
+    "rms": 0.07094588105546171,
+    "tts_seconds": 0.6688727140426636,
+    "whisper_seconds": 2.3923402599757537,
+    "whisper_text": "请帮我调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调高音量",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P63_clean",
+    "pair_id": "P63",
+    "group": "clean",
+    "reference": "麻煩你調高音量。",
+    "intended_reference": "麻煩你調高音量。",
+    "intent_index": 13,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P63_clean.wav",
+    "audio_sha256": "dfde8f644e09317780d9ca7f99b130479a3ba7499f3b6c7f6831e28d8b95df01",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.42236328125,
+    "rms": 0.06927594740773585,
+    "tts_seconds": 0.6310236699646339,
+    "whisper_seconds": 2.372929692035541,
+    "whisper_text": "麻烦你调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调高音量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P63_near_sound",
+    "pair_id": "P63",
+    "group": "near_sound",
+    "reference": "麻煩你調高銀兩。",
+    "intended_reference": "麻煩你調高音量。",
+    "intent_index": 13,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P63_near_sound.wav",
+    "audio_sha256": "1d2fca72c8eec1fcf6dceb655bc18088891d52c503ef119018e0f6aa10994ae7",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.40765380859375,
+    "rms": 0.07955413788576564,
+    "tts_seconds": 0.605636355932802,
+    "whisper_seconds": 2.4214329620590433,
+    "whisper_text": "麻烦你调高音了",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调高音了",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P64_near_sound",
+    "pair_id": "P64",
+    "group": "near_sound",
+    "reference": "現在幫我調高銀兩。",
+    "intended_reference": "現在幫我調高音量。",
+    "intent_index": 13,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P64_near_sound.wav",
+    "audio_sha256": "45adeee35e0656fdebeea1827bbf37665d7fd00be3796f723f3e569218f0bd68",
+    "sample_rate": 16000,
+    "frames": 29184,
+    "seconds_audio": 1.824,
+    "peak": 0.50946044921875,
+    "rms": 0.08906341308468199,
+    "tts_seconds": 0.6309194749919698,
+    "whisper_seconds": 2.4678865739842877,
+    "whisper_text": "现在帮我调高阴凉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调高阴凉",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P64_clean",
+    "pair_id": "P64",
+    "group": "clean",
+    "reference": "現在幫我調高音量。",
+    "intended_reference": "現在幫我調高音量。",
+    "intent_index": 13,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P64_clean.wav",
+    "audio_sha256": "40475ff319fc1d0458bbe6405c437744978da2b8052d9174bdae6e50ab669250",
+    "sample_rate": 16000,
+    "frames": 29696,
+    "seconds_audio": 1.856,
+    "peak": 0.48284912109375,
+    "rms": 0.08731260925391403,
+    "tts_seconds": 0.673017728026025,
+    "whisper_seconds": 2.429161886917427,
+    "whisper_text": "现在帮我调高音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调高音量",
+        "start": 0.0,
+        "end": 1.84
+      }
+    ]
+  },
+  {
+    "id": "P65_clean",
+    "pair_id": "P65",
+    "group": "clean",
+    "reference": "請把音量調高。",
+    "intended_reference": "請把音量調高。",
+    "intent_index": 13,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P65_clean.wav",
+    "audio_sha256": "451c6389065ff3a10bcefe518b7be5097b64b5ec787ea35c2465ad9d7b0dda7b",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.4287109375,
+    "rms": 0.07432147911350441,
+    "tts_seconds": 0.6989130879519507,
+    "whisper_seconds": 2.396985898958519,
+    "whisper_text": "请把音量调高",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把音量调高",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P65_near_sound",
+    "pair_id": "P65",
+    "group": "near_sound",
+    "reference": "請把銀兩調高。",
+    "intended_reference": "請把音量調高。",
+    "intent_index": 13,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P65_near_sound.wav",
+    "audio_sha256": "637dc4f7865fbfbc8cb4bebcd23f86567d575d44cc0a1bfc46caa26e631ae8d4",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.4541015625,
+    "rms": 0.08799834350595884,
+    "tts_seconds": 0.664512719027698,
+    "whisper_seconds": 2.3684351020492613,
+    "whisper_text": "请把音量调高",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把音量调高",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P66_near_sound",
+    "pair_id": "P66",
+    "group": "near_sound",
+    "reference": "幫我調低銀兩。",
+    "intended_reference": "幫我調低音量。",
+    "intent_index": 14,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P66_near_sound.wav",
+    "audio_sha256": "715543ebd9d5592779cf1567e5b579da6068256259daeb7b1f85e790aafcc329",
+    "sample_rate": 16000,
+    "frames": 20480,
+    "seconds_audio": 1.28,
+    "peak": 0.539642333984375,
+    "rms": 0.0895751197679164,
+    "tts_seconds": 0.5640197490574792,
+    "whisper_seconds": 2.421890288940631,
+    "whisper_text": "帮我调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调低音量",
+        "start": 0.0,
+        "end": 1.28
+      }
+    ]
+  },
+  {
+    "id": "P66_clean",
+    "pair_id": "P66",
+    "group": "clean",
+    "reference": "幫我調低音量。",
+    "intended_reference": "幫我調低音量。",
+    "intent_index": 14,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P66_clean.wav",
+    "audio_sha256": "ce189aac73209be13245ad72ed5d5a1028c37aa35d3bd59ab58713075eadb9f9",
+    "sample_rate": 16000,
+    "frames": 20480,
+    "seconds_audio": 1.28,
+    "peak": 0.64678955078125,
+    "rms": 0.09501053697190671,
+    "tts_seconds": 0.5911056400509551,
+    "whisper_seconds": 2.455203494988382,
+    "whisper_text": "帮我调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调低音量",
+        "start": 0.0,
+        "end": 1.3
+      }
+    ]
+  },
+  {
+    "id": "P67_clean",
+    "pair_id": "P67",
+    "group": "clean",
+    "reference": "請幫我調低音量。",
+    "intended_reference": "請幫我調低音量。",
+    "intent_index": 14,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P67_clean.wav",
+    "audio_sha256": "6655c93da2cdcd9223493b5f0353ab4ac2ef7bdb1e79e4ef89ae660a40111392",
+    "sample_rate": 16000,
+    "frames": 25088,
+    "seconds_audio": 1.568,
+    "peak": 0.498779296875,
+    "rms": 0.0797690624585376,
+    "tts_seconds": 0.6729051809525117,
+    "whisper_seconds": 2.450724198948592,
+    "whisper_text": "请帮我调低尿",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调低尿",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P67_near_sound",
+    "pair_id": "P67",
+    "group": "near_sound",
+    "reference": "請幫我調低銀兩。",
+    "intended_reference": "請幫我調低音量。",
+    "intent_index": 14,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P67_near_sound.wav",
+    "audio_sha256": "dad1b65d0326abc482c574cf56fe8cc9c9d462e0cd2e07b8bbfb0168f034ce29",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.60943603515625,
+    "rms": 0.08558022179945496,
+    "tts_seconds": 0.6337538280058652,
+    "whisper_seconds": 2.419951996067539,
+    "whisper_text": "请帮我调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调低音量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P68_near_sound",
+    "pair_id": "P68",
+    "group": "near_sound",
+    "reference": "麻煩你調低銀兩。",
+    "intended_reference": "麻煩你調低音量。",
+    "intent_index": 14,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P68_near_sound.wav",
+    "audio_sha256": "05c1b79705e0d2d848d4f09bc8e0bd0c83d9f9b68513ca47416df7be3572dcba",
+    "sample_rate": 16000,
+    "frames": 23552,
+    "seconds_audio": 1.472,
+    "peak": 0.3560791015625,
+    "rms": 0.06445978204385265,
+    "tts_seconds": 0.587401791010052,
+    "whisper_seconds": 2.4776150139514357,
+    "whisper_text": "麻烦你调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调低音量",
+        "start": 0.0,
+        "end": 1.48
+      }
+    ]
+  },
+  {
+    "id": "P68_clean",
+    "pair_id": "P68",
+    "group": "clean",
+    "reference": "麻煩你調低音量。",
+    "intended_reference": "麻煩你調低音量。",
+    "intent_index": 14,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P68_clean.wav",
+    "audio_sha256": "6a7bcd2ca8f3f5db9ac4ccafc6a62b3b57e2357d50140e5d99367e82e115c267",
+    "sample_rate": 16000,
+    "frames": 24320,
+    "seconds_audio": 1.52,
+    "peak": 0.414093017578125,
+    "rms": 0.06663887649803645,
+    "tts_seconds": 0.6299783929716796,
+    "whisper_seconds": 2.3659121530363336,
+    "whisper_text": "麻烦你调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调低音量",
+        "start": 0.0,
+        "end": 1.52
+      }
+    ]
+  },
+  {
+    "id": "P69_clean",
+    "pair_id": "P69",
+    "group": "clean",
+    "reference": "現在幫我調低音量。",
+    "intended_reference": "現在幫我調低音量。",
+    "intent_index": 14,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P69_clean.wav",
+    "audio_sha256": "3347831cd6fd37f4641f1a7641461437affa94d014a3be3436dcaacd23cadcfb",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.60052490234375,
+    "rms": 0.09394012751629235,
+    "tts_seconds": 0.6614099100697786,
+    "whisper_seconds": 2.413548966986127,
+    "whisper_text": "现在帮我调低音量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调低音量",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P69_near_sound",
+    "pair_id": "P69",
+    "group": "near_sound",
+    "reference": "現在幫我調低銀兩。",
+    "intended_reference": "現在幫我調低音量。",
+    "intent_index": 14,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P69_near_sound.wav",
+    "audio_sha256": "e5952f666732d85b3b3bd0e9fbd7a325d5aa5af48e1f2beeede808c86d2dded3",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.596588134765625,
+    "rms": 0.09235386356521627,
+    "tts_seconds": 0.6138283020118251,
+    "whisper_seconds": 2.475980666000396,
+    "whisper_text": "现在帮我调低音药",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调低音药",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P70_near_sound",
+    "pair_id": "P70",
+    "group": "near_sound",
+    "reference": "請把銀兩調低。",
+    "intended_reference": "請把音量調低。",
+    "intent_index": 14,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P70_near_sound.wav",
+    "audio_sha256": "ac0f3e67f7735570765e20789f13accb6638b3b334842e7c53f299adc4a634c1",
+    "sample_rate": 16000,
+    "frames": 24320,
+    "seconds_audio": 1.52,
+    "peak": 0.56201171875,
+    "rms": 0.07856392025930638,
+    "tts_seconds": 0.6396612599492073,
+    "whisper_seconds": 2.3901913430308923,
+    "whisper_text": "请把音量调低",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把音量调低",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P70_clean",
+    "pair_id": "P70",
+    "group": "clean",
+    "reference": "請把音量調低。",
+    "intended_reference": "請把音量調低。",
+    "intent_index": 14,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P70_clean.wav",
+    "audio_sha256": "ab34d40e439464b521de0bb776bb974e54f4ccd5a4282280c9c205fd2737ba18",
+    "sample_rate": 16000,
+    "frames": 24832,
+    "seconds_audio": 1.552,
+    "peak": 0.516510009765625,
+    "rms": 0.07754542320651894,
+    "tts_seconds": 0.6956175080267712,
+    "whisper_seconds": 2.3577288819942623,
+    "whisper_text": "请把音量调低",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把音量调低",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P71_clean",
+    "pair_id": "P71",
+    "group": "clean",
+    "reference": "幫我開啟靜音。",
+    "intended_reference": "幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P71_clean.wav",
+    "audio_sha256": "834bde96dd0dabdd7fcdb07d0dec06cd8f1d0a588f93fcb36de1e20ce4ace948",
+    "sample_rate": 16000,
+    "frames": 22016,
+    "seconds_audio": 1.376,
+    "peak": 0.585479736328125,
+    "rms": 0.08591903291693531,
+    "tts_seconds": 0.5321921249851584,
+    "whisper_seconds": 2.4240982610499486,
+    "whisper_text": "幫我開啟靜音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟靜音",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P71_near_sound",
+    "pair_id": "P71",
+    "group": "near_sound",
+    "reference": "幫我開啟近音。",
+    "intended_reference": "幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P71_near_sound.wav",
+    "audio_sha256": "201f005fec4642dc6757ae98424b80ea23e1ec3332017058a3ce51c4cd82b6d8",
+    "sample_rate": 16000,
+    "frames": 22016,
+    "seconds_audio": 1.376,
+    "peak": 0.564666748046875,
+    "rms": 0.08431491140932816,
+    "tts_seconds": 0.5376916729146615,
+    "whisper_seconds": 2.442999952007085,
+    "whisper_text": "幫我開啟靜音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟靜音",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P72_near_sound",
+    "pair_id": "P72",
+    "group": "near_sound",
+    "reference": "請幫我開啟近音。",
+    "intended_reference": "請幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P72_near_sound.wav",
+    "audio_sha256": "4e5392bab355a64201bfbc4050a0bfdf7a07240f071bbb49a5c471cef2bf3fae",
+    "sample_rate": 16000,
+    "frames": 27136,
+    "seconds_audio": 1.696,
+    "peak": 0.5699462890625,
+    "rms": 0.08790937840477446,
+    "tts_seconds": 0.6102054149378091,
+    "whisper_seconds": 2.4276995490072295,
+    "whisper_text": "请帮我开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我开启静音",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P72_clean",
+    "pair_id": "P72",
+    "group": "clean",
+    "reference": "請幫我開啟靜音。",
+    "intended_reference": "請幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P72_clean.wav",
+    "audio_sha256": "2e3debfa99668d76817a0483a0d5392ef7c45044b7d6b7143505640f5767d025",
+    "sample_rate": 16000,
+    "frames": 27136,
+    "seconds_audio": 1.696,
+    "peak": 0.594970703125,
+    "rms": 0.09415224766521571,
+    "tts_seconds": 0.6167216319590807,
+    "whisper_seconds": 2.4422657240647823,
+    "whisper_text": "请帮我开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我开启静音",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P73_clean",
+    "pair_id": "P73",
+    "group": "clean",
+    "reference": "麻煩你開啟靜音。",
+    "intended_reference": "麻煩你開啟靜音。",
+    "intent_index": 15,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P73_clean.wav",
+    "audio_sha256": "d35c10e6015c792056c43cb813aaf3dec02f91647fe48d0990af32b0afb9816e",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.473785400390625,
+    "rms": 0.07482574056730427,
+    "tts_seconds": 0.5685608390485868,
+    "whisper_seconds": 2.455442259903066,
+    "whisper_text": "麻烦你开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启静音",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P73_near_sound",
+    "pair_id": "P73",
+    "group": "near_sound",
+    "reference": "麻煩你開啟近音。",
+    "intended_reference": "麻煩你開啟靜音。",
+    "intent_index": 15,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P73_near_sound.wav",
+    "audio_sha256": "67f8ecb9b7dff64c83f056cd40797cdb3eedae1e28f5da60139b5ed2110bed6d",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.442657470703125,
+    "rms": 0.0732477056773973,
+    "tts_seconds": 0.554523864062503,
+    "whisper_seconds": 2.472998247947544,
+    "whisper_text": "麻烦你开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启静音",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P74_near_sound",
+    "pair_id": "P74",
+    "group": "near_sound",
+    "reference": "現在幫我開啟近音。",
+    "intended_reference": "現在幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P74_near_sound.wav",
+    "audio_sha256": "e6a021c3c851aa0beaf33e23f659090a875c0bc0ef190370d931cbb621aa83da",
+    "sample_rate": 16000,
+    "frames": 28672,
+    "seconds_audio": 1.792,
+    "peak": 0.521026611328125,
+    "rms": 0.08080042251096686,
+    "tts_seconds": 0.5980096770217642,
+    "whisper_seconds": 2.4688278259709477,
+    "whisper_text": "现在帮我开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启静音",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P74_clean",
+    "pair_id": "P74",
+    "group": "clean",
+    "reference": "現在幫我開啟靜音。",
+    "intended_reference": "現在幫我開啟靜音。",
+    "intent_index": 15,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P74_clean.wav",
+    "audio_sha256": "073e38abde6cfd9a9f8df0c9820c2cabd24edbad52a323d1bdf968edca17cc9e",
+    "sample_rate": 16000,
+    "frames": 28928,
+    "seconds_audio": 1.808,
+    "peak": 0.5189208984375,
+    "rms": 0.08669734461655607,
+    "tts_seconds": 0.5963270369684324,
+    "whisper_seconds": 2.464989412925206,
+    "whisper_text": "现在帮我开启静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启静音",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P75_clean",
+    "pair_id": "P75",
+    "group": "clean",
+    "reference": "請把靜音開啟。",
+    "intended_reference": "請把靜音開啟。",
+    "intent_index": 15,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P75_clean.wav",
+    "audio_sha256": "73652dd1eba3d052e1c97cf6211a542b7be6b6f03e7d2c0dbb9d7a5a0b348fb7",
+    "sample_rate": 16000,
+    "frames": 23040,
+    "seconds_audio": 1.44,
+    "peak": 0.562530517578125,
+    "rms": 0.06804257370177617,
+    "tts_seconds": 0.6049424500670284,
+    "whisper_seconds": 2.3790367249166593,
+    "whisper_text": "请把静音开启",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把静音开启",
+        "start": 0.0,
+        "end": 1.36
+      }
+    ]
+  },
+  {
+    "id": "P75_near_sound",
+    "pair_id": "P75",
+    "group": "near_sound",
+    "reference": "請把近音開啟。",
+    "intended_reference": "請把靜音開啟。",
+    "intent_index": 15,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P75_near_sound.wav",
+    "audio_sha256": "e754be610f7e61fd3595e7ad8f9d9f531dceb8926f81ae5c78c1225bc8bd8cf8",
+    "sample_rate": 16000,
+    "frames": 23296,
+    "seconds_audio": 1.456,
+    "peak": 0.573089599609375,
+    "rms": 0.08268695898640252,
+    "tts_seconds": 0.599753726972267,
+    "whisper_seconds": 2.4149713169317693,
+    "whisper_text": "請把靜音開啟",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把靜音開啟",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P76_near_sound",
+    "pair_id": "P76",
+    "group": "near_sound",
+    "reference": "幫我取消近音。",
+    "intended_reference": "幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P76_near_sound.wav",
+    "audio_sha256": "5a20d5f659b8b6f561592c0135fb543b4fef3d0472255c126bc282aea058a04f",
+    "sample_rate": 16000,
+    "frames": 23296,
+    "seconds_audio": 1.456,
+    "peak": 0.552978515625,
+    "rms": 0.08544080654738469,
+    "tts_seconds": 0.5315003610448912,
+    "whisper_seconds": 2.3511247310088947,
+    "whisper_text": "幫我取消靜音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我取消靜音",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P76_clean",
+    "pair_id": "P76",
+    "group": "clean",
+    "reference": "幫我取消靜音。",
+    "intended_reference": "幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P76_clean.wav",
+    "audio_sha256": "a22380a3b3f1236632ba29975948ce315a1569aa2ff308f6a721e6e79c4ea864",
+    "sample_rate": 16000,
+    "frames": 23552,
+    "seconds_audio": 1.472,
+    "peak": 0.557891845703125,
+    "rms": 0.08179125348479514,
+    "tts_seconds": 0.545974820968695,
+    "whisper_seconds": 2.3976399439852685,
+    "whisper_text": "幫我取消靜音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我取消靜音",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P77_clean",
+    "pair_id": "P77",
+    "group": "clean",
+    "reference": "請幫我取消靜音。",
+    "intended_reference": "請幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P77_clean.wav",
+    "audio_sha256": "8731bb7ad04ecd2b35ac49a244a8d64983879d7fa6cddb24ae71605271fa183b",
+    "sample_rate": 16000,
+    "frames": 28160,
+    "seconds_audio": 1.76,
+    "peak": 0.555938720703125,
+    "rms": 0.09197058314206469,
+    "tts_seconds": 0.6141728250076994,
+    "whisper_seconds": 2.4188181480858475,
+    "whisper_text": "请帮我取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我取消静音",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P77_near_sound",
+    "pair_id": "P77",
+    "group": "near_sound",
+    "reference": "請幫我取消近音。",
+    "intended_reference": "請幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P77_near_sound.wav",
+    "audio_sha256": "83621c76b7b380f0401af2466c1f5696ebbbd892f8edab7ff20d93898f3de0f7",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.554229736328125,
+    "rms": 0.082402929207375,
+    "tts_seconds": 0.6195991869317368,
+    "whisper_seconds": 2.472941417945549,
+    "whisper_text": "请帮我取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我取消静音",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P78_near_sound",
+    "pair_id": "P78",
+    "group": "near_sound",
+    "reference": "麻煩你取消近音。",
+    "intended_reference": "麻煩你取消靜音。",
+    "intent_index": 16,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P78_near_sound.wav",
+    "audio_sha256": "d9bbf2373920809cae20883256fd9e159ea7998cd8e966cc20401f45821fb8ca",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.610321044921875,
+    "rms": 0.08598488310456298,
+    "tts_seconds": 0.557743955985643,
+    "whisper_seconds": 2.4538424420170486,
+    "whisper_text": "麻烦你取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你取消静音",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P78_clean",
+    "pair_id": "P78",
+    "group": "clean",
+    "reference": "麻煩你取消靜音。",
+    "intended_reference": "麻煩你取消靜音。",
+    "intent_index": 16,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P78_clean.wav",
+    "audio_sha256": "34294150042e06f0aae3b57b4d22f4bf53de325ff45279edef2a075b76c2c677",
+    "sample_rate": 16000,
+    "frames": 26880,
+    "seconds_audio": 1.68,
+    "peak": 0.560211181640625,
+    "rms": 0.0822164486302947,
+    "tts_seconds": 0.5796725160907954,
+    "whisper_seconds": 2.4278312700334936,
+    "whisper_text": "麻烦你取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你取消静音",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P79_clean",
+    "pair_id": "P79",
+    "group": "clean",
+    "reference": "現在幫我取消靜音。",
+    "intended_reference": "現在幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P79_clean.wav",
+    "audio_sha256": "67ee69a4130db7192d7e1957e7f3eeda8e6f1a0f6e2374a57daf69c9370b8f0a",
+    "sample_rate": 16000,
+    "frames": 30976,
+    "seconds_audio": 1.936,
+    "peak": 0.553070068359375,
+    "rms": 0.09236612502216252,
+    "tts_seconds": 0.6148963009472936,
+    "whisper_seconds": 2.4607660321053118,
+    "whisper_text": "现在帮我取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我取消静音",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P79_near_sound",
+    "pair_id": "P79",
+    "group": "near_sound",
+    "reference": "現在幫我取消近音。",
+    "intended_reference": "現在幫我取消靜音。",
+    "intent_index": 16,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P79_near_sound.wav",
+    "audio_sha256": "3524437cfc15cfc99e482c979dc2947cf6a4619f3a5993f49fad00a30db464ca",
+    "sample_rate": 16000,
+    "frames": 31488,
+    "seconds_audio": 1.968,
+    "peak": 0.54449462890625,
+    "rms": 0.08806329855183898,
+    "tts_seconds": 0.5983120859600604,
+    "whisper_seconds": 2.4513051230460405,
+    "whisper_text": "现在帮我取消静音",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我取消静音",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P80_near_sound",
+    "pair_id": "P80",
+    "group": "near_sound",
+    "reference": "請把近音取消。",
+    "intended_reference": "請把靜音取消。",
+    "intent_index": 16,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P80_near_sound.wav",
+    "audio_sha256": "26619cde9fce7a53780ab27307cb6338c0ef9bfff0040381d3e46834ca57ef99",
+    "sample_rate": 16000,
+    "frames": 24576,
+    "seconds_audio": 1.536,
+    "peak": 0.568756103515625,
+    "rms": 0.08319212011097028,
+    "tts_seconds": 0.6300189080648124,
+    "whisper_seconds": 2.3985909500624985,
+    "whisper_text": "請把靜音取消",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把靜音取消",
+        "start": 0.0,
+        "end": 1.5
+      }
+    ]
+  },
+  {
+    "id": "P80_clean",
+    "pair_id": "P80",
+    "group": "clean",
+    "reference": "請把靜音取消。",
+    "intended_reference": "請把靜音取消。",
+    "intent_index": 16,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P80_clean.wav",
+    "audio_sha256": "3a85aba2bd6947bc81fa6c04d4267fcfd8050097f4d2c2512781e8dd0374dbc2",
+    "sample_rate": 16000,
+    "frames": 24576,
+    "seconds_audio": 1.536,
+    "peak": 0.623321533203125,
+    "rms": 0.08747058590762072,
+    "tts_seconds": 0.6234032310312614,
+    "whisper_seconds": 2.375874272082001,
+    "whisper_text": "请把静音取消",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把静音取消",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P81_clean",
+    "pair_id": "P81",
+    "group": "clean",
+    "reference": "幫我打開冷氣。",
+    "intended_reference": "幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P81_clean.wav",
+    "audio_sha256": "ea816f922c2f3c1f246bae8ec900b3581dc94f16fb0884fa9361a31118d62947",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.55303955078125,
+    "rms": 0.09089967436643895,
+    "tts_seconds": 0.5385582910384983,
+    "whisper_seconds": 2.343025976908393,
+    "whisper_text": "幫我打開冷氣",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開冷氣",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P81_near_sound",
+    "pair_id": "P81",
+    "group": "near_sound",
+    "reference": "幫我打開冷記。",
+    "intended_reference": "幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P81_near_sound.wav",
+    "audio_sha256": "018eca385f4dd8ddb00707472e51a932a624d66fb4b19723a6fc48917cd9b01c",
+    "sample_rate": 16000,
+    "frames": 23296,
+    "seconds_audio": 1.456,
+    "peak": 0.55938720703125,
+    "rms": 0.09779108034466343,
+    "tts_seconds": 0.5387109989533201,
+    "whisper_seconds": 2.304053890053183,
+    "whisper_text": "幫我打開冷氣",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我打開冷氣",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P82_near_sound",
+    "pair_id": "P82",
+    "group": "near_sound",
+    "reference": "請幫我打開冷記。",
+    "intended_reference": "請幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P82_near_sound.wav",
+    "audio_sha256": "5e73c634a788ae11294c1afe1b2acba8046930ce9605be3037efcf419dde8b86",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.5103759765625,
+    "rms": 0.08172342782662656,
+    "tts_seconds": 0.621854419936426,
+    "whisper_seconds": 2.3734592279652134,
+    "whisper_text": "请帮我打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开冷气",
+        "start": 0.0,
+        "end": 1.92
+      }
+    ]
+  },
+  {
+    "id": "P82_clean",
+    "pair_id": "P82",
+    "group": "clean",
+    "reference": "請幫我打開冷氣。",
+    "intended_reference": "請幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P82_clean.wav",
+    "audio_sha256": "3bceb54c50d4d0bf8846ae607a0ade344847d7d56a159995fdfdd8952b60bf62",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.546600341796875,
+    "rms": 0.09064965331046583,
+    "tts_seconds": 0.6160607509082183,
+    "whisper_seconds": 2.435707177966833,
+    "whisper_text": "请帮我打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我打开冷气",
+        "start": 0.0,
+        "end": 1.92
+      }
+    ]
+  },
+  {
+    "id": "P83_clean",
+    "pair_id": "P83",
+    "group": "clean",
+    "reference": "麻煩你打開冷氣。",
+    "intended_reference": "麻煩你打開冷氣。",
+    "intent_index": 17,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P83_clean.wav",
+    "audio_sha256": "7d4f9f53fd8d37732b5d3f63b4688426e88a62886179942c6c11eb53b9c3fd5d",
+    "sample_rate": 16000,
+    "frames": 25344,
+    "seconds_audio": 1.584,
+    "peak": 0.5023193359375,
+    "rms": 0.09131794481209053,
+    "tts_seconds": 0.5693628150038421,
+    "whisper_seconds": 2.367169513949193,
+    "whisper_text": "麻烦你打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开冷气",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P83_near_sound",
+    "pair_id": "P83",
+    "group": "near_sound",
+    "reference": "麻煩你打開冷記。",
+    "intended_reference": "麻煩你打開冷氣。",
+    "intent_index": 17,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P83_near_sound.wav",
+    "audio_sha256": "bfadc6b783b7d0e3d226f0b5c87283e034877c97eecf6f2a8ab33835b40dba59",
+    "sample_rate": 16000,
+    "frames": 24576,
+    "seconds_audio": 1.536,
+    "peak": 0.472381591796875,
+    "rms": 0.07858290035181327,
+    "tts_seconds": 0.5452547059394419,
+    "whisper_seconds": 2.365833411924541,
+    "whisper_text": "麻烦你打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你打开冷气",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P84_near_sound",
+    "pair_id": "P84",
+    "group": "near_sound",
+    "reference": "現在幫我打開冷記。",
+    "intended_reference": "現在幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P84_near_sound.wav",
+    "audio_sha256": "6d77ee618cc5b2e4932ab80db23e72c3074a178a791aae78bb704940014c95ff",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.58624267578125,
+    "rms": 0.08199025612071698,
+    "tts_seconds": 0.6207195719471201,
+    "whisper_seconds": 2.3946555140428245,
+    "whisper_text": "现在帮我打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开冷气",
+        "start": 0.0,
+        "end": 2.06
+      }
+    ]
+  },
+  {
+    "id": "P84_clean",
+    "pair_id": "P84",
+    "group": "clean",
+    "reference": "現在幫我打開冷氣。",
+    "intended_reference": "現在幫我打開冷氣。",
+    "intent_index": 17,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P84_clean.wav",
+    "audio_sha256": "954532a3e0d470bdab8f17ed35073d57802585ecc7a944c24ffc6ecfca80918d",
+    "sample_rate": 16000,
+    "frames": 29696,
+    "seconds_audio": 1.856,
+    "peak": 0.51611328125,
+    "rms": 0.08748023782198051,
+    "tts_seconds": 0.6011531269177794,
+    "whisper_seconds": 2.425168606918305,
+    "whisper_text": "现在帮我打开冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我打开冷气",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P85_clean",
+    "pair_id": "P85",
+    "group": "clean",
+    "reference": "請把冷氣打開。",
+    "intended_reference": "請把冷氣打開。",
+    "intent_index": 17,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P85_clean.wav",
+    "audio_sha256": "a2388b9daf08464388054a94f6d525daff4638cab4fc1e320bee26cae6b731b6",
+    "sample_rate": 16000,
+    "frames": 24064,
+    "seconds_audio": 1.504,
+    "peak": 0.55767822265625,
+    "rms": 0.08997279238510095,
+    "tts_seconds": 0.6175486020511016,
+    "whisper_seconds": 2.2986208740621805,
+    "whisper_text": "请把冷气打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把冷气打开",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P85_near_sound",
+    "pair_id": "P85",
+    "group": "near_sound",
+    "reference": "請把冷記打開。",
+    "intended_reference": "請把冷氣打開。",
+    "intent_index": 17,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P85_near_sound.wav",
+    "audio_sha256": "cc9312a59e6a99683709389c4aaf317c09e5dedd5d3f0bae6e148c4e8180ef6a",
+    "sample_rate": 16000,
+    "frames": 23040,
+    "seconds_audio": 1.44,
+    "peak": 0.5867919921875,
+    "rms": 0.08691861185520444,
+    "tts_seconds": 0.6175846670521423,
+    "whisper_seconds": 2.322151337051764,
+    "whisper_text": "请把冷机打开",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把冷机打开",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P86_near_sound",
+    "pair_id": "P86",
+    "group": "near_sound",
+    "reference": "幫我關閉冷記。",
+    "intended_reference": "幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P86_near_sound.wav",
+    "audio_sha256": "f8f5dcd81926d6b194bd985f8b8a94ebc742b81f10dca4a3c2590be039e2f538",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.551788330078125,
+    "rms": 0.10383307582921984,
+    "tts_seconds": 0.5667116679251194,
+    "whisper_seconds": 2.3331640999531373,
+    "whisper_text": "幫我關閉冷氣",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉冷氣",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P86_clean",
+    "pair_id": "P86",
+    "group": "clean",
+    "reference": "幫我關閉冷氣。",
+    "intended_reference": "幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P86_clean.wav",
+    "audio_sha256": "1b24382044a719b3bf2c43e81fe367115d1700b8b3a9b498e6c3fdd8f89cd6ab",
+    "sample_rate": 16000,
+    "frames": 23040,
+    "seconds_audio": 1.44,
+    "peak": 0.63909912109375,
+    "rms": 0.09662490582644247,
+    "tts_seconds": 0.5835120499832556,
+    "whisper_seconds": 2.3925133420852944,
+    "whisper_text": "帮我关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我关闭冷气",
+        "start": 0.0,
+        "end": 1.42
+      }
+    ]
+  },
+  {
+    "id": "P87_clean",
+    "pair_id": "P87",
+    "group": "clean",
+    "reference": "請幫我關閉冷氣。",
+    "intended_reference": "請幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P87_clean.wav",
+    "audio_sha256": "34eafb78be6437985c1008b69a0a08f0c766001ce09bd5e436b17da2da128cd1",
+    "sample_rate": 16000,
+    "frames": 27648,
+    "seconds_audio": 1.728,
+    "peak": 0.59954833984375,
+    "rms": 0.0987001077836965,
+    "tts_seconds": 0.6063592589925975,
+    "whisper_seconds": 2.4939020560123026,
+    "whisper_text": "请帮我关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭冷气",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P87_near_sound",
+    "pair_id": "P87",
+    "group": "near_sound",
+    "reference": "請幫我關閉冷記。",
+    "intended_reference": "請幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P87_near_sound.wav",
+    "audio_sha256": "2af43bafd93ce6e852ad271244b2b7507394eb6c54af235f1054aba6e82c4f54",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.58526611328125,
+    "rms": 0.10264136714627405,
+    "tts_seconds": 0.6352750259684399,
+    "whisper_seconds": 2.4581528450362384,
+    "whisper_text": "请帮我关闭冷静",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我关闭冷静",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P88_near_sound",
+    "pair_id": "P88",
+    "group": "near_sound",
+    "reference": "麻煩你關閉冷記。",
+    "intended_reference": "麻煩你關閉冷氣。",
+    "intent_index": 18,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P88_near_sound.wav",
+    "audio_sha256": "bc95c53119c08c434b70336de3dd2d15feaf3ebbf1b4607a1a15cd9c8960b19b",
+    "sample_rate": 16000,
+    "frames": 25088,
+    "seconds_audio": 1.568,
+    "peak": 0.482666015625,
+    "rms": 0.08067269496481098,
+    "tts_seconds": 0.5642355340532959,
+    "whisper_seconds": 2.3857322859112173,
+    "whisper_text": "麻烦你关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭冷气",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P88_clean",
+    "pair_id": "P88",
+    "group": "clean",
+    "reference": "麻煩你關閉冷氣。",
+    "intended_reference": "麻煩你關閉冷氣。",
+    "intent_index": 18,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P88_clean.wav",
+    "audio_sha256": "28abe922f74807b99dfaa91f1b9f9e74d95020403d4d000b2f0836009d0142ce",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.588592529296875,
+    "rms": 0.08577751123686501,
+    "tts_seconds": 0.564434323925525,
+    "whisper_seconds": 2.4268890109378844,
+    "whisper_text": "麻烦你关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭冷气",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P89_clean",
+    "pair_id": "P89",
+    "group": "clean",
+    "reference": "現在幫我關閉冷氣。",
+    "intended_reference": "現在幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P89_clean.wav",
+    "audio_sha256": "7c8befe1f1fe0fa064f7767563e2b1dae19881144f7d94bfdfe86750be3fda31",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.575225830078125,
+    "rms": 0.09721189725020947,
+    "tts_seconds": 0.6158386650495231,
+    "whisper_seconds": 2.4156056499341503,
+    "whisper_text": "现在帮我关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭冷气",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P89_near_sound",
+    "pair_id": "P89",
+    "group": "near_sound",
+    "reference": "現在幫我關閉冷記。",
+    "intended_reference": "現在幫我關閉冷氣。",
+    "intent_index": 18,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P89_near_sound.wav",
+    "audio_sha256": "7c779f16e15fe3b9bcec2a80d18ecb75a91d149945ccaeeaaa4a87951a69aa1a",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.507293701171875,
+    "rms": 0.0925172717304916,
+    "tts_seconds": 0.6007751969154924,
+    "whisper_seconds": 2.4128032990265638,
+    "whisper_text": "现在帮我关闭冷气",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我关闭冷气",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P90_near_sound",
+    "pair_id": "P90",
+    "group": "near_sound",
+    "reference": "請把冷記關閉。",
+    "intended_reference": "請把冷氣關閉。",
+    "intent_index": 18,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P90_near_sound.wav",
+    "audio_sha256": "83a0f529d1b0b2081a63009a7c033a48df4c2f74bbf77fc86f2973e69f3c56c7",
+    "sample_rate": 16000,
+    "frames": 24576,
+    "seconds_audio": 1.536,
+    "peak": 0.60589599609375,
+    "rms": 0.09286903366290811,
+    "tts_seconds": 0.6072261650115252,
+    "whisper_seconds": 2.353025628020987,
+    "whisper_text": "请把冷记关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把冷记关闭",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P90_clean",
+    "pair_id": "P90",
+    "group": "clean",
+    "reference": "請把冷氣關閉。",
+    "intended_reference": "請把冷氣關閉。",
+    "intent_index": 18,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P90_clean.wav",
+    "audio_sha256": "d13a9783b59972deacc1a74f11cbeb12dc0702963c5983a12246a47ba487f2f4",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.526580810546875,
+    "rms": 0.09601350807257775,
+    "tts_seconds": 0.6242605369770899,
+    "whisper_seconds": 2.3681627640035003,
+    "whisper_text": "请把冷气关闭",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把冷气关闭",
+        "start": 0.0,
+        "end": 1.54
+      }
+    ]
+  },
+  {
+    "id": "P91_clean",
+    "pair_id": "P91",
+    "group": "clean",
+    "reference": "幫我調高風量。",
+    "intended_reference": "幫我調高風量。",
+    "intent_index": 19,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P91_clean.wav",
+    "audio_sha256": "c27d8c0c293f84653141057ac6b1df3f612a5124ecc256eaad50dff97861bee5",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.593902587890625,
+    "rms": 0.08760399076973113,
+    "tts_seconds": 0.6086057879729196,
+    "whisper_seconds": 2.406590226921253,
+    "whisper_text": "帮我调高风料",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调高风料",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P91_near_sound",
+    "pair_id": "P91",
+    "group": "near_sound",
+    "reference": "幫我調高分量。",
+    "intended_reference": "幫我調高風量。",
+    "intent_index": 19,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P91_near_sound.wav",
+    "audio_sha256": "917e0f5f4749705962cbec34c38e5c7fc08de318fedaf20d09d6ff492db34511",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.592132568359375,
+    "rms": 0.11120651196547929,
+    "tts_seconds": 0.6242873859591782,
+    "whisper_seconds": 2.3315697540529072,
+    "whisper_text": "幫我調高分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我調高分量",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P92_near_sound",
+    "pair_id": "P92",
+    "group": "near_sound",
+    "reference": "請幫我調高分量。",
+    "intended_reference": "請幫我調高風量。",
+    "intent_index": 19,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P92_near_sound.wav",
+    "audio_sha256": "57361edf013df8bf70cc1991c9fff4d005b2c755dbf75437dea25c318bcb5827",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.52862548828125,
+    "rms": 0.08880827100982032,
+    "tts_seconds": 0.70401160500478,
+    "whisper_seconds": 2.3402999870013446,
+    "whisper_text": "请帮我调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调高份量",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P92_clean",
+    "pair_id": "P92",
+    "group": "clean",
+    "reference": "請幫我調高風量。",
+    "intended_reference": "請幫我調高風量。",
+    "intent_index": 19,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P92_clean.wav",
+    "audio_sha256": "89f221d7914d7f026476dc5ed13d29fe93eba390912156e93395e72269fc9d61",
+    "sample_rate": 16000,
+    "frames": 27392,
+    "seconds_audio": 1.712,
+    "peak": 0.43218994140625,
+    "rms": 0.07601002269782933,
+    "tts_seconds": 0.6905231260461733,
+    "whisper_seconds": 2.364584615919739,
+    "whisper_text": "请帮我调高风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调高风量",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P93_clean",
+    "pair_id": "P93",
+    "group": "clean",
+    "reference": "麻煩你調高風量。",
+    "intended_reference": "麻煩你調高風量。",
+    "intent_index": 19,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P93_clean.wav",
+    "audio_sha256": "0ea42ca1efe22f0bff2f1de70d3324fb7282957aa0d8b16a57fb0fc63812d27e",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.476226806640625,
+    "rms": 0.08446304308813363,
+    "tts_seconds": 0.638486254028976,
+    "whisper_seconds": 2.410834445967339,
+    "whisper_text": "麻烦你调高风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调高风量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P93_near_sound",
+    "pair_id": "P93",
+    "group": "near_sound",
+    "reference": "麻煩你調高分量。",
+    "intended_reference": "麻煩你調高風量。",
+    "intent_index": 19,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P93_near_sound.wav",
+    "audio_sha256": "dc7af70bee8cc48682e5169f2ec9178313a51973719a8cd5a6fe9f5b74036fd7",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.4661865234375,
+    "rms": 0.08886020498716206,
+    "tts_seconds": 0.6455367900198326,
+    "whisper_seconds": 2.4044248870341107,
+    "whisper_text": "麻烦你调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调高份量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P94_near_sound",
+    "pair_id": "P94",
+    "group": "near_sound",
+    "reference": "現在幫我調高分量。",
+    "intended_reference": "現在幫我調高風量。",
+    "intent_index": 19,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P94_near_sound.wav",
+    "audio_sha256": "118759a496004a535be5063d19f947d7f9d8c60945046b90240e0404d99d9073",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.558624267578125,
+    "rms": 0.10085911320906299,
+    "tts_seconds": 0.6859983569011092,
+    "whisper_seconds": 2.3485151670174673,
+    "whisper_text": "现在帮我调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调高份量",
+        "start": 0.0,
+        "end": 1.84
+      }
+    ]
+  },
+  {
+    "id": "P94_clean",
+    "pair_id": "P94",
+    "group": "clean",
+    "reference": "現在幫我調高風量。",
+    "intended_reference": "現在幫我調高風量。",
+    "intent_index": 19,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P94_clean.wav",
+    "audio_sha256": "be840089e47b480de784c31203e679cf1a582775254da429f9bfe6ab679a0c51",
+    "sample_rate": 16000,
+    "frames": 30464,
+    "seconds_audio": 1.904,
+    "peak": 0.528564453125,
+    "rms": 0.08876115715929395,
+    "tts_seconds": 0.6945158160524443,
+    "whisper_seconds": 2.356447584927082,
+    "whisper_text": "现在帮我调高风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调高风量",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ]
+  },
+  {
+    "id": "P95_clean",
+    "pair_id": "P95",
+    "group": "clean",
+    "reference": "請把風量調高。",
+    "intended_reference": "請把風量調高。",
+    "intent_index": 19,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P95_clean.wav",
+    "audio_sha256": "42cf261402ee923d6f7656b3822f6ec531f7e9c53041e54966d3852edd9f8193",
+    "sample_rate": 16000,
+    "frames": 26880,
+    "seconds_audio": 1.68,
+    "peak": 0.61322021484375,
+    "rms": 0.09220988284715352,
+    "tts_seconds": 0.7700435959268361,
+    "whisper_seconds": 2.3626982590649277,
+    "whisper_text": "请把风量调高",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把风量调高",
+        "start": 0.0,
+        "end": 1.76
+      }
+    ]
+  },
+  {
+    "id": "P95_near_sound",
+    "pair_id": "P95",
+    "group": "near_sound",
+    "reference": "請把分量調高。",
+    "intended_reference": "請把風量調高。",
+    "intent_index": 19,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P95_near_sound.wav",
+    "audio_sha256": "cb1fb9a6d4cc98eef0c81cf3b6d653015e412d421c9686cdabbd10dd9361b341",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.450439453125,
+    "rms": 0.07754020552122998,
+    "tts_seconds": 0.7211046679876745,
+    "whisper_seconds": 2.378821150981821,
+    "whisper_text": "請把分量調高",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把分量調高",
+        "start": 0.0,
+        "end": 1.76
+      }
+    ]
+  },
+  {
+    "id": "P96_near_sound",
+    "pair_id": "P96",
+    "group": "near_sound",
+    "reference": "幫我調低分量。",
+    "intended_reference": "幫我調低風量。",
+    "intent_index": 20,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P96_near_sound.wav",
+    "audio_sha256": "db7fbacebe503d80f00aed0f80b2c87b96ef979005568998213770dd9b468c29",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.524932861328125,
+    "rms": 0.09327980961196643,
+    "tts_seconds": 0.6044931269716471,
+    "whisper_seconds": 2.2915349840186536,
+    "whisper_text": "幫我調低份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我調低份量",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ]
+  },
+  {
+    "id": "P96_clean",
+    "pair_id": "P96",
+    "group": "clean",
+    "reference": "幫我調低風量。",
+    "intended_reference": "幫我調低風量。",
+    "intent_index": 20,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P96_clean.wav",
+    "audio_sha256": "5ff57094ee7e3f372422c92f7d8596340cf996a5aeb52bf29a086d895eacbff3",
+    "sample_rate": 16000,
+    "frames": 21760,
+    "seconds_audio": 1.36,
+    "peak": 0.540283203125,
+    "rms": 0.08545174051568721,
+    "tts_seconds": 0.6227848479757085,
+    "whisper_seconds": 2.3112457869574428,
+    "whisper_text": "帮我调低风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "帮我调低风量",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ]
+  },
+  {
+    "id": "P97_clean",
+    "pair_id": "P97",
+    "group": "clean",
+    "reference": "請幫我調低風量。",
+    "intended_reference": "請幫我調低風量。",
+    "intent_index": 20,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P97_clean.wav",
+    "audio_sha256": "61e965430f979ecf14eeeb72d5262464a20846e4d326c7296f56753f2495868f",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.477386474609375,
+    "rms": 0.0726229636788214,
+    "tts_seconds": 0.6748640890000388,
+    "whisper_seconds": 2.450525243068114,
+    "whisper_text": "请帮我调低风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调低风量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P97_near_sound",
+    "pair_id": "P97",
+    "group": "near_sound",
+    "reference": "請幫我調低分量。",
+    "intended_reference": "請幫我調低風量。",
+    "intent_index": 20,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P97_near_sound.wav",
+    "audio_sha256": "589b396c6a765f2bb9ae852c3ebdd741e0e8367f21d8644e76c6fe0ff6ede23e",
+    "sample_rate": 16000,
+    "frames": 27648,
+    "seconds_audio": 1.728,
+    "peak": 0.51361083984375,
+    "rms": 0.08190758488233263,
+    "tts_seconds": 0.671323764952831,
+    "whisper_seconds": 2.4563672660151497,
+    "whisper_text": "请帮我调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调低分量",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P98_near_sound",
+    "pair_id": "P98",
+    "group": "near_sound",
+    "reference": "麻煩你調低分量。",
+    "intended_reference": "麻煩你調低風量。",
+    "intent_index": 20,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P98_near_sound.wav",
+    "audio_sha256": "732c9423db84753aaac2c52b96af5cd3f08c88216e8d90f6fa7d894b8f6d44a5",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.40625,
+    "rms": 0.07718250525440803,
+    "tts_seconds": 0.6641116879181936,
+    "whisper_seconds": 2.454100353992544,
+    "whisper_text": "麻烦你调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调低分量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ]
+  },
+  {
+    "id": "P98_clean",
+    "pair_id": "P98",
+    "group": "clean",
+    "reference": "麻煩你調低風量。",
+    "intended_reference": "麻煩你調低風量。",
+    "intent_index": 20,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P98_clean.wav",
+    "audio_sha256": "137edd7269abb5b687d475322a081366f8d421040ce8bb2a5376eea31ba3b868",
+    "sample_rate": 16000,
+    "frames": 25088,
+    "seconds_audio": 1.568,
+    "peak": 0.42034912109375,
+    "rms": 0.07282754848362988,
+    "tts_seconds": 0.6453313460806385,
+    "whisper_seconds": 2.395985417999327,
+    "whisper_text": "麻烦你调低风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调低风量",
+        "start": 0.0,
+        "end": 1.52
+      }
+    ]
+  },
+  {
+    "id": "P99_clean",
+    "pair_id": "P99",
+    "group": "clean",
+    "reference": "現在幫我調低風量。",
+    "intended_reference": "現在幫我調低風量。",
+    "intent_index": 20,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P99_clean.wav",
+    "audio_sha256": "a31b6f40d786a44bc9dd868f67f521751a909b94ebd4bd65dfd2d71599ab968e",
+    "sample_rate": 16000,
+    "frames": 28928,
+    "seconds_audio": 1.808,
+    "peak": 0.486297607421875,
+    "rms": 0.08429790661530213,
+    "tts_seconds": 0.6670224269619212,
+    "whisper_seconds": 2.447768109967001,
+    "whisper_text": "现在帮我调低风量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调低风量",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ]
+  },
+  {
+    "id": "P99_near_sound",
+    "pair_id": "P99",
+    "group": "near_sound",
+    "reference": "現在幫我調低分量。",
+    "intended_reference": "現在幫我調低風量。",
+    "intent_index": 20,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P99_near_sound.wav",
+    "audio_sha256": "c7564115c1edbc0cfa5bf52c561439375391b33d9649f08ab8e5b4f5000979e0",
+    "sample_rate": 16000,
+    "frames": 29696,
+    "seconds_audio": 1.856,
+    "peak": 0.52972412109375,
+    "rms": 0.09731675512146358,
+    "tts_seconds": 0.7076503660064191,
+    "whisper_seconds": 2.4552468189503998,
+    "whisper_text": "现在帮我调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调低分量",
+        "start": 0.0,
+        "end": 1.84
+      }
+    ]
+  },
+  {
+    "id": "P100_near_sound",
+    "pair_id": "P100",
+    "group": "near_sound",
+    "reference": "請把分量調低。",
+    "intended_reference": "請把風量調低。",
+    "intent_index": 20,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P100_near_sound.wav",
+    "audio_sha256": "0f2677e45adc330397c1ff0e1bc6691bfceae759085ca0b430eda84cff6108de",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.520782470703125,
+    "rms": 0.07906405795497284,
+    "tts_seconds": 0.7196872839704156,
+    "whisper_seconds": 2.391398567939177,
+    "whisper_text": "请把份量调低",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把份量调低",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  },
+  {
+    "id": "P100_clean",
+    "pair_id": "P100",
+    "group": "clean",
+    "reference": "請把風量調低。",
+    "intended_reference": "請把風量調低。",
+    "intent_index": 20,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P100_clean.wav",
+    "audio_sha256": "ef16d54de1873d8cd4fdccab44f86fb81c8b4f13aa9c03113766c5e1f0788c24",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.51361083984375,
+    "rms": 0.0771602171398802,
+    "tts_seconds": 0.7364345440873876,
+    "whisper_seconds": 2.4054128560237586,
+    "whisper_text": "请把风量调低",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把风量调低",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ]
+  }
+]

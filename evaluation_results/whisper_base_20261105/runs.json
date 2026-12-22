@@ -1,0 +1,898 @@
+[
+  {
+    "run": 0,
+    "warmup": true,
+    "branch": "control",
+    "backend": "whisper",
+    "prompt": "請開啟天窗",
+    "transcript": "請開啟天窗。",
+    "actual_branch": "control",
+    "asr_s": 1.8328730340581387,
+    "wtl_stages": {},
+    "classify_s": 4.695353123941459,
+    "classify_metrics": {
+      "elapsed_seconds": 4.657445476972498,
+      "tokens_per_second": 6.441299237602895,
+      "usage": {
+        "prompt_tokens": 3289,
+        "completion_tokens": 30,
+        "total_tokens": 3319
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.0013383369660004973,
+    "branch_s": 0.0013490250566974282,
+    "total_s": 6.529575183056295,
+    "answer_metrics": null,
+    "reply": "",
+    "mode": "dry_run_ready",
+    "routes": [
+      {
+        "label": 11,
+        "command_code": "0601",
+        "legacy_name": "0601_window_top_on",
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "open"
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0601') → canbus_window_top(6)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x341",
+          "data": [
+            "0x05",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請開啟天窗。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.657445476972498,
+        "tokens_per_second": 6.441299237602895,
+        "usage": {
+          "prompt_tokens": 3289,
+          "completion_tokens": 30,
+          "total_tokens": 3319
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 0,
+    "warmup": true,
+    "branch": "repair",
+    "backend": "whisper",
+    "prompt": "電動車無法充電，要怎麼檢查",
+    "transcript": "電動車無法充電，要怎麼檢查？。",
+    "actual_branch": "repair",
+    "asr_s": 0.5904495060676709,
+    "wtl_stages": {},
+    "classify_s": 4.3415325010428205,
+    "classify_metrics": {
+      "elapsed_seconds": 4.323813091032207,
+      "tokens_per_second": 7.863429635873394,
+      "usage": {
+        "prompt_tokens": 3294,
+        "completion_tokens": 34,
+        "total_tokens": 3328
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.05640819494146854,
+    "answer_s": 1.6640406101942062e-06,
+    "router_s": 0.0,
+    "branch_s": 0.056419203989207745,
+    "total_s": 4.988401211099699,
+    "answer_metrics": null,
+    "reply": "步驟1：檢查接頭端子狀況\n警告：若要進行高壓電系統維修工作，請務必先執行系統斷電程序。請參閱3-XX，“維修前的斷電程序＂。\n1. 將電源開關OFF。\n2. 拆開電池組所有的線束接頭。\n3. 檢查所有的線束接頭端子是否有損壞、彎曲、退出或是腐蝕的現象。\n判定：\n是 → 修理線束或接頭。\n否 → 到2。\n步驟2：檢查鋰離子電池組冷卻迴路狀況\n1. 檢查鋰離子電池組冷卻迴路是否有洩漏。請參閱27-XX，“鋰離子電池組冷卻液位檢查＂。\n判定：\n是 → 維修鋰離子電池組冷卻迴路。\n否 → 更換鋰離子電池組。請參閱07-XX，“鋰離子電池組的拆卸與安裝＂。",
+    "mode": "named_fault_original",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "電池組溫度過高",
+      "intent": "repair",
+      "fault_id": "battery_overheat",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "電動車無法充電，要怎麼檢查？。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.323813091032207,
+        "tokens_per_second": 7.863429635873394,
+        "usage": {
+          "prompt_tokens": 3294,
+          "completion_tokens": 34,
+          "total_tokens": 3328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 0,
+    "warmup": true,
+    "branch": "conversation",
+    "backend": "whisper",
+    "prompt": "你好，請介紹一下你自己",
+    "transcript": "你好請介紹一下你自己。",
+    "actual_branch": "conversation",
+    "asr_s": 0.46953099803067744,
+    "wtl_stages": {},
+    "classify_s": 4.506065222900361,
+    "classify_metrics": {
+      "elapsed_seconds": 4.4907703849021345,
+      "tokens_per_second": 8.684478754718143,
+      "usage": {
+        "prompt_tokens": 3291,
+        "completion_tokens": 39,
+        "total_tokens": 3330
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 1.7018259830074385,
+    "router_s": 0.0,
+    "branch_s": 1.7018468159949407,
+    "total_s": 6.677443036925979,
+    "answer_metrics": {
+      "usage": {
+        "prompt_tokens": 104,
+        "completion_tokens": 46,
+        "total_tokens": 150
+      },
+      "elapsed_seconds": 1.6996984439902008,
+      "tokens_per_second": 27.06362423443226
+    },
+    "reply": "你好，我是車內語音助理，專為駕駛者提供安全、便捷的語音控制服務。我能在車內輕鬆控制音樂、通話、導航及車輛設定，讓您的旅程更加輕鬆自在。",
+    "mode": "",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "你好，我是中英車載語音路由器。我可以協助您控制車輛功能、檢查故障或處理其他車載需求。",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.4907703849021345,
+        "tokens_per_second": 8.684478754718143,
+        "usage": {
+          "prompt_tokens": 3291,
+          "completion_tokens": 39,
+          "total_tokens": 3330
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 1,
+    "warmup": false,
+    "branch": "control",
+    "backend": "whisper",
+    "prompt": "請開啟天窗",
+    "transcript": "請開啟天窗。",
+    "actual_branch": "control",
+    "asr_s": 1.0563295650063083,
+    "wtl_stages": {},
+    "classify_s": 4.189009369001724,
+    "classify_metrics": {
+      "elapsed_seconds": 4.176116253016517,
+      "tokens_per_second": 7.183708063282536,
+      "usage": {
+        "prompt_tokens": 3289,
+        "completion_tokens": 30,
+        "total_tokens": 3319
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.0012777589727193117,
+    "branch_s": 0.0012879030546173453,
+    "total_s": 5.246626837062649,
+    "answer_metrics": null,
+    "reply": "",
+    "mode": "dry_run_ready",
+    "routes": [
+      {
+        "label": 11,
+        "command_code": "0601",
+        "legacy_name": "0601_window_top_on",
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "open"
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0601') → canbus_window_top(6)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x341",
+          "data": [
+            "0x05",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請開啟天窗。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.176116253016517,
+        "tokens_per_second": 7.183708063282536,
+        "usage": {
+          "prompt_tokens": 3289,
+          "completion_tokens": 30,
+          "total_tokens": 3319
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 1,
+    "warmup": false,
+    "branch": "repair",
+    "backend": "whisper",
+    "prompt": "電動車無法充電，要怎麼檢查",
+    "transcript": "電動車無法充電，要怎麼檢查？。",
+    "actual_branch": "repair",
+    "asr_s": 0.5308939690003172,
+    "wtl_stages": {},
+    "classify_s": 4.355983429006301,
+    "classify_metrics": {
+      "elapsed_seconds": 4.340817266958766,
+      "tokens_per_second": 7.8326264177945575,
+      "usage": {
+        "prompt_tokens": 3294,
+        "completion_tokens": 34,
+        "total_tokens": 3328
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.039702570997178555,
+    "answer_s": 1.919921487569809e-06,
+    "router_s": 0.0,
+    "branch_s": 0.03971498704049736,
+    "total_s": 4.926592385047115,
+    "answer_metrics": null,
+    "reply": "步驟1：檢查接頭端子狀況\n警告：若要進行高壓電系統維修工作，請務必先執行系統斷電程序。請參閱3-XX，“維修前的斷電程序＂。\n1. 將電源開關OFF。\n2. 拆開電池組所有的線束接頭。\n3. 檢查所有的線束接頭端子是否有損壞、彎曲、退出或是腐蝕的現象。\n判定：\n是 → 修理線束或接頭。\n否 → 到2。\n步驟2：檢查鋰離子電池組冷卻迴路狀況\n1. 檢查鋰離子電池組冷卻迴路是否有洩漏。請參閱27-XX，“鋰離子電池組冷卻液位檢查＂。\n判定：\n是 → 維修鋰離子電池組冷卻迴路。\n否 → 更換鋰離子電池組。請參閱07-XX，“鋰離子電池組的拆卸與安裝＂。",
+    "mode": "named_fault_original",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "電池組溫度過高",
+      "intent": "repair",
+      "fault_id": "battery_overheat",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "電動車無法充電，要怎麼檢查？。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.340817266958766,
+        "tokens_per_second": 7.8326264177945575,
+        "usage": {
+          "prompt_tokens": 3294,
+          "completion_tokens": 34,
+          "total_tokens": 3328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 1,
+    "warmup": false,
+    "branch": "conversation",
+    "backend": "whisper",
+    "prompt": "你好，請介紹一下你自己",
+    "transcript": "你好請介紹一下你自己。",
+    "actual_branch": "conversation",
+    "asr_s": 0.46561025991104543,
+    "wtl_stages": {},
+    "classify_s": 4.560736781102605,
+    "classify_metrics": {
+      "elapsed_seconds": 4.543759213993326,
+      "tokens_per_second": 8.583201301665033,
+      "usage": {
+        "prompt_tokens": 3291,
+        "completion_tokens": 39,
+        "total_tokens": 3330
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 1.7472052309894934,
+    "router_s": 0.0,
+    "branch_s": 1.7472252309089527,
+    "total_s": 6.773572271922603,
+    "answer_metrics": {
+      "usage": {
+        "prompt_tokens": 104,
+        "completion_tokens": 46,
+        "total_tokens": 150
+      },
+      "elapsed_seconds": 1.7452043810626492,
+      "tokens_per_second": 26.357944375541134
+    },
+    "reply": "你好，我是車內語音助理，專為駕駛者提供安全、便捷的語音控制服務。我能在車內輕鬆控制音樂、通話、導航及車輛設定，讓您的旅程更加輕鬆自在。",
+    "mode": "",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "你好，我是中英車載語音路由器。我可以協助您控制車輛功能、檢查故障或處理其他車載需求。",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.543759213993326,
+        "tokens_per_second": 8.583201301665033,
+        "usage": {
+          "prompt_tokens": 3291,
+          "completion_tokens": 39,
+          "total_tokens": 3330
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 2,
+    "warmup": false,
+    "branch": "control",
+    "backend": "whisper",
+    "prompt": "請開啟天窗",
+    "transcript": "請開啟天窗。",
+    "actual_branch": "control",
+    "asr_s": 1.0333021180704236,
+    "wtl_stages": {},
+    "classify_s": 4.210372595000081,
+    "classify_metrics": {
+      "elapsed_seconds": 4.197646363987587,
+      "tokens_per_second": 7.1468621695662,
+      "usage": {
+        "prompt_tokens": 3289,
+        "completion_tokens": 30,
+        "total_tokens": 3319
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.00128716800827533,
+    "branch_s": 0.0012966080103069544,
+    "total_s": 5.244971321080811,
+    "answer_metrics": null,
+    "reply": "",
+    "mode": "dry_run_ready",
+    "routes": [
+      {
+        "label": 11,
+        "command_code": "0601",
+        "legacy_name": "0601_window_top_on",
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "open"
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0601') → canbus_window_top(6)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x341",
+          "data": [
+            "0x05",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請開啟天窗。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.197646363987587,
+        "tokens_per_second": 7.1468621695662,
+        "usage": {
+          "prompt_tokens": 3289,
+          "completion_tokens": 30,
+          "total_tokens": 3319
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 2,
+    "warmup": false,
+    "branch": "repair",
+    "backend": "whisper",
+    "prompt": "電動車無法充電，要怎麼檢查",
+    "transcript": "電動車無法充電，要怎麼檢查？。",
+    "actual_branch": "repair",
+    "asr_s": 0.5696941459318623,
+    "wtl_stages": {},
+    "classify_s": 4.34880775003694,
+    "classify_metrics": {
+      "elapsed_seconds": 4.330003674025647,
+      "tokens_per_second": 7.852187332762668,
+      "usage": {
+        "prompt_tokens": 3294,
+        "completion_tokens": 34,
+        "total_tokens": 3328
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.05816302099265158,
+    "answer_s": 2.8479844331741333e-06,
+    "router_s": 0.0,
+    "branch_s": 0.058177773957140744,
+    "total_s": 4.976679669925943,
+    "answer_metrics": null,
+    "reply": "步驟1：檢查接頭端子狀況\n警告：若要進行高壓電系統維修工作，請務必先執行系統斷電程序。請參閱3-XX，“維修前的斷電程序＂。\n1. 將電源開關OFF。\n2. 拆開電池組所有的線束接頭。\n3. 檢查所有的線束接頭端子是否有損壞、彎曲、退出或是腐蝕的現象。\n判定：\n是 → 修理線束或接頭。\n否 → 到2。\n步驟2：檢查鋰離子電池組冷卻迴路狀況\n1. 檢查鋰離子電池組冷卻迴路是否有洩漏。請參閱27-XX，“鋰離子電池組冷卻液位檢查＂。\n判定：\n是 → 維修鋰離子電池組冷卻迴路。\n否 → 更換鋰離子電池組。請參閱07-XX，“鋰離子電池組的拆卸與安裝＂。",
+    "mode": "named_fault_original",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "電池組溫度過高",
+      "intent": "repair",
+      "fault_id": "battery_overheat",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "電動車無法充電，要怎麼檢查？。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.330003674025647,
+        "tokens_per_second": 7.852187332762668,
+        "usage": {
+          "prompt_tokens": 3294,
+          "completion_tokens": 34,
+          "total_tokens": 3328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 2,
+    "warmup": false,
+    "branch": "conversation",
+    "backend": "whisper",
+    "prompt": "你好，請介紹一下你自己",
+    "transcript": "你好請介紹一下你自己。",
+    "actual_branch": "conversation",
+    "asr_s": 0.5009344819700345,
+    "wtl_stages": {},
+    "classify_s": 4.557922295993194,
+    "classify_metrics": {
+      "elapsed_seconds": 4.5410402830457315,
+      "tokens_per_second": 8.588340461459685,
+      "usage": {
+        "prompt_tokens": 3291,
+        "completion_tokens": 39,
+        "total_tokens": 3330
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 1.7380082950694486,
+    "router_s": 0.0,
+    "branch_s": 1.738028583000414,
+    "total_s": 6.796885360963643,
+    "answer_metrics": {
+      "usage": {
+        "prompt_tokens": 104,
+        "completion_tokens": 46,
+        "total_tokens": 150
+      },
+      "elapsed_seconds": 1.7360001819906756,
+      "tokens_per_second": 26.497693074692936
+    },
+    "reply": "你好，我是車內語音助理，專為駕駛者提供安全、便捷的語音控制服務。我能在車內輕鬆控制音樂、通話、導航及車輛設定，讓您的旅程更加輕鬆自在。",
+    "mode": "",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "你好，我是中英車載語音路由器。我可以協助您控制車輛功能、檢查故障或處理其他車載需求。",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.5410402830457315,
+        "tokens_per_second": 8.588340461459685,
+        "usage": {
+          "prompt_tokens": 3291,
+          "completion_tokens": 39,
+          "total_tokens": 3330
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 3,
+    "warmup": false,
+    "branch": "control",
+    "backend": "whisper",
+    "prompt": "請開啟天窗",
+    "transcript": "請開啟天窗。",
+    "actual_branch": "control",
+    "asr_s": 1.0693604990374297,
+    "wtl_stages": {},
+    "classify_s": 4.234479632927105,
+    "classify_metrics": {
+      "elapsed_seconds": 4.220996038988233,
+      "tokens_per_second": 7.107327209714929,
+      "usage": {
+        "prompt_tokens": 3289,
+        "completion_tokens": 30,
+        "total_tokens": 3319
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.001284767990000546,
+    "branch_s": 0.0012946560746058822,
+    "total_s": 5.30513478803914,
+    "answer_metrics": null,
+    "reply": "",
+    "mode": "dry_run_ready",
+    "routes": [
+      {
+        "label": 11,
+        "command_code": "0601",
+        "legacy_name": "0601_window_top_on",
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "open"
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0601') → canbus_window_top(6)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x341",
+          "data": [
+            "0x05",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請開啟天窗。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.220996038988233,
+        "tokens_per_second": 7.107327209714929,
+        "usage": {
+          "prompt_tokens": 3289,
+          "completion_tokens": 30,
+          "total_tokens": 3319
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 3,
+    "warmup": false,
+    "branch": "repair",
+    "backend": "whisper",
+    "prompt": "電動車無法充電，要怎麼檢查",
+    "transcript": "電動車無法充電，要怎麼檢查？。",
+    "actual_branch": "repair",
+    "asr_s": 0.5317382729845122,
+    "wtl_stages": {},
+    "classify_s": 4.398228142061271,
+    "classify_metrics": {
+      "elapsed_seconds": 4.3817955809645355,
+      "tokens_per_second": 7.759376121447411,
+      "usage": {
+        "prompt_tokens": 3294,
+        "completion_tokens": 34,
+        "total_tokens": 3328
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.06495349097531289,
+    "answer_s": 1.4720717445015907e-06,
+    "router_s": 0.0,
+    "branch_s": 0.06496094702742994,
+    "total_s": 4.994927362073213,
+    "answer_metrics": null,
+    "reply": "步驟1：檢查接頭端子狀況\n警告：若要進行高壓電系統維修工作，請務必先執行系統斷電程序。請參閱3-XX，“維修前的斷電程序＂。\n1. 將電源開關OFF。\n2. 拆開電池組所有的線束接頭。\n3. 檢查所有的線束接頭端子是否有損壞、彎曲、退出或是腐蝕的現象。\n判定：\n是 → 修理線束或接頭。\n否 → 到2。\n步驟2：檢查鋰離子電池組冷卻迴路狀況\n1. 檢查鋰離子電池組冷卻迴路是否有洩漏。請參閱27-XX，“鋰離子電池組冷卻液位檢查＂。\n判定：\n是 → 維修鋰離子電池組冷卻迴路。\n否 → 更換鋰離子電池組。請參閱07-XX，“鋰離子電池組的拆卸與安裝＂。",
+    "mode": "named_fault_original",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "電池組溫度過高",
+      "intent": "repair",
+      "fault_id": "battery_overheat",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "電動車無法充電，要怎麼檢查？。"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.3817955809645355,
+        "tokens_per_second": 7.759376121447411,
+        "usage": {
+          "prompt_tokens": 3294,
+          "completion_tokens": 34,
+          "total_tokens": 3328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  },
+  {
+    "run": 3,
+    "warmup": false,
+    "branch": "conversation",
+    "backend": "whisper",
+    "prompt": "你好，請介紹一下你自己",
+    "transcript": "你好請介紹一下你自己。",
+    "actual_branch": "conversation",
+    "asr_s": 0.5351430280134082,
+    "wtl_stages": {},
+    "classify_s": 4.570904516032897,
+    "classify_metrics": {
+      "elapsed_seconds": 4.552029623067938,
+      "tokens_per_second": 8.567606810457248,
+      "usage": {
+        "prompt_tokens": 3291,
+        "completion_tokens": 39,
+        "total_tokens": 3330
+      },
+      "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+    },
+    "retrieval_s": 0.0,
+    "answer_s": 1.6622763589257374,
+    "router_s": 0.0,
+    "branch_s": 1.6622961029643193,
+    "total_s": 6.768343647010624,
+    "answer_metrics": {
+      "usage": {
+        "prompt_tokens": 104,
+        "completion_tokens": 46,
+        "total_tokens": 150
+      },
+      "elapsed_seconds": 1.6603222619742155,
+      "tokens_per_second": 27.70546480856279
+    },
+    "reply": "你好，我是車內語音助理，專為駕駛者提供安全、便捷的語音控制服務。我能在車內輕鬆控制音樂、通話、導航及車輛設定，讓您的旅程更加輕鬆自在。",
+    "mode": "",
+    "routes": [],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "你好，我是中英車載語音路由器。我可以協助您控制車輛功能、檢查故障或處理其他車載需求。",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1589,
+        "catalog_chars": 4831,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.552029623067938,
+        "tokens_per_second": 8.567606810457248,
+        "usage": {
+          "prompt_tokens": 3291,
+          "completion_tokens": 39,
+          "total_tokens": 3330
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    }
+  }
+]

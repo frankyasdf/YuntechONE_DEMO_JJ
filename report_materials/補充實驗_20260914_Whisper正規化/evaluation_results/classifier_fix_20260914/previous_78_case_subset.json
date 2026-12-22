@@ -1,0 +1,12 @@
+{
+  "n": 78,
+  "previous_accepted": 69,
+  "accepted": 75,
+  "skill_correct": 46,
+  "failure_ids": [
+    "P01_near_sound",
+    "P64_near_sound",
+    "P87_near_sound"
+  ],
+  "note": "Same earlier post-hoc exclusions and mute/decrease acceptance; not the full 100-case rate."
+}

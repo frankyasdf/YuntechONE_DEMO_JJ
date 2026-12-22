@@ -1,0 +1,51 @@
+{
+  "created_local": "2026-09-12T13:45:31+0800",
+  "python": "3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:28:59) [GCC 12.3.0]",
+  "platform": "Linux-5.15.148-tegra-aarch64-with-glibc2.35",
+  "source_kind": "synthetic_speech_single_voice",
+  "tts": {
+    "model": "PrimeTTS v2 Xinran",
+    "speed": 1.0,
+    "zh_gain_db": 3.0,
+    "peak_limit": 0.98,
+    "num_threads": 4
+  },
+  "whisper": {
+    "model": "faster-whisper-medium",
+    "device": "cuda",
+    "compute_type": "int8_float16",
+    "language": "auto, production fallback",
+    "beam_size": 1,
+    "vad_filter": true
+  },
+  "qwen": {
+    "model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+    "n_ctx": 8192,
+    "n_gpu_layers": -1,
+    "source_language": "zh (known corpus language)"
+  },
+  "input_processing": "TTS WAV directly; no speaker/microphone, no added noise, no recorder DSP",
+  "reference_status": "authored synthesis prompts; not independently listened/transcribed",
+  "timing_scope": "models loaded in separate processes; load time separate; no warmup request; not end-to-end latency",
+  "manifest_sha256": "6b56755485dbd6682aaa8bf8395655872c459e3854aa9100cff1502966260450",
+  "frozen_evaluation_sha256": "5a157414ae5634488cc84200c21da406fb7a87c108e330784678e15abafa307b",
+  "sources_sha256": {
+    "/home/nvidia/YuntechONE_DEMO_JJ/dual_language_tts.py": "4405bf584a27e9add1ed2fea6e4ff3ec5c2988db56122df81a9c8356e887ce4b",
+    "/home/nvidia/YuntechONE_DEMO_JJ/llm_intent_classifier.py": "c296bc365427e171ff01ee2e2af93e743ac92deef27bc4e93c51f95c27a611d5",
+    "/home/nvidia/YuntechONE_DEMO_JJ/skill_registry.py": "5e3b2dafb9ce72b2832feb385670adb94f476fca45e02f164f7a2c7fc521ddc3",
+    "/home/nvidia/YuntechONE_DEMO_JJ/demov4.2_orin.py": "a62a5f8c759cda04febd234a008c46b4c002c8531e0f86e40a152d538d4fe111",
+    "/home/nvidia/Unlimited-OCR/local_llm.py": "c4bf131cf8dd11830c87de1e6c8c034f3a67dd60d1e7d55180ec2f2568629582"
+  },
+  "versions": {
+    "faster-whisper": "1.2.1",
+    "ctranslate2": "4.8.1",
+    "onnxruntime": "1.23.2",
+    "sherpa-onnx": "1.13.4",
+    "llama-cpp-python": "0.3.34",
+    "numpy": "1.26.4",
+    "soundfile": "0.14.0"
+  },
+  "tts_load_seconds": 21.54207344399765,
+  "asr_load_seconds": 5.948820461053401,
+  "qwen_load_seconds": 4.180996745941229
+}

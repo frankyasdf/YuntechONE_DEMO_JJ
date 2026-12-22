@@ -1,0 +1,1952 @@
+[
+  {
+    "id": "P41_near_sound",
+    "pair_id": "P41",
+    "group": "near_sound",
+    "reference": "幫我開啟鏡登。",
+    "intended_reference": "幫我開啟近燈。",
+    "intent_index": 9,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P41_near_sound.wav",
+    "audio_sha256": "81be08eeb731a38ed90b65f109a4602c9d4c94ed5b2e704f9f6671d3680b3ff7",
+    "sample_rate": 16000,
+    "frames": 21248,
+    "seconds_audio": 1.328,
+    "peak": 0.557403564453125,
+    "rms": 0.08558765521480474,
+    "tts_seconds": 0.16117517405655235,
+    "whisper_seconds": 2.425371577963233,
+    "whisper_text": "幫我開啟警燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟警燈",
+        "start": 0.0,
+        "end": 1.28
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.turn_signal.set",
+          "arguments": {
+            "side": "off"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開警燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "幫我開啟警燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8656304199248552,
+        "tokens_per_second": 8.278080551896643,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 32,
+          "total_tokens": 2345
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開警燈",
+    "qwen_seconds": 3.8795366080012172,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 2,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.turn_signal.set",
+        "arguments": {
+          "side": "off"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "依使用者要求排除警燈"
+  },
+  {
+    "id": "P46_near_sound",
+    "pair_id": "P46",
+    "group": "near_sound",
+    "reference": "幫我關閉鏡登。",
+    "intended_reference": "幫我關閉近燈。",
+    "intent_index": 10,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P46_near_sound.wav",
+    "audio_sha256": "1420d4df0de367a86098c7589af7711a12a094b74c7e65f19a9fdb564ab0964f",
+    "sample_rate": 16000,
+    "frames": 22784,
+    "seconds_audio": 1.424,
+    "peak": 0.540435791015625,
+    "rms": 0.09139282461329126,
+    "tts_seconds": 0.5669367250520736,
+    "whisper_seconds": 2.3839532519923523,
+    "whisper_text": "幫我關閉警燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉警燈",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.turn_signal.set",
+          "arguments": {
+            "side": "off"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉警燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "幫我關閉警燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8867622269317508,
+        "tokens_per_second": 8.233073733779985,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 32,
+          "total_tokens": 2345
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉警燈",
+    "qwen_seconds": 3.8994463329436257,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 3,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 2,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.turn_signal.set",
+        "arguments": {
+          "side": "off"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "依使用者要求排除警燈"
+  },
+  {
+    "id": "P51_near_sound",
+    "pair_id": "P51",
+    "group": "near_sound",
+    "reference": "幫我開啟圓燈。",
+    "intended_reference": "幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P51_near_sound.wav",
+    "audio_sha256": "c69b2255433ebd18fab787e0fe64743733e99d7dbd918ea58df691f702f46b09",
+    "sample_rate": 16000,
+    "frames": 21760,
+    "seconds_audio": 1.36,
+    "peak": 0.510009765625,
+    "rms": 0.07693403866813539,
+    "tts_seconds": 0.1716738409595564,
+    "whisper_seconds": 2.47173226904124,
+    "whisper_text": "幫我開啟圓燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我開啟圓燈",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開近燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "幫我開啟圓燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8418181659653783,
+        "tokens_per_second": 8.069096105231797,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 31,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開近燈",
+    "qwen_seconds": 3.8517380009870976,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": true
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P52_near_sound",
+    "pair_id": "P52",
+    "group": "near_sound",
+    "reference": "請幫我開啟圓燈。",
+    "intended_reference": "請幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P52_near_sound.wav",
+    "audio_sha256": "8979de568a20e2b84755dc383bc64f0e25e1665234c80537e1a7a45c86c9bef1",
+    "sample_rate": 16000,
+    "frames": 26368,
+    "seconds_audio": 1.648,
+    "peak": 0.581573486328125,
+    "rms": 0.08160306092762924,
+    "tts_seconds": 0.5586098979692906,
+    "whisper_seconds": 2.4469860929530114,
+    "whisper_text": "請幫我開啟圓燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我開啟圓燈",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "打開圓燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "打開圓燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.825580967008136,
+        "tokens_per_second": 7.841946166796735,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 30,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開圓燈",
+    "qwen_seconds": 3.839037223951891,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P53_near_sound",
+    "pair_id": "P53",
+    "group": "near_sound",
+    "reference": "麻煩你開啟圓燈。",
+    "intended_reference": "麻煩你開啟遠燈。",
+    "intent_index": 11,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P53_near_sound.wav",
+    "audio_sha256": "765c944f4d3d68a3afe375ffa44fdfde896941dd55379d18b79c785f0bf888a3",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.45111083984375,
+    "rms": 0.0706304799792899,
+    "tts_seconds": 0.18579030595719814,
+    "whisper_seconds": 2.4754805070115253,
+    "whisper_text": "麻烦你开启原灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你开启原灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "打開近燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "打開近燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.809647778980434,
+        "tokens_per_second": 7.8747437402280855,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 30,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開近燈",
+    "qwen_seconds": 3.82342954701744,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P54_near_sound",
+    "pair_id": "P54",
+    "group": "near_sound",
+    "reference": "現在幫我開啟圓燈。",
+    "intended_reference": "現在幫我開啟遠燈。",
+    "intent_index": 11,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P54_near_sound.wav",
+    "audio_sha256": "f1be52a85367febc77953b3fd88f288be96899e26b13230aae2043840e378032",
+    "sample_rate": 16000,
+    "frames": 28416,
+    "seconds_audio": 1.776,
+    "peak": 0.53375244140625,
+    "rms": 0.07405516784051329,
+    "tts_seconds": 0.20576050598174334,
+    "whisper_seconds": 2.4997372289653867,
+    "whisper_text": "现在帮我开启圆灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我开启圆灯",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.turn_signal.set",
+          "arguments": {
+            "side": "right"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開右方向燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "现在帮我开启圆灯"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.9249953239923343,
+        "tokens_per_second": 8.66243070206175,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 34,
+          "total_tokens": 2348
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開右方向燈",
+    "qwen_seconds": 3.93914622196462,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 7,
+    "spoken_reference_characters": 8,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.turn_signal.set",
+        "arguments": {
+          "side": "right"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P55_near_sound",
+    "pair_id": "P55",
+    "group": "near_sound",
+    "reference": "請把圓燈開啟。",
+    "intended_reference": "請把遠燈開啟。",
+    "intent_index": 11,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P55_near_sound.wav",
+    "audio_sha256": "78f07a19e023063f2cd61353e16ea2b338f72ef3bba4a438e52b08575f37c5ce",
+    "sample_rate": 16000,
+    "frames": 24320,
+    "seconds_audio": 1.52,
+    "peak": 0.488494873046875,
+    "rms": 0.07029036610703264,
+    "tts_seconds": 0.5746902909595519,
+    "whisper_seconds": 2.434419562923722,
+    "whisper_text": "請把原燈開啟",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把原燈開啟",
+        "start": 0.0,
+        "end": 1.5
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "請把近燈開啟",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請把原燈開啟"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.943378248019144,
+        "tokens_per_second": 8.622048878288314,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 34,
+          "total_tokens": 2348
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "請把近燈開啟",
+    "qwen_seconds": 3.959455762989819,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 1,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": true
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P56_near_sound",
+    "pair_id": "P56",
+    "group": "near_sound",
+    "reference": "幫我關閉圓燈。",
+    "intended_reference": "幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P56_near_sound.wav",
+    "audio_sha256": "63e1e47acbfe619d6a592fa474b1daf2baba016c99b1dabc18e310c3deeb1a44",
+    "sample_rate": 16000,
+    "frames": 22272,
+    "seconds_audio": 1.392,
+    "peak": 0.600372314453125,
+    "rms": 0.09525998226663596,
+    "tts_seconds": 0.5391713930293918,
+    "whisper_seconds": 2.4328036459628493,
+    "whisper_text": "幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我關閉原燈",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉近燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "關閉近燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.7704223740147427,
+        "tokens_per_second": 7.956668252012314,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 30,
+          "total_tokens": 2343
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉近燈",
+    "qwen_seconds": 3.7852456130785868,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 3,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P57_near_sound",
+    "pair_id": "P57",
+    "group": "near_sound",
+    "reference": "請幫我關閉圓燈。",
+    "intended_reference": "請幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P57_near_sound.wav",
+    "audio_sha256": "edd0d23e1595759763ff830811e850cd4db0a7e708dc83032fbbcfb4a2ee486f",
+    "sample_rate": 16000,
+    "frames": 27136,
+    "seconds_audio": 1.696,
+    "peak": 0.530426025390625,
+    "rms": 0.08176236564765625,
+    "tts_seconds": 0.6104436920722947,
+    "whisper_seconds": 2.4505005669780076,
+    "whisper_text": "請幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請幫我關閉原燈",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉近燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "關閉近燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.7984572870191187,
+        "tokens_per_second": 7.897943226194029,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 30,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉近燈",
+    "qwen_seconds": 3.813468307023868,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P58_near_sound",
+    "pair_id": "P58",
+    "group": "near_sound",
+    "reference": "麻煩你關閉圓燈。",
+    "intended_reference": "麻煩你關閉遠燈。",
+    "intent_index": 12,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P58_near_sound.wav",
+    "audio_sha256": "52eb4101ffe5d568f72180acf21b6abf4d0f05a2079033d840026195ea857c5b",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.412200927734375,
+    "rms": 0.07050070751215719,
+    "tts_seconds": 0.573247657972388,
+    "whisper_seconds": 2.47752345004119,
+    "whisper_text": "麻烦你关闭原灯",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你关闭原灯",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉近燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "關閉近燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.749749434995465,
+        "tokens_per_second": 8.000534574395177,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 30,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉近燈",
+    "qwen_seconds": 3.7617916020099074,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P59_near_sound",
+    "pair_id": "P59",
+    "group": "near_sound",
+    "reference": "現在幫我關閉圓燈。",
+    "intended_reference": "現在幫我關閉遠燈。",
+    "intent_index": 12,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P59_near_sound.wav",
+    "audio_sha256": "0e88ed499ab4117d6f4785a76ac6c3151b992b6c4d6144ecab2076ee6077f463",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.455291748046875,
+    "rms": 0.08291291892812608,
+    "tts_seconds": 0.6139312480809167,
+    "whisper_seconds": 2.4235445379745215,
+    "whisper_text": "現在幫我關閉原燈",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "現在幫我關閉原燈",
+        "start": 0.0,
+        "end": 2.0
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉近燈",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "關閉近燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.7944264529505745,
+        "tokens_per_second": 7.906333242187834,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 30,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉近燈",
+    "qwen_seconds": 3.808900785050355,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 8,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P60_near_sound",
+    "pair_id": "P60",
+    "group": "near_sound",
+    "reference": "請把圓燈關閉。",
+    "intended_reference": "請把遠燈關閉。",
+    "intent_index": 12,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P60_near_sound.wav",
+    "audio_sha256": "858a2b02807f398e66aa07e9c41dd0a846e01116bc7dfa1ab70d89225fbb6249",
+    "sample_rate": 16000,
+    "frames": 25600,
+    "seconds_audio": 1.6,
+    "peak": 0.442474365234375,
+    "rms": 0.06829464128711632,
+    "tts_seconds": 0.6579072179738432,
+    "whisper_seconds": 2.415290414937772,
+    "whisper_text": "請把原燈關閉",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把原燈關閉",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": false
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉近燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請把原燈關閉"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8936424979474396,
+        "tokens_per_second": 8.21852545960987,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 32,
+          "total_tokens": 2346
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉近燈",
+    "qwen_seconds": 3.90877595404163,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": false
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "原燈／圓燈：遠燈、原始燈種之間有歧義，整類排除"
+  },
+  {
+    "id": "P91_near_sound",
+    "pair_id": "P91",
+    "group": "near_sound",
+    "reference": "幫我調高分量。",
+    "intended_reference": "幫我調高風量。",
+    "intent_index": 19,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P91_near_sound.wav",
+    "audio_sha256": "917e0f5f4749705962cbec34c38e5c7fc08de318fedaf20d09d6ff492db34511",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.592132568359375,
+    "rms": 0.11120651196547929,
+    "tts_seconds": 0.6242873859591782,
+    "whisper_seconds": 2.3315697540529072,
+    "whisper_text": "幫我調高分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我調高分量",
+        "start": 0.0,
+        "end": 1.34
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "increase"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "提高音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "幫我調高分量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.7922037199605256,
+        "tokens_per_second": 7.910967399270491,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 30,
+          "total_tokens": 2343
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "提高音量",
+    "qwen_seconds": 3.803913717973046,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P92_near_sound",
+    "pair_id": "P92",
+    "group": "near_sound",
+    "reference": "請幫我調高分量。",
+    "intended_reference": "請幫我調高風量。",
+    "intent_index": 19,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P92_near_sound.wav",
+    "audio_sha256": "57361edf013df8bf70cc1991c9fff4d005b2c755dbf75437dea25c318bcb5827",
+    "sample_rate": 16000,
+    "frames": 27904,
+    "seconds_audio": 1.744,
+    "peak": 0.52862548828125,
+    "rms": 0.08880827100982032,
+    "tts_seconds": 0.70401160500478,
+    "whisper_seconds": 2.3402999870013446,
+    "whisper_text": "请帮我调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调高份量",
+        "start": 0.0,
+        "end": 1.8
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "請把份量調高",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [
+        "請把份量調高"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.008370171999559,
+        "tokens_per_second": 8.731728482686616,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 35,
+          "total_tokens": 2349
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "請把份量調高",
+    "qwen_seconds": 4.020042920019478,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P93_near_sound",
+    "pair_id": "P93",
+    "group": "near_sound",
+    "reference": "麻煩你調高分量。",
+    "intended_reference": "麻煩你調高風量。",
+    "intent_index": 19,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P93_near_sound.wav",
+    "audio_sha256": "dc7af70bee8cc48682e5169f2ec9178313a51973719a8cd5a6fe9f5b74036fd7",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.4661865234375,
+    "rms": 0.08886020498716206,
+    "tts_seconds": 0.6455367900198326,
+    "whisper_seconds": 2.4044248870341107,
+    "whisper_text": "麻烦你调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调高份量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "climate.fan.set",
+          "arguments": {
+            "action": "increase"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "提高份量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "麻烦你调高份量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8093154079979286,
+        "tokens_per_second": 8.400459550504461,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 32,
+          "total_tokens": 2346
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "提高份量",
+    "qwen_seconds": 3.8217528829118237,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "climate.fan.set",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    ],
+    "skill_correct": true,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P94_near_sound",
+    "pair_id": "P94",
+    "group": "near_sound",
+    "reference": "現在幫我調高分量。",
+    "intended_reference": "現在幫我調高風量。",
+    "intent_index": 19,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P94_near_sound.wav",
+    "audio_sha256": "118759a496004a535be5063d19f947d7f9d8c60945046b90240e0404d99d9073",
+    "sample_rate": 16000,
+    "frames": 30208,
+    "seconds_audio": 1.888,
+    "peak": 0.558624267578125,
+    "rms": 0.10085911320906299,
+    "tts_seconds": 0.6859983569011092,
+    "whisper_seconds": 2.3485151670174673,
+    "whisper_text": "现在帮我调高份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调高份量",
+        "start": 0.0,
+        "end": 1.84
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "climate.fan.set",
+          "arguments": {
+            "action": "increase"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "提高風量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "现在帮我调高份量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8914730469696224,
+        "tokens_per_second": 8.480079291747336,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 33,
+          "total_tokens": 2347
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "提高風量",
+    "qwen_seconds": 3.904815539950505,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "after_correct": true,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 8,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "climate.fan.set",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    ],
+    "skill_correct": true,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P95_near_sound",
+    "pair_id": "P95",
+    "group": "near_sound",
+    "reference": "請把分量調高。",
+    "intended_reference": "請把風量調高。",
+    "intent_index": 19,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P95_near_sound.wav",
+    "audio_sha256": "cb1fb9a6d4cc98eef0c81cf3b6d653015e412d421c9686cdabbd10dd9361b341",
+    "sample_rate": 16000,
+    "frames": 26624,
+    "seconds_audio": 1.664,
+    "peak": 0.450439453125,
+    "rms": 0.07754020552122998,
+    "tts_seconds": 0.7211046679876745,
+    "whisper_seconds": 2.378821150981821,
+    "whisper_text": "請把分量調高",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "請把分量調高",
+        "start": 0.0,
+        "end": 1.76
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "increase"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "請把音量調高",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請把分量調高"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.923744080006145,
+        "tokens_per_second": 8.66519306731818,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 34,
+          "total_tokens": 2348
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "請把音量調高",
+    "qwen_seconds": 3.9353989720111713,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 1,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "increase"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P96_near_sound",
+    "pair_id": "P96",
+    "group": "near_sound",
+    "reference": "幫我調低分量。",
+    "intended_reference": "幫我調低風量。",
+    "intent_index": 20,
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P96_near_sound.wav",
+    "audio_sha256": "db7fbacebe503d80f00aed0f80b2c87b96ef979005568998213770dd9b468c29",
+    "sample_rate": 16000,
+    "frames": 22528,
+    "seconds_audio": 1.408,
+    "peak": 0.524932861328125,
+    "rms": 0.09327980961196643,
+    "tts_seconds": 0.6044931269716471,
+    "whisper_seconds": 2.2915349840186536,
+    "whisper_text": "幫我調低份量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "幫我調低份量",
+        "start": 0.0,
+        "end": 1.4
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "climate.fan.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低份量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "幫我調低份量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8637962590437382,
+        "tokens_per_second": 8.282010192721645,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 32,
+          "total_tokens": 2345
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低份量",
+    "qwen_seconds": 3.87751808995381,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": null,
+    "after_correct": false,
+    "after_intended_edit_distance": 4,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "climate.fan.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    ],
+    "skill_correct": true,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P97_near_sound",
+    "pair_id": "P97",
+    "group": "near_sound",
+    "reference": "請幫我調低分量。",
+    "intended_reference": "請幫我調低風量。",
+    "intent_index": 20,
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P97_near_sound.wav",
+    "audio_sha256": "589b396c6a765f2bb9ae852c3ebdd741e0e8367f21d8644e76c6fe0ff6ede23e",
+    "sample_rate": 16000,
+    "frames": 27648,
+    "seconds_audio": 1.728,
+    "peak": 0.51361083984375,
+    "rms": 0.08190758488233263,
+    "tts_seconds": 0.671323764952831,
+    "whisper_seconds": 2.4563672660151497,
+    "whisper_text": "请帮我调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请帮我调低分量",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "请帮我调低分量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.9023093580035493,
+        "tokens_per_second": 8.200272470548423,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 32,
+          "total_tokens": 2346
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低音量",
+    "qwen_seconds": 3.915426980005577,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P98_near_sound",
+    "pair_id": "P98",
+    "group": "near_sound",
+    "reference": "麻煩你調低分量。",
+    "intended_reference": "麻煩你調低風量。",
+    "intent_index": 20,
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P98_near_sound.wav",
+    "audio_sha256": "732c9423db84753aaac2c52b96af5cd3f08c88216e8d90f6fa7d894b8f6d44a5",
+    "sample_rate": 16000,
+    "frames": 25856,
+    "seconds_audio": 1.616,
+    "peak": 0.40625,
+    "rms": 0.07718250525440803,
+    "tts_seconds": 0.6641116879181936,
+    "whisper_seconds": 2.454100353992544,
+    "whisper_text": "麻烦你调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "麻烦你调低分量",
+        "start": 0.0,
+        "end": 1.6
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "麻烦你调低分量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.843870251090266,
+        "tokens_per_second": 8.324942807557981,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 32,
+          "total_tokens": 2346
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低音量",
+    "qwen_seconds": 3.856527956086211,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 7,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P99_near_sound",
+    "pair_id": "P99",
+    "group": "near_sound",
+    "reference": "現在幫我調低分量。",
+    "intended_reference": "現在幫我調低風量。",
+    "intent_index": 20,
+    "variant": 4,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P99_near_sound.wav",
+    "audio_sha256": "c7564115c1edbc0cfa5bf52c561439375391b33d9649f08ab8e5b4f5000979e0",
+    "sample_rate": 16000,
+    "frames": 29696,
+    "seconds_audio": 1.856,
+    "peak": 0.52972412109375,
+    "rms": 0.09731675512146358,
+    "tts_seconds": 0.7076503660064191,
+    "whisper_seconds": 2.4552468189503998,
+    "whisper_text": "现在帮我调低分量",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "现在帮我调低分量",
+        "start": 0.0,
+        "end": 1.84
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "现在帮我调低分量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.837970884051174,
+        "tokens_per_second": 8.337739124852966,
+        "usage": {
+          "prompt_tokens": 2314,
+          "completion_tokens": 32,
+          "total_tokens": 2346
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低音量",
+    "qwen_seconds": 3.850523176952265,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 6,
+    "spoken_reference_characters": 8,
+    "asr_spoken_edit_distance": 0,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  },
+  {
+    "id": "P100_near_sound",
+    "pair_id": "P100",
+    "group": "near_sound",
+    "reference": "請把分量調低。",
+    "intended_reference": "請把風量調低。",
+    "intent_index": 20,
+    "variant": 5,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P100_near_sound.wav",
+    "audio_sha256": "0f2677e45adc330397c1ff0e1bc6691bfceae759085ca0b430eda84cff6108de",
+    "sample_rate": 16000,
+    "frames": 26112,
+    "seconds_audio": 1.632,
+    "peak": 0.520782470703125,
+    "rms": 0.07906405795497284,
+    "tts_seconds": 0.7196872839704156,
+    "whisper_seconds": 2.391398567939177,
+    "whisper_text": "请把份量调低",
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "请把份量调低",
+        "start": 0.0,
+        "end": 1.72
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "请把份量调低"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.784539728076197,
+        "tokens_per_second": 8.191220657566804,
+        "usage": {
+          "prompt_tokens": 2313,
+          "completion_tokens": 31,
+          "total_tokens": 2344
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低音量",
+    "qwen_seconds": 3.7964761330513284,
+    "before_command": null,
+    "before_correct": false,
+    "before_intended_edit_distance": 1,
+    "after_command": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "after_correct": false,
+    "after_intended_edit_distance": 5,
+    "spoken_reference_characters": 6,
+    "asr_spoken_edit_distance": 1,
+    "predicted_skills": [
+      {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      }
+    ],
+    "skill_correct": false,
+    "exclusion_reason": "分量／份量：無法唯一辨別風量或音量，整類排除"
+  }
+]

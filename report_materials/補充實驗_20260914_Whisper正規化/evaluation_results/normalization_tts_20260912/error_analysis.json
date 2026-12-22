@@ -1,0 +1,464 @@
+{
+  "categories": {
+    "equivalent_script_evidence": [
+      "T001",
+      "T004",
+      "T007",
+      "T008",
+      "T010",
+      "T013",
+      "T014",
+      "T016",
+      "T017",
+      "T038",
+      "T052"
+    ],
+    "rewritten_evidence": [
+      "T015",
+      "T018",
+      "T021",
+      "T027",
+      "T030",
+      "T033",
+      "T036",
+      "T050",
+      "T053"
+    ],
+    "other_skill_failure": [
+      "T024",
+      "T040",
+      "T043",
+      "T051"
+    ]
+  },
+  "details": [
+    {
+      "id": "T001",
+      "category": "equivalent_script_evidence",
+      "reference": "打開全部車窗。",
+      "whisper": "打开全部车窗",
+      "normalized": "打開全部車窗",
+      "rejected_evidence": [
+        "打開全部車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.all.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T004",
+      "category": "equivalent_script_evidence",
+      "reference": "關閉全部車窗。",
+      "whisper": "关闭全部车窗",
+      "normalized": "關閉全部車窗",
+      "rejected_evidence": [
+        "關閉全部車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.all.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T007",
+      "category": "equivalent_script_evidence",
+      "reference": "打開左邊車窗。",
+      "whisper": "打开左边车窗",
+      "normalized": "打開左邊車窗",
+      "rejected_evidence": [
+        "打開左边车窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.left.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T008",
+      "category": "equivalent_script_evidence",
+      "reference": "請幫我開啟左側車窗。",
+      "whisper": "请帮我开启左侧车窗",
+      "normalized": "打開左車窗",
+      "rejected_evidence": [
+        "請帮我开启左侧车窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.left.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T010",
+      "category": "equivalent_script_evidence",
+      "reference": "關閉左邊車窗。",
+      "whisper": "关闭左边车窗",
+      "normalized": "關閉左邊車窗",
+      "rejected_evidence": [
+        "關閉左邊車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.left.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T013",
+      "category": "equivalent_script_evidence",
+      "reference": "打開右邊車窗。",
+      "whisper": "打开右边车窗",
+      "normalized": "打開右邊車窗",
+      "rejected_evidence": [
+        "打開右边车窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T014",
+      "category": "equivalent_script_evidence",
+      "reference": "請幫我開啟右側車窗。",
+      "whisper": "请帮我开启右侧车窗",
+      "normalized": "打開右車窗",
+      "rejected_evidence": [
+        "請帮我开启右侧车窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T015",
+      "category": "rewritten_evidence",
+      "reference": "把右邊的窗戶打開。",
+      "whisper": "把右边的窗户打开",
+      "normalized": "打開右車窗",
+      "rejected_evidence": [
+        "打開右車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T016",
+      "category": "equivalent_script_evidence",
+      "reference": "關閉右邊車窗。",
+      "whisper": "关闭右边车窗",
+      "normalized": "關閉右邊車窗",
+      "rejected_evidence": [
+        "關閉右邊車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T017",
+      "category": "equivalent_script_evidence",
+      "reference": "請幫我關上右側車窗。",
+      "whisper": "请帮我关上右侧车窗",
+      "normalized": "關閉右邊車窗",
+      "rejected_evidence": [
+        "請帮我关上右侧车窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T018",
+      "category": "rewritten_evidence",
+      "reference": "把右邊的窗戶關掉。",
+      "whisper": "把右边的窗户关掉",
+      "normalized": "關閉右邊車窗",
+      "rejected_evidence": [
+        "關閉右邊車窗"
+      ],
+      "expected": {
+        "skill": "vehicle.window.right.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T021",
+      "category": "rewritten_evidence",
+      "reference": "把天窗打開一下。",
+      "whisper": "把天窗打开一下",
+      "normalized": "打開天窗",
+      "rejected_evidence": [
+        "打開天窗"
+      ],
+      "expected": {
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "open"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T024",
+      "category": "other_skill_failure",
+      "reference": "把天窗關掉。",
+      "whisper": "把天窗灌掉",
+      "normalized": "打開天窗",
+      "rejected_evidence": [],
+      "expected": {
+        "skill": "vehicle.sunroof.set",
+        "arguments": {
+          "action": "close"
+        }
+      },
+      "actual": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T027",
+      "category": "rewritten_evidence",
+      "reference": "把車燈打開。",
+      "whisper": "把车灯打开",
+      "normalized": "打開近燈",
+      "rejected_evidence": [
+        "打開近燈"
+      ],
+      "expected": {
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T030",
+      "category": "rewritten_evidence",
+      "reference": "把車燈關上。",
+      "whisper": "把车灯关上",
+      "normalized": "關閉近燈",
+      "rejected_evidence": [
+        "關閉近燈"
+      ],
+      "expected": {
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": false
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T033",
+      "category": "rewritten_evidence",
+      "reference": "把遠燈打開一下。",
+      "whisper": "把遠燈打開一下",
+      "normalized": "打開遠燈",
+      "rejected_evidence": [
+        "打開遠燈"
+      ],
+      "expected": {
+        "skill": "vehicle.light.high_beam.set",
+        "arguments": {
+          "enabled": true
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T036",
+      "category": "rewritten_evidence",
+      "reference": "把遠燈關上。",
+      "whisper": "把遠燈關上",
+      "normalized": "關閉遠燈",
+      "rejected_evidence": [
+        "關閉遠燈"
+      ],
+      "expected": {
+        "skill": "vehicle.light.high_beam.set",
+        "arguments": {
+          "enabled": false
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T038",
+      "category": "equivalent_script_evidence",
+      "reference": "請把音量提高一點。",
+      "whisper": "请把音量提高一点",
+      "normalized": "請把音量提高一點",
+      "rejected_evidence": [
+        "請把音量提高一點"
+      ],
+      "expected": {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "increase"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T040",
+      "category": "other_skill_failure",
+      "reference": "調低音量。",
+      "whisper": "调低硬量",
+      "normalized": "降低风量",
+      "rejected_evidence": [],
+      "expected": {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "decrease"
+        }
+      },
+      "actual": [
+        {
+          "skill": "climate.fan.set",
+          "arguments": {
+            "action": "decrease"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T043",
+      "category": "other_skill_failure",
+      "reference": "開啟靜音。",
+      "whisper": "開啟靜音",
+      "normalized": "請把音量調低",
+      "rejected_evidence": [],
+      "expected": {
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "mute"
+        }
+      },
+      "actual": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T050",
+      "category": "rewritten_evidence",
+      "reference": "請幫我打開空調。",
+      "whisper": "请帮我打开空调",
+      "normalized": "請開啟冷氣",
+      "rejected_evidence": [
+        "請開啟冷氣"
+      ],
+      "expected": {
+        "skill": "climate.ac.set",
+        "arguments": {
+          "action": "on"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T051",
+      "category": "other_skill_failure",
+      "reference": "把冷氣打開一下。",
+      "whisper": "把冷气打开一下",
+      "normalized": "把冷气打开一下",
+      "rejected_evidence": [],
+      "expected": {
+        "skill": "climate.ac.set",
+        "arguments": {
+          "action": "on"
+        }
+      },
+      "actual": [
+        {
+          "skill": "climate.ac.set",
+          "arguments": {
+            "action": "increase"
+          }
+        }
+      ]
+    },
+    {
+      "id": "T052",
+      "category": "equivalent_script_evidence",
+      "reference": "關閉冷氣。",
+      "whisper": "关闭冷气",
+      "normalized": "關閉冷氣",
+      "rejected_evidence": [
+        "關閉冷气"
+      ],
+      "expected": {
+        "skill": "climate.ac.set",
+        "arguments": {
+          "action": "off"
+        }
+      },
+      "actual": []
+    },
+    {
+      "id": "T053",
+      "category": "rewritten_evidence",
+      "reference": "請幫我關掉空調。",
+      "whisper": "请帮我关掉空调",
+      "normalized": "請關閉冷氣",
+      "rejected_evidence": [
+        "請關閉冷氣"
+      ],
+      "expected": {
+        "skill": "climate.ac.set",
+        "arguments": {
+          "action": "off"
+        }
+      },
+      "actual": []
+    }
+  ]
+}

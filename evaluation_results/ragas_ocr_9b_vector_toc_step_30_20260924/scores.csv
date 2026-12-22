@@ -1,0 +1,31 @@
+﻿sample_id,tier,user_input,response_kind,faithfulness,context_precision_without_reference,answer_relevancy,errors
+easy-1,easy,進入檔位失敗,generated,0.9230769230769231,0.99999999995,0.7906136660426775,{}
+easy-4,easy,車子不能切換R檔,generated,0.8461538461538461,0.8333333333055556,0.8173255174773933,"{""faithfulness"": ""ValueError: Judge output truncated; not counted as a score""}"
+easy-7,easy,風扇完全沒反應,generated,0.84,0.8766666666491333,0.7797533673462494,{}
+easy-10,easy,風扇一直不工作,generated,0.8620689655172413,0.9266666666481332,0.800907306717409,{}
+easy-13,easy,動力系統冷卻泵故障,generated,1.0,0.8333333332916666,0.8353834805147632,{}
+easy-16,easy,電池組水泵沒有工作,generated,0.9615384615384616,0.8766666666491333,0.8548842861091656,{}
+easy-19,easy,車載充電溫度異常,generated,0.9487179487179487,0.91666666664375,0.867677868164274,{}
+easy-22,easy,DC模組發熱異常,generated,0.9545454545454546,0.99999999998,0.8981660714437917,{}
+easy-25,easy,MCU溫度異常,generated,1.0,0.9999999999666667,0.8795052203955563,{}
+easy-28,easy,馬達熱故障,generated,0.9166666666666666,0.94999999997625,0.8096591584587944,{}
+easy-31,easy,電池包發燒,generated,0.2608695652173913,0.47777777776185176,0.8120542289511419,{}
+easy-34,easy,車子煞不住,generated,0.9565217391304348,0.9999999999666667,0.7850160720149514,{}
+easy-37,easy,踩油門車不動,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+easy-40,easy,電流異常過大,generated,0.9333333333333333,0.9999999999,0.8890436971205441,{}
+easy-43,easy,進入黨位失敗,generated,0.7,0.8666666666377778,0.0,{}
+hard-1,hard,引擎蓋裡好像有東西一直轉不停，好吵,generated,0.9032258064516129,0.9999999999833333,0.8714077089816851,{}
+hard-3,hard,覺得散熱那邊卡住了，聲音怪怪的,generated,0.8064516129032258,0.9999999999833333,0.7574762184898415,{}
+hard-5,hard,動力系統好像沒有在散熱，開一下就跳保護,generated,0.6923076923076923,0.99999999998,0.8395305477546727,{}
+hard-7,hard,電池區塊好像循環停掉了,generated,0.92,0.9999999999833333,0.0,{}
+hard-9,hard,車上充電系統充一半就自動斷電,generated,0.75,0.6666666666333333,0.0,{}
+hard-11,hard,低壓供電模組好像快壞了，儀表閃爍,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+hard-13,hard,馬達控制的核心零件是不是燒掉了,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+hard-15,hard,馬達那邊摸起來燙到不行,generated,0.7333333333333333,0.9266666666481332,0.7998164368926032,{}
+hard-17,hard,電池感覺快要冒煙了,generated,0.9615384615384616,0.8041666666465626,0.7869532915645104,{}
+hard-19,hard,緊急狀況踩剎車完全沒有反應，超危險,generated,0.9166666666666666,0.9999999999666667,0.8397169495464657,{}
+hard-21,hard,排到前進檔儀表卻顯示空檔,generated,0.8888888888888888,0.0,0.0,{}
+hard-23,hard,檔位卡住切不過去,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+hard-25,hard,加速時系統好像有過載保護跳出來,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+hard-27,hard,油門踩到底車子完全沒反應，像斷電一樣,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"
+hard-29,hard,才剛啟動車子就完全沒力，很像沒通電,refusal,,,,"{""faithfulness"": ""not_applicable:refusal"", ""context_precision_without_reference"": ""not_applicable:refusal"", ""answer_relevancy"": ""not_applicable:refusal""}"

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YunTech ONE  •  智慧座艙</title>
+<link rel="stylesheet" href="styles.css">
+<script defer src="app.js"></script>
+<script defer src="voice.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 44 36" class="logo" aria-hidden="true"><path d="M0 1H10L21 14 16 21Z M24 16 36 1H44L26 24 12 24 18 16Z M19 26H27L22 35H14Z"/></svg>YUNTECH <b>ONE</b></div>
+  <div class="mode"><i></i><span id="bridge-status">模擬模式</span><span id="can-status">CAN 未連線</span></div>
+  <div class="system"><button id="audio-settings" aria-label="媒體音量" data-icon="sound"></button><button id="screen" aria-label="全螢幕" data-icon="expand"></button><span id="date"></span><time id="clock"></time></div>
+</header>
+<main>
+ <section id="studio" aria-label="車輛總覽">
+  <div class="room"></div>
+  <div class="cluster">
+   <div class="speed"><strong id="speed-value">0</strong><span>km/h</span></div>
+   <div class="gears"><b>P</b> R N D</div>
+   <div class="charge"><div><span class="battery"><i id="battery-bar"></i></span><strong id="battery-value"></strong></div><div><span data-icon="temp"></span><span>電池溫度</span><strong id="battery-temp"></strong></div></div>
+  </div>
+  <div class="doors"><span data-icon="lock"></span><span id="door-summary">車門已關閉</span></div>
+  <div id="car-stage">
+   <div id="loading">正在載入車輛模型…</div>
+   <iframe title="YunTech ONE 3D 車輛，拖曳可旋轉" src="../index.html"></iframe>
+  </div>
+  <div class="camera">
+    <button id="spin" data-icon="rotate" aria-pressed="false">自動旋轉</button>
+    <button data-angle="side" data-icon="side">側視</button>
+    <button data-angle="back" data-icon="rear">車尾</button>
+    <button data-angle="top" data-icon="top">俯視</button>
+    <button data-angle="home" data-icon="reset">復位</button>
+  </div>
+  <button id="enlarge" data-icon="expand" aria-label="放大車輛" aria-pressed="false"></button>
+ </section>
+ <aside id="controls" class="panel">
+  <div class="tabs">
+   <button data-tab="windows" data-icon="window" aria-pressed="true">車窗</button>
+   <button data-tab="lights" data-icon="low" aria-pressed="false">燈光</button>
+  </div>
+  <section id="windows" class="page">
+   <div class="group"><h2>全車車窗</h2><span id="summary"></span></div>
+   <div class="all">
+    <button data-all-windows="close" data-icon="up">全部關閉</button>
+    <button data-all-windows="open" data-icon="down">全部開啟</button>
+   </div>
+   <div id="window-list"></div>
+   <div id="roof" class="row"><span data-icon="roof"></span><b>天窗</b><small>已關閉</small><button role="switch" aria-label="天窗狀態模擬" aria-checked="false"><i></i></button></div>
+  </section>
+  <section id="lights" class="page" hidden>
+   <div class="group"><h2>車頭燈</h2><span id="head-status"></span></div>
+   <div class="lamps">
+    <button data-headlight="low" data-icon="low">近燈</button>
+    <button data-headlight="high" data-icon="high">遠燈</button>
+    <button data-headlight="flash" data-icon="flash">閃爍燈</button>
+   </div>
+   <div class="group"><h2>方向燈</h2><span id="signal-status"></span></div>
+   <div class="lamps">
+    <button data-signal="left" data-icon="left">左轉</button>
+    <button data-signal="hazard" data-icon="hazard">警示燈</button>
+    <button data-signal="right" data-icon="right">右轉</button>
+   </div>
+   <div class="group"><h2>車尾燈</h2><span id="tail-status"></span></div>
+   <div class="lamps">
+    <button data-tail="driving" data-icon="rear">行車燈</button>
+    <button data-tail="brake" data-icon="brake">煞車燈</button>
+   </div>
+  </section>
+ </aside>
+</main>
+<footer>
+ <section id="voice-panel" class="panel">
+  <button id="mic" data-icon="mic" aria-label="輸入車窗指令"></button>
+  <div class="voice-copy"><h2 id="voice-title">語音助理</h2><p id="voice-message" aria-live="polite">試試「開啟車窗」</p></div>
+  <div id="waveform"></div>
+  <button id="history" data-icon="history" aria-label="對話紀錄"></button>
+ </section>
+ <section id="music-panel" class="panel">
+  <button id="choose" aria-label="選擇本機音樂"><span class="album" data-icon="note"></span><span class="track"><small id="artist">本機音樂</small><strong id="track">選擇歌曲</strong></span></button>
+  <input hidden type="file" id="files" multiple accept="audio/*">
+  <button id="previous" data-icon="previous" aria-label="上一首"></button>
+  <button id="play" data-icon="play" aria-label="播放"></button>
+  <button id="next" data-icon="next" aria-label="下一首"></button>
+  <input id="seek" type="range" aria-label="歌曲進度" min="0" max="1000" value="0" hidden>
+  <audio id="audio"></audio>
+ </section>
+</footer>
+<dialog id="input">
+ <form method="dialog"><h2>車窗指令</h2>
+  <input type="text" id="command" aria-label="指令" placeholder="例如：右後車窗降一半" autocomplete="off">
+  <div class="examples"><button type="button">開啟車窗</button><button type="button">左前車窗降一半</button><button type="button">關閉車窗</button></div>
+  <div class="actions"><button value="cancel">取消</button><button class="primary" value="ok">執行</button></div>
+ </form>
+</dialog>
+<dialog id="log"><div class="group"><h2>對話紀錄</h2><button data-icon="close" aria-label="關閉"></button></div><div id="messages">尚無對話紀錄</div></dialog>
+<dialog id="volume"><div class="group"><h2>媒體音量</h2><button data-icon="close" aria-label="關閉"></button></div><input type="range" aria-label="音量" value="55" id="level"><output>55%</output></dialog>
+</body></html>

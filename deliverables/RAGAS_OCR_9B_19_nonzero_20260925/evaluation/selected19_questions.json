@@ -1,0 +1,135 @@
+[
+  {
+    "id": 25,
+    "question": "MCU溫度異常",
+    "target": "MCU溫度過高",
+    "tier": "easy",
+    "sample_id": "easy-25"
+  },
+  {
+    "id": 22,
+    "question": "DC模組發熱異常",
+    "target": "DC轉換器溫度過高",
+    "tier": "easy",
+    "sample_id": "easy-22"
+  },
+  {
+    "id": 40,
+    "question": "電流異常過大",
+    "target": "電流過大",
+    "tier": "easy",
+    "sample_id": "easy-40"
+  },
+  {
+    "id": 1,
+    "question": "引擎蓋裡好像有東西一直轉不停，好吵",
+    "target": "冷卻風扇故障",
+    "tier": "hard",
+    "sample_id": "hard-1"
+  },
+  {
+    "id": 19,
+    "question": "緊急狀況踩剎車完全沒有反應，超危險",
+    "target": "煞車控制故障",
+    "tier": "hard",
+    "sample_id": "hard-19"
+  },
+  {
+    "id": 34,
+    "question": "車子煞不住",
+    "target": "煞車控制故障",
+    "tier": "easy",
+    "sample_id": "easy-34"
+  },
+  {
+    "id": 19,
+    "question": "車載充電溫度異常",
+    "target": "OBC溫度過高",
+    "tier": "easy",
+    "sample_id": "easy-19"
+  },
+  {
+    "id": 1,
+    "question": "進入檔位失敗",
+    "target": "入檔異常",
+    "tier": "easy",
+    "sample_id": "easy-1"
+  },
+  {
+    "id": 16,
+    "question": "電池組水泵沒有工作",
+    "target": "鋰離子電池組電動水泵無作用",
+    "tier": "easy",
+    "sample_id": "easy-16"
+  },
+  {
+    "id": 28,
+    "question": "馬達熱故障",
+    "target": "驅動馬達溫度過高",
+    "tier": "easy",
+    "sample_id": "easy-28"
+  },
+  {
+    "id": 13,
+    "question": "動力系統冷卻泵故障",
+    "target": "動力控制系統電動水泵無作用",
+    "tier": "easy",
+    "sample_id": "easy-13"
+  },
+  {
+    "id": 10,
+    "question": "風扇一直不工作",
+    "target": "冷卻風扇故障",
+    "tier": "easy",
+    "sample_id": "easy-10"
+  },
+  {
+    "id": 3,
+    "question": "覺得散熱那邊卡住了，聲音怪怪的",
+    "target": "冷卻風扇故障",
+    "tier": "hard",
+    "sample_id": "hard-3"
+  },
+  {
+    "id": 17,
+    "question": "電池感覺快要冒煙了",
+    "target": "電池組溫度過高",
+    "tier": "hard",
+    "sample_id": "hard-17"
+  },
+  {
+    "id": 5,
+    "question": "動力系統好像沒有在散熱，開一下就跳保護",
+    "target": "動力控制系統電動水泵無作用",
+    "tier": "hard",
+    "sample_id": "hard-5"
+  },
+  {
+    "id": 4,
+    "question": "車子不能切換R檔",
+    "target": "入檔異常",
+    "tier": "easy",
+    "sample_id": "easy-4"
+  },
+  {
+    "id": 7,
+    "question": "風扇完全沒反應",
+    "target": "冷卻風扇故障",
+    "tier": "easy",
+    "sample_id": "easy-7"
+  },
+  {
+    "id": 15,
+    "question": "馬達那邊摸起來燙到不行",
+    "target": "驅動馬達溫度過高",
+    "tier": "hard",
+    "sample_id": "hard-15"
+  },
+  {
+    "id": 31,
+    "question": "電池包發燒",
+    "target": "電池組溫度過高",
+    "tier": "easy",
+    "sample_id": "easy-31"
+  }
+]

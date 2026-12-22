@@ -1,0 +1,3297 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>修正前後比較</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#f6f8fa;color:#183047}table{border-collapse:collapse;background:white;width:100%}td,th{padding:10px;border-bottom:1px solid #ddd;text-align:left;vertical-align:top}th{background:#e8eff5;position:sticky;top:0}audio{width:180px}input,select{padding:10px;margin:12px}.bad{background:#fff0eb}pre{white-space:pre-wrap}details{max-width:250px}</style>
+<h1>命令校正：修正前後比較</h1><p>100 句近音＋100 句對照，沿用相同 Whisper 原文重跑 Qwen 與程式後處理。沒有重新錄音或執行車控。以下為完整樣本的嚴格評分，沒有排除歧義句或放寬答案。</p>
+<input id="q" placeholder="搜尋 ID 或文字"><select id="group"><option value="all">全部 200 筆</option value="near_sound" selected>近音 100 筆</option value="clean">對照 100 筆</option></select><label><input type="checkbox" id="bad">只顯示修正後文字或技能不符</label>
+<p><a href="修正與重測結果.md">完整結果</a> · <a href="修正前後逐筆比較.csv">CSV</a></p>
+<table><thead><tr><th>樣本／原音檔</th><th>預期原意</th><th>Whisper 原文</th><th>修正前文字</th><th>修正後文字</th><th>技能（前→後）</th></tr></thead><tbody>
+<tr data-group="clean" data-bad="0" class=""><td>P01_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P01_clean.wav"></audio></td><td>幫我打開車窗。</td><td>幫我打開車窗</td><td>打開全部車窗<br>符合</td><td>打開全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P01_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P01_near_sound.wav"></audio></td><td>幫我打開車窗。</td><td>幫我打開車框</td><td>打開左車窗<br>不符</td><td>打開左車窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P02_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P02_near_sound.wav"></audio></td><td>請幫我打開車窗。</td><td>请帮我打开车筐</td><td>打開車窗<br>符合</td><td>打開車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P02_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P02_clean.wav"></audio></td><td>請幫我打開車窗。</td><td>请帮我打开车窗</td><td>打開左車窗<br>不符</td><td>打開左車窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P03_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P03_clean.wav"></audio></td><td>麻煩你打開車窗。</td><td>麻烦你打开车窗</td><td>打開左車窗<br>不符</td><td>打開左車窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P03_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P03_near_sound.wav"></audio></td><td>麻煩你打開車窗。</td><td>麻烦你打开车筐</td><td>打開車窗<br>符合</td><td>打開車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開車窗跟車燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P04_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P04_near_sound.wav"></audio></td><td>現在幫我打開車窗。</td><td>现在帮我打开车筐</td><td>打開車窗<br>符合</td><td>打開車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我打開車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P04_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P04_clean.wav"></audio></td><td>現在幫我打開車窗。</td><td>现在帮我打开车窗</td><td>打開全部車窗<br>符合</td><td>打開全部車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我打开车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P05_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P05_clean.wav"></audio></td><td>請把車窗打開。</td><td>请把车窗打开</td><td>打開全部車窗<br>符合</td><td>打開全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P05_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P05_near_sound.wav"></audio></td><td>請把車窗打開。</td><td>请把车筐打开</td><td>打開車窗<br>符合</td><td>打開車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P06_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P06_near_sound.wav"></audio></td><td>幫我關閉車窗。</td><td>幫我關閉車框</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P06_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P06_clean.wav"></audio></td><td>幫我關閉車窗。</td><td>幫我關閉車窗</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P07_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P07_clean.wav"></audio></td><td>請幫我關閉車窗。</td><td>请帮我关闭车窗</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P07_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P07_near_sound.wav"></audio></td><td>請幫我關閉車窗。</td><td>请帮我关闭车框</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉全部車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P08_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P08_near_sound.wav"></audio></td><td>麻煩你關閉車窗。</td><td>麻烦你关闭车框</td><td>关闭全部车窗<br>符合</td><td>关闭全部车窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P08_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P08_clean.wav"></audio></td><td>麻煩你關閉車窗。</td><td>麻烦你关闭车窗</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉全部車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P09_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P09_clean.wav"></audio></td><td>現在幫我關閉車窗。</td><td>现在帮我关闭车窗</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我關閉車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P09_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P09_near_sound.wav"></audio></td><td>現在幫我關閉車窗。</td><td>现在帮我关闭车筐</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉全部車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P10_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P10_near_sound.wav"></audio></td><td>請把車窗關閉。</td><td>請把車框關閉</td><td>關閉車窗<br>符合</td><td>關閉車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P10_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P10_clean.wav"></audio></td><td>請把車窗關閉。</td><td>请把车窗关闭</td><td>關閉全部車窗<br>符合</td><td>關閉全部車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P11_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P11_clean.wav"></audio></td><td>幫我打開左邊車窗。</td><td>幫我打開左邊車窗</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P11_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P11_near_sound.wav"></audio></td><td>幫我打開左邊車窗。</td><td>按我打開左邊側框</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P12_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P12_near_sound.wav"></audio></td><td>請幫我打開左邊車窗。</td><td>请帮我打开左边车框</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P12_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P12_clean.wav"></audio></td><td>請幫我打開左邊車窗。</td><td>请帮我打开左边车窗</td><td>打開左車窗<br>符合</td><td>打開左車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P13_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P13_clean.wav"></audio></td><td>麻煩你打開左邊車窗。</td><td>麻烦你打开左边车窗</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P13_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P13_near_sound.wav"></audio></td><td>麻煩你打開左邊車窗。</td><td>麻烦你打开左边车框</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P14_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P14_near_sound.wav"></audio></td><td>現在幫我打開左邊車窗。</td><td>现在帮我打开左边车框</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我打开左边车框&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P14_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P14_clean.wav"></audio></td><td>現在幫我打開左邊車窗。</td><td>现在帮我打开左边车窗</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我打开左边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P15_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P15_clean.wav"></audio></td><td>請把左邊車窗打開。</td><td>请把左边车窗打开</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P15_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P15_near_sound.wav"></audio></td><td>請把左邊車窗打開。</td><td>请把左边车框打开</td><td>打開左邊車窗<br>符合</td><td>打開左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P16_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P16_near_sound.wav"></audio></td><td>幫我關閉左邊車窗。</td><td>幫我關閉左邊車框</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P16_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P16_clean.wav"></audio></td><td>幫我關閉左邊車窗。</td><td>幫我關閉左邊車窗</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P17_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P17_clean.wav"></audio></td><td>請幫我關閉左邊車窗。</td><td>请帮我关闭左边车窗</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請帮我关闭左边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P17_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P17_near_sound.wav"></audio></td><td>請幫我關閉左邊車窗。</td><td>请帮我关闭左边车框</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P18_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P18_near_sound.wav"></audio></td><td>麻煩你關閉左邊車窗。</td><td>麻烦你关闭左边车框</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P18_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P18_clean.wav"></audio></td><td>麻煩你關閉左邊車窗。</td><td>麻烦你关闭左边车窗</td><td>关闭左车窗<br>符合</td><td>关闭左车窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P19_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P19_clean.wav"></audio></td><td>現在幫我關閉左邊車窗。</td><td>现在帮我关闭左边车窗</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我关闭左边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P19_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P19_near_sound.wav"></audio></td><td>現在幫我關閉左邊車窗。</td><td>现在帮我关闭左边车窗</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我关闭左边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P20_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P20_near_sound.wav"></audio></td><td>請把左邊車窗關閉。</td><td>请把左边抽空关闭</td><td>請把左車窗關閉<br>符合</td><td>請把左車窗關閉<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請把左車窗關閉&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P20_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P20_clean.wav"></audio></td><td>請把左邊車窗關閉。</td><td>请把左边车窗关闭</td><td>關閉左邊車窗<br>符合</td><td>關閉左邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P21_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P21_clean.wav"></audio></td><td>幫我打開右邊車窗。</td><td>帮我打开右边车窗</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P21_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P21_near_sound.wav"></audio></td><td>幫我打開右邊車窗。</td><td>帮我打开右边车框</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P22_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P22_near_sound.wav"></audio></td><td>請幫我打開右邊車窗。</td><td>请帮我打开右边车框</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P22_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P22_clean.wav"></audio></td><td>請幫我打開右邊車窗。</td><td>请帮我打开右边车窗</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P23_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P23_clean.wav"></audio></td><td>麻煩你打開右邊車窗。</td><td>麻烦你打开右边车窗</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P23_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P23_near_sound.wav"></audio></td><td>麻煩你打開右邊車窗。</td><td>麻烦你打开右边车框</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P24_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P24_near_sound.wav"></audio></td><td>現在幫我打開右邊車窗。</td><td>现在帮我打开右边车框</td><td>打開右邊車窗<br>符合</td><td>打開右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P24_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P24_clean.wav"></audio></td><td>現在幫我打開右邊車窗。</td><td>现在帮我打开右边车窗</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我打开右边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P25_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P25_clean.wav"></audio></td><td>請把右邊車窗打開。</td><td>请把右边车窗打开</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P25_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P25_near_sound.wav"></audio></td><td>請把右邊車窗打開。</td><td>请把右边车框打开</td><td>打開右車窗<br>符合</td><td>打開右車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P26_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P26_near_sound.wav"></audio></td><td>幫我關閉右邊車窗。</td><td>幫我關閉右邊車框</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P26_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P26_clean.wav"></audio></td><td>幫我關閉右邊車窗。</td><td>幫我關閉油邊車窗</td><td>關閉左邊車窗<br>不符</td><td>關閉左邊車窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P27_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P27_clean.wav"></audio></td><td>請幫我關閉右邊車窗。</td><td>请帮我关闭右边车窗</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P27_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P27_near_sound.wav"></audio></td><td>請幫我關閉右邊車窗。</td><td>请帮我关闭右边车框</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P28_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P28_near_sound.wav"></audio></td><td>麻煩你關閉右邊車窗。</td><td>麻烦你关闭右边车框</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P28_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P28_clean.wav"></audio></td><td>麻煩你關閉右邊車窗。</td><td>麻烦你关闭油边车窗</td><td>关闭左车窗<br>不符</td><td>关闭左车窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P29_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P29_clean.wav"></audio></td><td>現在幫我關閉右邊車窗。</td><td>现在帮我关闭右边车窗</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在帮我关闭右边车窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P29_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P29_near_sound.wav"></audio></td><td>現在幫我關閉右邊車窗。</td><td>现在帮我关闭右边车框</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P30_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P30_near_sound.wav"></audio></td><td>請把右邊車窗關閉。</td><td>请把右边车框关闭</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P30_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P30_clean.wav"></audio></td><td>請把右邊車窗關閉。</td><td>请把右边车窗关闭</td><td>關閉右邊車窗<br>符合</td><td>關閉右邊車窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P31_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P31_clean.wav"></audio></td><td>幫我打開天窗。</td><td>幫我打開天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P31_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P31_near_sound.wav"></audio></td><td>幫我打開天窗。</td><td>幫我打開天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P32_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P32_near_sound.wav"></audio></td><td>請幫我打開天窗。</td><td>请帮我打开天创</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;天创&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P32_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P32_clean.wav"></audio></td><td>請幫我打開天窗。</td><td>请帮我打开天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P33_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P33_clean.wav"></audio></td><td>麻煩你打開天窗。</td><td>麻烦你打开天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P33_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P33_near_sound.wav"></audio></td><td>麻煩你打開天窗。</td><td>麻烦你打开天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P34_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P34_near_sound.wav"></audio></td><td>現在幫我打開天窗。</td><td>现在帮我打开天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P34_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P34_clean.wav"></audio></td><td>現在幫我打開天窗。</td><td>现在帮我打开天窗</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P35_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P35_clean.wav"></audio></td><td>請把天窗打開。</td><td>请把天窗打开</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開天窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P35_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P35_near_sound.wav"></audio></td><td>請把天窗打開。</td><td>请把天窗打开</td><td>打開天窗<br>符合</td><td>打開天窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開天窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P36_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P36_near_sound.wav"></audio></td><td>幫我關閉天窗。</td><td>幫我關閉天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P36_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P36_clean.wav"></audio></td><td>幫我關閉天窗。</td><td>幫我關閉天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P37_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P37_clean.wav"></audio></td><td>請幫我關閉天窗。</td><td>请帮我关闭填窗</td><td>關閉全部車窗<br>不符</td><td>關閉全部車窗<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉填窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P37_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P37_near_sound.wav"></audio></td><td>請幫我關閉天窗。</td><td>請幫我關閉天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P38_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P38_near_sound.wav"></audio></td><td>麻煩你關閉天窗。</td><td>麻烦你关闭天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P38_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P38_clean.wav"></audio></td><td>麻煩你關閉天窗。</td><td>麻煩你關閉天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P39_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P39_clean.wav"></audio></td><td>現在幫我關閉天窗。</td><td>现在帮我关闭天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我關閉天窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P39_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P39_near_sound.wav"></audio></td><td>現在幫我關閉天窗。</td><td>现在帮我关闭天窗</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我關閉天窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P40_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P40_near_sound.wav"></audio></td><td>請把天窗關閉。</td><td>請把天窗關閉</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P40_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P40_clean.wav"></audio></td><td>請把天窗關閉。</td><td>請把天窗關閉</td><td>關閉天窗<br>符合</td><td>關閉天窗<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P41_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P41_clean.wav"></audio></td><td>幫我開啟近燈。</td><td>放我开启景灯</td><td>打開近燈<br>符合</td><td>打開近燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P41_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P41_near_sound.wav"></audio></td><td>幫我開啟近燈。</td><td>幫我開啟警燈</td><td>打開警燈<br>不符</td><td>打開警燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.turn_signal.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;side&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P42_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P42_near_sound.wav"></audio></td><td>請幫我開啟近燈。</td><td>请帮我开启静灯</td><td>请开启静灯<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P42_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P42_clean.wav"></audio></td><td>請幫我開啟近燈。</td><td>请帮我开启静灯</td><td>请开启静灯<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P43_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P43_clean.wav"></audio></td><td>麻煩你開啟近燈。</td><td>麻烦你开启静灯</td><td>请关闭静音<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P43_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P43_near_sound.wav"></audio></td><td>麻煩你開啟近燈。</td><td>麻烦你开启静灯</td><td>请关闭静音<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P44_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P44_near_sound.wav"></audio></td><td>現在幫我開啟近燈。</td><td>现在帮我开启紧灯</td><td>打開左方向燈<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P44_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P44_clean.wav"></audio></td><td>現在幫我開啟近燈。</td><td>现在帮我开启静灯</td><td>請開啟靜音<br>不符</td><td>開啟近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P45_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P45_clean.wav"></audio></td><td>請把近燈開啟。</td><td>请把晴灯开启</td><td>請把近燈打開<br>符合</td><td>請把近燈打開<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;晴灯&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P45_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P45_near_sound.wav"></audio></td><td>請把近燈開啟。</td><td>请把镜灯开启</td><td>請把近燈打開<br>符合</td><td>開啟近燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P46_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P46_near_sound.wav"></audio></td><td>幫我關閉近燈。</td><td>幫我關閉警燈</td><td>關閉警燈<br>不符</td><td>關閉警燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.turn_signal.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;side&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P46_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P46_clean.wav"></audio></td><td>幫我關閉近燈。</td><td>幫我關閉鏡燈</td><td>關閉近燈<br>符合</td><td>關閉近燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P47_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P47_clean.wav"></audio></td><td>請幫我關閉近燈。</td><td>請幫我關閉鏡燈</td><td>關閉近燈<br>符合</td><td>關閉近燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P47_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P47_near_sound.wav"></audio></td><td>請幫我關閉近燈。</td><td>請幫我關閉景燈</td><td>關閉近燈<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P48_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P48_near_sound.wav"></audio></td><td>麻煩你關閉近燈。</td><td>麻烦你关闭镜灯</td><td>关闭近灯<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P48_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P48_clean.wav"></audio></td><td>麻煩你關閉近燈。</td><td>麻烦你关闭镜灯</td><td>关闭近灯<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P49_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P49_clean.wav"></audio></td><td>現在幫我關閉近燈。</td><td>现在帮我关闭镜灯</td><td>關閉近燈<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P49_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P49_near_sound.wav"></audio></td><td>現在幫我關閉近燈。</td><td>现在帮我关闭镜灯</td><td>關閉近燈<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P50_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P50_near_sound.wav"></audio></td><td>請把近燈關閉。</td><td>请把镜灯关闭</td><td>关闭近灯<br>符合</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P50_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P50_clean.wav"></audio></td><td>請把近燈關閉。</td><td>请把静灯关闭</td><td>请关闭音量<br>不符</td><td>關閉近燈<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P51_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P51_clean.wav"></audio></td><td>幫我開啟遠燈。</td><td>幫我開啟遠燈</td><td>開啟遠燈<br>符合</td><td>開啟遠燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P51_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P51_near_sound.wav"></audio></td><td>幫我開啟遠燈。</td><td>幫我開啟圓燈</td><td>打開近燈<br>不符</td><td>打開近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P52_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P52_near_sound.wav"></audio></td><td>請幫我開啟遠燈。</td><td>請幫我開啟圓燈</td><td>打開圓燈<br>不符</td><td>打開圓燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開圓燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P52_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P52_clean.wav"></audio></td><td>請幫我開啟遠燈。</td><td>请帮我开启远灯</td><td>开启远灯<br>符合</td><td>开启远灯<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P53_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P53_clean.wav"></audio></td><td>麻煩你開啟遠燈。</td><td>麻烦你开启远灯</td><td>开启远灯<br>符合</td><td>开启远灯<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P53_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P53_near_sound.wav"></audio></td><td>麻煩你開啟遠燈。</td><td>麻烦你开启原灯</td><td>打開近燈<br>不符</td><td>打開近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;打開近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P54_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P54_near_sound.wav"></audio></td><td>現在幫我開啟遠燈。</td><td>现在帮我开启圆灯</td><td>打開右方向燈<br>不符</td><td>打開右方向燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.turn_signal.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;side&quot;: &quot;right&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P54_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P54_clean.wav"></audio></td><td>現在幫我開啟遠燈。</td><td>现在帮我开启远灯</td><td>开启远灯<br>符合</td><td>开启远灯<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P55_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P55_clean.wav"></audio></td><td>請把遠燈開啟。</td><td>请把远灯开启</td><td>請開啟遠燈<br>符合</td><td>請開啟遠燈<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請開啟遠燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P55_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P55_near_sound.wav"></audio></td><td>請把遠燈開啟。</td><td>請把原燈開啟</td><td>請把近燈開啟<br>不符</td><td>請把近燈開啟<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P56_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P56_near_sound.wav"></audio></td><td>幫我關閉遠燈。</td><td>幫我關閉原燈</td><td>關閉近燈<br>不符</td><td>關閉近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P56_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P56_clean.wav"></audio></td><td>幫我關閉遠燈。</td><td>幫我關閉遠燈</td><td>關閉遠燈<br>符合</td><td>關閉遠燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P57_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P57_clean.wav"></audio></td><td>請幫我關閉遠燈。</td><td>请帮我关闭远灯</td><td>關閉遠燈<br>符合</td><td>關閉遠燈<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉遠燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P57_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P57_near_sound.wav"></audio></td><td>請幫我關閉遠燈。</td><td>請幫我關閉原燈</td><td>關閉近燈<br>不符</td><td>關閉近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P58_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P58_near_sound.wav"></audio></td><td>麻煩你關閉遠燈。</td><td>麻烦你关闭原灯</td><td>關閉近燈<br>不符</td><td>關閉近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P58_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P58_clean.wav"></audio></td><td>麻煩你關閉遠燈。</td><td>麻烦你关闭远灯</td><td>关闭远灯<br>符合</td><td>关闭远灯<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P59_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P59_clean.wav"></audio></td><td>現在幫我關閉遠燈。</td><td>现在帮我关闭远灯</td><td>關閉遠燈<br>符合</td><td>關閉遠燈<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉遠燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P59_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P59_near_sound.wav"></audio></td><td>現在幫我關閉遠燈。</td><td>現在幫我關閉原燈</td><td>關閉近燈<br>不符</td><td>關閉近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P60_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P60_near_sound.wav"></audio></td><td>請把遠燈關閉。</td><td>請把原燈關閉</td><td>關閉近燈<br>不符</td><td>關閉近燈<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P60_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P60_clean.wav"></audio></td><td>請把遠燈關閉。</td><td>請把遠燈關閉</td><td>關閉遠燈<br>符合</td><td>關閉遠燈<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P61_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P61_clean.wav"></audio></td><td>幫我調高音量。</td><td>帮我调高音量</td><td>提高音量<br>符合</td><td>提高音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P61_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P61_near_sound.wav"></audio></td><td>幫我調高音量。</td><td>帮我调高音量</td><td>提高音量<br>符合</td><td>提高音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P62_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P62_near_sound.wav"></audio></td><td>請幫我調高音量。</td><td>请帮我调高音量</td><td>請提高音量<br>符合</td><td>請提高音量<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請帮我调高音量&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P62_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P62_clean.wav"></audio></td><td>請幫我調高音量。</td><td>请帮我调高音量</td><td>請提高音量<br>符合</td><td>請提高音量<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請帮我调高音量&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P63_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P63_clean.wav"></audio></td><td>麻煩你調高音量。</td><td>麻烦你调高音量</td><td>提高音量<br>符合</td><td>提高音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P63_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P63_near_sound.wav"></audio></td><td>麻煩你調高音量。</td><td>麻烦你调高音了</td><td>提高音量<br>符合</td><td>提高音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P64_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P64_near_sound.wav"></audio></td><td>現在幫我調高音量。</td><td>现在帮我调高阴凉</td><td>提高風量<br>不符</td><td>提高風量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P64_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P64_clean.wav"></audio></td><td>現在幫我調高音量。</td><td>现在帮我调高音量</td><td>提高音量<br>符合</td><td>提高音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P65_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P65_clean.wav"></audio></td><td>請把音量調高。</td><td>请把音量调高</td><td>請把音量調高<br>符合</td><td>請把音量調高<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P65_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P65_near_sound.wav"></audio></td><td>請把音量調高。</td><td>请把音量调高</td><td>請把音量調高<br>符合</td><td>請把音量調高<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P66_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P66_near_sound.wav"></audio></td><td>幫我調低音量。</td><td>帮我调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P66_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P66_clean.wav"></audio></td><td>幫我調低音量。</td><td>帮我调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P67_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P67_clean.wav"></audio></td><td>請幫我調低音量。</td><td>请帮我调低尿</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P67_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P67_near_sound.wav"></audio></td><td>請幫我調低音量。</td><td>请帮我调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P68_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P68_near_sound.wav"></audio></td><td>麻煩你調低音量。</td><td>麻烦你调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P68_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P68_clean.wav"></audio></td><td>麻煩你調低音量。</td><td>麻烦你调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P69_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P69_clean.wav"></audio></td><td>現在幫我調低音量。</td><td>现在帮我调低音量</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P69_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P69_near_sound.wav"></audio></td><td>現在幫我調低音量。</td><td>现在帮我调低音药</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P70_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P70_near_sound.wav"></audio></td><td>請把音量調低。</td><td>请把音量调低</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P70_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P70_clean.wav"></audio></td><td>請把音量調低。</td><td>请把音量调低</td><td>降低音量<br>符合</td><td>降低音量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P71_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P71_clean.wav"></audio></td><td>幫我開啟靜音。</td><td>幫我開啟靜音</td><td>請把音量調低<br>不符</td><td>開啟靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P71_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P71_near_sound.wav"></audio></td><td>幫我開啟靜音。</td><td>幫我開啟靜音</td><td>請把音量調低<br>不符</td><td>開啟靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P72_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P72_near_sound.wav"></audio></td><td>請幫我開啟靜音。</td><td>请帮我开启静音</td><td>请关闭静音<br>不符</td><td>開啟靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P72_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P72_clean.wav"></audio></td><td>請幫我開啟靜音。</td><td>请帮我开启静音</td><td>请关闭静音<br>不符</td><td>開啟靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P73_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P73_clean.wav"></audio></td><td>麻煩你開啟靜音。</td><td>麻烦你开启静音</td><td>請取消靜音<br>不符</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P73_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P73_near_sound.wav"></audio></td><td>麻煩你開啟靜音。</td><td>麻烦你开启静音</td><td>請取消靜音<br>不符</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P74_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P74_near_sound.wav"></audio></td><td>現在幫我開啟靜音。</td><td>现在帮我开启静音</td><td>請將音量靜音<br>符合</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P74_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P74_clean.wav"></audio></td><td>現在幫我開啟靜音。</td><td>现在帮我开启静音</td><td>請將音量靜音<br>符合</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P75_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P75_clean.wav"></audio></td><td>請把靜音開啟。</td><td>请把静音开启</td><td>请开启静音<br>符合</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P75_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P75_near_sound.wav"></audio></td><td>請把靜音開啟。</td><td>請把靜音開啟</td><td>請把音量開啟<br>不符</td><td>開啟靜音<br>符合</td><td>✗ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P76_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P76_near_sound.wav"></audio></td><td>幫我取消靜音。</td><td>幫我取消靜音</td><td>取消靜音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P76_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P76_clean.wav"></audio></td><td>幫我取消靜音。</td><td>幫我取消靜音</td><td>取消靜音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P77_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P77_clean.wav"></audio></td><td>請幫我取消靜音。</td><td>请帮我取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P77_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P77_near_sound.wav"></audio></td><td>請幫我取消靜音。</td><td>请帮我取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P78_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P78_near_sound.wav"></audio></td><td>麻煩你取消靜音。</td><td>麻烦你取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P78_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P78_clean.wav"></audio></td><td>麻煩你取消靜音。</td><td>麻烦你取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P79_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P79_clean.wav"></audio></td><td>現在幫我取消靜音。</td><td>现在帮我取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P79_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P79_near_sound.wav"></audio></td><td>現在幫我取消靜音。</td><td>现在帮我取消静音</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P80_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P80_near_sound.wav"></audio></td><td>請把靜音取消。</td><td>請把靜音取消</td><td>取消靜音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P80_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P80_clean.wav"></audio></td><td>請把靜音取消。</td><td>请把静音取消</td><td>取消静音<br>符合</td><td>取消靜音<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: &quot;explicit_audio_or_low_beam_command&quot;,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P81_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P81_clean.wav"></audio></td><td>幫我打開冷氣。</td><td>幫我打開冷氣</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P81_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P81_near_sound.wav"></audio></td><td>幫我打開冷氣。</td><td>幫我打開冷氣</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P82_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P82_near_sound.wav"></audio></td><td>請幫我打開冷氣。</td><td>请帮我打开冷气</td><td>請把冷氣打開<br>符合</td><td>請把冷氣打開<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請帮我打开冷气&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P82_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P82_clean.wav"></audio></td><td>請幫我打開冷氣。</td><td>请帮我打开冷气</td><td>請把冷氣打開<br>符合</td><td>請把冷氣打開<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請帮我打开冷气&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P83_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P83_clean.wav"></audio></td><td>麻煩你打開冷氣。</td><td>麻烦你打开冷气</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P83_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P83_near_sound.wav"></audio></td><td>麻煩你打開冷氣。</td><td>麻烦你打开冷气</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P84_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P84_near_sound.wav"></audio></td><td>現在幫我打開冷氣。</td><td>现在帮我打开冷气</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我打開冷氣&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P84_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P84_clean.wav"></audio></td><td>現在幫我打開冷氣。</td><td>现在帮我打开冷气</td><td>打開冷氣<br>符合</td><td>打開冷氣<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我打開冷氣&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P85_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P85_clean.wav"></audio></td><td>請把冷氣打開。</td><td>请把冷气打开</td><td>請把冷氣打開<br>符合</td><td>請把冷氣打開<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P85_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P85_near_sound.wav"></audio></td><td>請把冷氣打開。</td><td>请把冷机打开</td><td>請把冷氣打開<br>符合</td><td>請把冷氣打開<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P86_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P86_near_sound.wav"></audio></td><td>幫我關閉冷氣。</td><td>幫我關閉冷氣</td><td>關閉冷氣<br>符合</td><td>關閉冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P86_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P86_clean.wav"></audio></td><td>幫我關閉冷氣。</td><td>帮我关闭冷气</td><td>關閉冷氣<br>符合</td><td>關閉冷氣<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P87_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P87_clean.wav"></audio></td><td>請幫我關閉冷氣。</td><td>请帮我关闭冷气</td><td>請關閉冷氣<br>符合</td><td>請關閉冷氣<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請關閉冷氣&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P87_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P87_near_sound.wav"></audio></td><td>請幫我關閉冷氣。</td><td>请帮我关闭冷静</td><td>请关闭静音<br>不符</td><td>请关闭静音<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;请关闭静音&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P88_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P88_near_sound.wav"></audio></td><td>麻煩你關閉冷氣。</td><td>麻烦你关闭冷气</td><td>关闭冷气<br>符合</td><td>关闭冷气<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P88_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P88_clean.wav"></audio></td><td>麻煩你關閉冷氣。</td><td>麻烦你关闭冷气</td><td>关闭冷气<br>符合</td><td>关闭冷气<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="1" class="bad"><td>P89_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P89_clean.wav"></audio></td><td>現在幫我關閉冷氣。</td><td>现在帮我关闭冷气</td><td>關閉冷氣<br>符合</td><td>關閉冷氣<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我關閉冷氣&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P89_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P89_near_sound.wav"></audio></td><td>現在幫我關閉冷氣。</td><td>现在帮我关闭冷气</td><td>關閉冷氣<br>符合</td><td>關閉冷氣<br>符合</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;現在幫我關閉冷氣&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P90_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P90_near_sound.wav"></audio></td><td>請把冷氣關閉。</td><td>请把冷记关闭</td><td>請把冷氣關閉<br>符合</td><td>請把冷氣關閉<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P90_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P90_clean.wav"></audio></td><td>請把冷氣關閉。</td><td>请把冷气关闭</td><td>請把冷氣關閉<br>符合</td><td>請把冷氣關閉<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P91_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P91_clean.wav"></audio></td><td>幫我調高風量。</td><td>帮我调高风料</td><td>提高風量<br>符合</td><td>提高風量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P91_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P91_near_sound.wav"></audio></td><td>幫我調高風量。</td><td>幫我調高分量</td><td>提高音量<br>不符</td><td>提高音量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P92_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P92_near_sound.wav"></audio></td><td>請幫我調高風量。</td><td>请帮我调高份量</td><td>請把份量調高<br>不符</td><td>請把份量調高<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: [
+    &quot;請把份量調高&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P92_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P92_clean.wav"></audio></td><td>請幫我調高風量。</td><td>请帮我调高风量</td><td>提高风量<br>符合</td><td>提高风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P93_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P93_clean.wav"></audio></td><td>麻煩你調高風量。</td><td>麻烦你调高风量</td><td>提高风量<br>符合</td><td>提高风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P93_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P93_near_sound.wav"></audio></td><td>麻煩你調高風量。</td><td>麻烦你调高份量</td><td>提高份量<br>不符</td><td>提高份量<br>不符</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="0" class=""><td>P94_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P94_near_sound.wav"></audio></td><td>現在幫我調高風量。</td><td>现在帮我调高份量</td><td>提高風量<br>符合</td><td>提高風量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P94_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P94_clean.wav"></audio></td><td>現在幫我調高風量。</td><td>现在帮我调高风量</td><td>提高风量<br>符合</td><td>提高风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P95_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P95_clean.wav"></audio></td><td>請把風量調高。</td><td>请把风量调高</td><td>提高风量<br>符合</td><td>提高风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P95_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P95_near_sound.wav"></audio></td><td>請把風量調高。</td><td>請把分量調高</td><td>請把音量調高<br>不符</td><td>請把音量調高<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P96_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P96_near_sound.wav"></audio></td><td>幫我調低風量。</td><td>幫我調低份量</td><td>降低份量<br>不符</td><td>降低份量<br>不符</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P96_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P96_clean.wav"></audio></td><td>幫我調低風量。</td><td>帮我调低风量</td><td>降低风量<br>符合</td><td>降低风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P97_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P97_clean.wav"></audio></td><td>請幫我調低風量。</td><td>请帮我调低风量</td><td>降低风量<br>符合</td><td>降低风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P97_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P97_near_sound.wav"></audio></td><td>請幫我調低風量。</td><td>请帮我调低分量</td><td>降低音量<br>不符</td><td>降低音量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P98_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P98_near_sound.wav"></audio></td><td>麻煩你調低風量。</td><td>麻烦你调低分量</td><td>降低音量<br>不符</td><td>降低音量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P98_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P98_clean.wav"></audio></td><td>麻煩你調低風量。</td><td>麻烦你调低风量</td><td>降低风量<br>符合</td><td>降低风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P99_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P99_clean.wav"></audio></td><td>現在幫我調低風量。</td><td>现在帮我调低风量</td><td>降低风量<br>符合</td><td>降低风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P99_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P99_near_sound.wav"></audio></td><td>現在幫我調低風量。</td><td>现在帮我调低分量</td><td>降低音量<br>不符</td><td>降低音量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-bad="1" class="bad"><td>P100_near_sound<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P100_near_sound.wav"></audio></td><td>請把風量調低。</td><td>请把份量调低</td><td>降低音量<br>不符</td><td>降低音量<br>不符</td><td>✗ → ✗<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-bad="0" class=""><td>P100_clean<br><audio controls preload="none" src="../normalization_nearsound100_tts_20260912/audio/P100_clean.wav"></audio></td><td>請把風量調低。</td><td>请把风量调低</td><td>降低风量<br>符合</td><td>降低风量<br>符合</td><td>✓ → ✓<details><summary>工具與原文校正</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;source_override&quot;: null,
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+</tbody></table><script>function filter(){let q=document.querySelector("#q").value.toLowerCase(),g=document.querySelector("#group").value,b=document.querySelector("#bad").checked;document.querySelectorAll("tbody tr").forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q)||(g!=="all"&&r.dataset.group!==g)||(b&&r.dataset.bad!=="1"))}document.querySelector("#q").addEventListener("input",filter);document.querySelector("#group").addEventListener("change",filter);document.querySelector("#bad").addEventListener("change",filter);document.querySelectorAll("audio").forEach(a=>a.addEventListener("play",()=>document.querySelectorAll("audio").forEach(b=>{if(a!==b)b.pause()})));filter()</script></html>

@@ -1,0 +1,12 @@
+[
+  {
+    "response": "測試車的電池電量是百分之二十。",
+    "expected": 1.0,
+    "actual": 1.0
+  },
+  {
+    "response": "測試車的電池電量是百分之八十。",
+    "expected": 0.0,
+    "actual": 0.0
+  }
+]

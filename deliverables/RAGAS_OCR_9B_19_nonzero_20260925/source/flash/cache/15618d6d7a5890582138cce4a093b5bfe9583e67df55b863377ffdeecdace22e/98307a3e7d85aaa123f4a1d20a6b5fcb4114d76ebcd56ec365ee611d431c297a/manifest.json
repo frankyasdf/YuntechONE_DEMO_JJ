@@ -1,0 +1,129 @@
+{
+  "completed_at": "2026-09-24T14:24:03+00:00",
+  "created_at": "2026-08-24T06:56:07+00:00",
+  "document_id": "15618d6d7a5890582138cce4a093b5bfe9583e67df55b863377ffdeecdace22e",
+  "file_size": 469402,
+  "manifest_version": 1,
+  "ocr_config": {
+    "base_size": 1024,
+    "cache_format_version": 1,
+    "crop_mode": true,
+    "dpi": 200,
+    "image_size": 640,
+    "inference_mode": "single_page_gundam",
+    "max_length": 8192,
+    "model": "baidu/Unlimited-OCR",
+    "ngram_window": 128,
+    "no_repeat_ngram_size": 35,
+    "prompt": "<image>document parsing.",
+    "revision": "main",
+    "torch_dtype": "bfloat16"
+  },
+  "ocr_config_hash": "98307a3e7d85aaa123f4a1d20a6b5fcb4114d76ebcd56ec365ee611d431c297a",
+  "page_count": 10,
+  "pages": {
+    "1": {
+      "attempts": 2,
+      "characters": 371,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:08:51+00:00"
+    },
+    "10": {
+      "attempts": 2,
+      "characters": 115,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:35:05+00:00"
+    },
+    "2": {
+      "attempts": 2,
+      "characters": 1841,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:11:59+00:00"
+    },
+    "3": {
+      "attempts": 2,
+      "characters": 2512,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:15:35+00:00"
+    },
+    "4": {
+      "attempts": 2,
+      "characters": 2192,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:18:58+00:00"
+    },
+    "5": {
+      "attempts": 2,
+      "characters": 1969,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:21:59+00:00"
+    },
+    "6": {
+      "attempts": 2,
+      "characters": 2037,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:25:16+00:00"
+    },
+    "7": {
+      "attempts": 2,
+      "characters": 1563,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:28:26+00:00"
+    },
+    "8": {
+      "attempts": 2,
+      "characters": 882,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:30:59+00:00"
+    },
+    "9": {
+      "attempts": 2,
+      "characters": 2326,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:34:28+00:00"
+    }
+  },
+  "pdf_metadata": {
+    "creationDate": "D:20161123155356+08'00'",
+    "creator": "Adobe InDesign CS5 (7.0)",
+    "format": "PDF 1.4",
+    "modDate": "D:20161123155359+08'00'",
+    "producer": "Adobe PDF Library 9.9"
+  },
+  "pdf_sha256": "15618d6d7a5890582138cce4a093b5bfe9583e67df55b863377ffdeecdace22e",
+  "rag": {
+    "chunk_count": 13,
+    "chunk_overlap": 180,
+    "chunk_size": 1200,
+    "chunks_jsonl": "chunks.jsonl",
+    "document_markdown": "document.md",
+    "document_text": "document.txt",
+    "format_version": 1,
+    "updated_at": "2026-09-24T14:24:03+00:00"
+  },
+  "source_files": [
+    "/home/nvidia/Unlimited-OCR/input/故障查修.pdf"
+  ],
+  "status": "complete",
+  "updated_at": "2026-09-24T14:24:03+00:00"
+}

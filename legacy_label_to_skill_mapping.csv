@@ -1,0 +1,54 @@
+﻿label,command_code,legacy_name,skill,arguments,execution_kind,legacy_enabled,requires_voiceprint,requires_confirmation,executor,notes
+0,0000,0000_other,conversation.no_skill,{},none,True,False,False,,不是可執行控制指令。
+1,0100,0100_engine_off,vehicle.engine.set,"{""enabled"": false}",dashboard,True,False,False,Dashboard.control('0100'),舊版只切換黑畫面狀態，沒有直接送 CAN。
+2,0101,0101_engine_start,vehicle.engine.set,"{""enabled"": true}",dashboard,True,False,False,Dashboard.control('0101'),舊版只切換黑畫面狀態，沒有直接送 CAN。
+3,0200,0200_remain_battery,vehicle.battery.read,{},query,False,False,False,Dashboard.control('0200'),Dashboard 對 0200 只有 pass，尚未實作讀值。
+4,0300,0300_light_flash_off,vehicle.light.flash.set,"{""enabled"": false}",can,False,False,False,CANbus_Control.canbus_flash_light(False),Canbus.py 有關閉能力，但 Dashboard.control 沒有 0300 分支。
+5,0301,0301_light_flash_on,vehicle.light.flash.set,"{""enabled"": true}",can,True,True,False,CANbus_Control.canbus_flash_light(True),
+6,0400,0400_light_far_off,vehicle.light.high_beam.set,"{""enabled"": false}",can,True,True,False,CANbus_Control.canbus_far_light(False),
+7,0401,0401_light_far_on,vehicle.light.high_beam.set,"{""enabled"": true}",can,True,True,False,CANbus_Control.canbus_far_light(True),
+8,0500,0500_light_low_off,vehicle.light.low_beam.set,"{""enabled"": false}",can,True,True,False,CANbus_Control.canbus_low_light(False),
+9,0501,0501_light_low_on,vehicle.light.low_beam.set,"{""enabled"": true}",can,True,True,False,CANbus_Control.canbus_low_light(True),
+10,0600,0600_window_top_off,vehicle.sunroof.set,"{""action"": ""close""}",can,True,False,False,Dashboard.control('0600') → canbus_window_top(1),
+11,0601,0601_window_top_on,vehicle.sunroof.set,"{""action"": ""open""}",can,True,False,False,Dashboard.control('0601') → canbus_window_top(6),
+12,0602,0602_window_top_down,vehicle.sunroof.set,"{""action"": ""down""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 12 改成 other。
+13,0603,0603_window_top_up,vehicle.sunroof.set,"{""action"": ""up""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 13 改成 other。
+14,0700,0700_window_left_off,vehicle.window.left.set,"{""action"": ""close""}",can,True,False,False,Dashboard.control('0700') → canbus_window_left(0),
+15,0701,0701_window_left_on,vehicle.window.left.set,"{""action"": ""open""}",can,True,False,False,Dashboard.control('0701') → canbus_window_left(1),
+16,0702,0702_window_left_down,vehicle.window.left.set,"{""action"": ""down""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 16 改成 other。
+17,0703,0703_window_left_up,vehicle.window.left.set,"{""action"": ""up""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 17 改成 other。
+18,0800,0800_window_right_off,vehicle.window.right.set,"{""action"": ""close""}",can,True,False,False,Dashboard.control('0800') → canbus_window_right(0),
+19,0801,0801_window_right_on,vehicle.window.right.set,"{""action"": ""open""}",can,True,False,False,Dashboard.control('0801') → canbus_window_right(1),
+20,0802,0802_window_right_down,vehicle.window.right.set,"{""action"": ""down""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 20 改成 other。
+21,0803,0803_window_right_up,vehicle.window.right.set,"{""action"": ""up""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 21 改成 other。
+22,0900,0900_volume_off,audio.volume.set,"{""action"": ""mute""}",dashboard,True,False,False,Dashboard.control('0900') → VolumeControl.mute(),
+23,0901,0901_volume_on,audio.volume.set,"{""action"": ""unmute""}",dashboard,True,False,False,Dashboard.control('0901') → VolumeControl.set_volume(...),
+24,0902,0902_volume_down,audio.volume.set,"{""action"": ""decrease""}",dashboard,True,False,False,Dashboard.control('0902'),
+25,0903,0903_volume_up,audio.volume.set,"{""action"": ""increase""}",dashboard,True,False,False,Dashboard.control('0903'),
+26,1000,1000_ac_off,climate.ac.set,"{""action"": ""off""}",dashboard,True,False,False,Dashboard.control('1000'),
+27,1001,1001_ac_on,climate.ac.set,"{""action"": ""on""}",dashboard,True,False,False,Dashboard.control('1001'),
+28,1002,1002_ac_down,climate.ac.set,"{""action"": ""decrease""}",dashboard,True,False,False,Dashboard.control('1002'),
+29,1003,1003_ac_up,climate.ac.set,"{""action"": ""increase""}",dashboard,True,False,False,Dashboard.control('1003'),
+30,1006,1006_ac_set,climate.ac.set,"{""action"": ""set""}",dashboard,False,False,False,,label_map 有 1006，但 Dashboard.control 沒有此分支，也沒有溫度參數格式。
+31,1102,1102_fan_down,climate.fan.set,"{""action"": ""decrease""}",dashboard,True,False,False,Dashboard.control('1102'),
+32,1103,1103_fan_up,climate.fan.set,"{""action"": ""increase""}",dashboard,True,False,False,Dashboard.control('1103'),
+33,1104,1104_fan_min,climate.fan.set,"{""action"": ""minimum""}",dashboard,True,False,False,Dashboard.control('1104'),
+34,1105,1105_fan_max,climate.fan.set,"{""action"": ""maximum""}",dashboard,True,False,False,Dashboard.control('1105'),
+35,1200,1200_window_all_off,vehicle.window.all.set,"{""action"": ""close""}",can,True,False,False,Dashboard.control('1200') → canbus_window_all(0),
+36,1201,1201_window_all_on,vehicle.window.all.set,"{""action"": ""open""}",can,True,False,False,Dashboard.control('1201') → canbus_window_all(1),
+37,1202,1202_window_all_up,vehicle.window.all.set,"{""action"": ""up""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 37 改成 other。
+38,1203,1203_window_all_down,vehicle.window.all.set,"{""action"": ""down""}",can,False,False,False,,demov4.2.py 的 no_mode 集合會把 label 38 改成 other。
+39,2000,2000_Gate,navigation.start,"{""destination"": ""gate""}",navigation,True,False,True,CANbus_Control.canbus_Gate(0),
+40,2001,2001_Engineering_Hall,navigation.start,"{""destination"": ""engineering_hall""}",navigation,True,False,True,CANbus_Control.canbus_Engineering_Hall(0),
+41,2002,2002_gym,navigation.start,"{""destination"": ""gym""}",navigation,True,False,True,CANbus_Control.canbus_gym(0),
+42,2003,2003_Activity_Center,navigation.start,"{""destination"": ""activity_center""}",navigation,True,False,True,CANbus_Control.canbus_Activity_Center(0),
+43,2004,2004_Design,navigation.start,"{""destination"": ""design""}",navigation,True,False,True,CANbus_Control.canbus_Design(0),
+44,2005,2005_Humanities,navigation.start,"{""destination"": ""humanities""}",navigation,True,False,True,CANbus_Control.canbus_Humanities(0),
+45,2006,2006_Management,navigation.start,"{""destination"": ""management""}",navigation,True,False,True,CANbus_Control.canbus_Management(0),
+46,2007,2007_Yuntai_Hall,navigation.start,"{""destination"": ""yuntai_hall""}",navigation,True,False,True,CANbus_Control.canbus_Yuntai_Hall(0),
+47,2008,2008_parking,navigation.start,"{""destination"": ""parking""}",navigation,False,False,True,,demov4.2.py 把 label 47 放在 no_mode，Canbus.py 也沒有停車場函式。
+48,3001,3001_register_start,voiceprint.register,{},voiceprint,True,False,True,demov4.2.py 聲紋註冊流程,
+49,3002,3002_register_delet,voiceprint.delete,{},voiceprint,True,False,True,demov4.2.py 聲紋刪除流程,
+50,4000,4000_meeting_on,meeting.video.set,"{""enabled"": true}",meeting,True,False,False,切換 Jitsi 視窗 + meeting.bin=True,
+51,4001,4001_meeting_off,meeting.video.set,"{""enabled"": false}",meeting,True,False,False,切回 FullScreenWindow + meeting.bin=False,
+52,6666,6666_eggs,system.hidden_mode.activate,{},special,True,False,False,canbus_flash_light(True) + 播放 6666 音效,

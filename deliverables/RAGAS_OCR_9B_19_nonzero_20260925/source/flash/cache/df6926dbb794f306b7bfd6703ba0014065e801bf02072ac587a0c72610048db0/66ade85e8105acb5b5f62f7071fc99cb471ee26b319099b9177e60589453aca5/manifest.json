@@ -1,0 +1,79 @@
+{
+  "completed_at": "2026-09-24T02:39:43+00:00",
+  "created_at": "2026-09-24T02:34:18+00:00",
+  "document_id": "df6926dbb794f306b7bfd6703ba0014065e801bf02072ac587a0c72610048db0",
+  "file_size": 3769596,
+  "manifest_version": 1,
+  "ocr_config": {
+    "base_size": 1024,
+    "cache_format_version": 1,
+    "crop_mode": true,
+    "dpi": 200,
+    "image_size": 640,
+    "inference_mode": "single_page_gundam",
+    "max_length": 8192,
+    "model": "baidu/Unlimited-OCR",
+    "ngram_window": 128,
+    "no_repeat_ngram_size": 35,
+    "prompt": "<image>document parsing. Parse the document faithfully and preserve its visual hierarchy. Output true section titles and subtitles as Markdown headings (#, ##, ###) according to their visual hierarchy. Use Markdown headings only for visually distinct section titles; do not turn numbered procedure steps, list items, table cells, headers, footers, or page numbers into headings. Preserve tables, lists, and the original reading order. Do not summarize, rewrite, infer missing text, or add labels that are not present in the document.",
+    "revision": "main",
+    "torch_dtype": "bfloat16"
+  },
+  "ocr_config_hash": "66ade85e8105acb5b5f62f7071fc99cb471ee26b319099b9177e60589453aca5",
+  "page_count": 4,
+  "pages": {
+    "1": {
+      "attempts": 1,
+      "characters": 1243,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-24T02:35:54+00:00"
+    },
+    "2": {
+      "attempts": 1,
+      "characters": 1050,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-24T02:37:37+00:00"
+    },
+    "3": {
+      "attempts": 1,
+      "characters": 915,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-24T02:39:09+00:00"
+    },
+    "4": {
+      "attempts": 1,
+      "characters": 601,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-24T02:39:43+00:00"
+    }
+  },
+  "pdf_metadata": {
+    "format": "PDF 1.7"
+  },
+  "pdf_sha256": "df6926dbb794f306b7bfd6703ba0014065e801bf02072ac587a0c72610048db0",
+  "rag": {
+    "chunk_count": 4,
+    "chunk_overlap": 180,
+    "chunk_size": 1200,
+    "chunking_strategy": "markdown_heading_first",
+    "chunks_jsonl": "chunks.jsonl",
+    "document_markdown": "document.md",
+    "document_text": "document.txt",
+    "format_version": 2,
+    "rag_text_source": "ocr",
+    "updated_at": "2026-09-24T02:39:43+00:00"
+  },
+  "source_files": [
+    "/home/nvidia/Unlimited-OCR/input/PCB異常處理SOP_v1.pdf"
+  ],
+  "status": "complete",
+  "updated_at": "2026-09-24T02:39:43+00:00"
+}

@@ -1,0 +1,12 @@
+{
+  "started": "2026-09-14T19:27:13+0800",
+  "input": "unchanged archived Whisper strings; no new TTS/ASR; no CAN execution; authorized voiceprint state simulated only for dry-run routing",
+  "evaluation": "strict original expected skill and text matcher, no post-hoc acceptance relaxation",
+  "classifier_before_sha256": "c296bc365427e171ff01ee2e2af93e743ac92deef27bc4e93c51f95c27a611d5",
+  "classifier_after_sha256": "e32bceb9511e51aad4ebd5177f8fd6b1a23b7a1907371a964bab9fb83c656cca",
+  "original_scored_sha256": "7047cd18e2fea4eab53cad6d94b86355fcbbeb257792f341958f9ea684cadc59",
+  "model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "n_ctx": 8192,
+  "scope": "development regression set; previously observed samples, not held-out generalization",
+  "load_seconds": 3.87566719786264
+}

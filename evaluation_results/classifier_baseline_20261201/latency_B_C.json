@@ -1,0 +1,386 @@
+{
+ "B_cache_off": [
+  {
+   "id": "P01_near_sound",
+   "seconds": 4.959766890853643,
+   "usage": {
+    "prompt_tokens": 3290,
+    "completion_tokens": 32,
+    "total_tokens": 3322
+   }
+  },
+  {
+   "id": "P02_near_sound",
+   "seconds": 5.016507194843143,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "P03_near_sound",
+   "seconds": 4.81513105193153,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 32,
+    "total_tokens": 3323
+   }
+  },
+  {
+   "id": "P04_near_sound",
+   "seconds": 5.036952277179807,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "P05_near_sound",
+   "seconds": 4.882856247015297,
+   "usage": {
+    "prompt_tokens": 3290,
+    "completion_tokens": 31,
+    "total_tokens": 3321
+   }
+  },
+  {
+   "id": "P06_near_sound",
+   "seconds": 4.793624076992273,
+   "usage": {
+    "prompt_tokens": 3290,
+    "completion_tokens": 32,
+    "total_tokens": 3322
+   }
+  },
+  {
+   "id": "P07_near_sound",
+   "seconds": 4.873612347990274,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "P08_near_sound",
+   "seconds": 4.853952305857092,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "P09_near_sound",
+   "seconds": 4.851110137999058,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "P10_near_sound",
+   "seconds": 4.804958019871265,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 33,
+    "total_tokens": 3324
+   }
+  },
+  {
+   "id": "R01",
+   "seconds": 4.559461618307978,
+   "usage": {
+    "prompt_tokens": 3295,
+    "completion_tokens": 35,
+    "total_tokens": 3330
+   }
+  },
+  {
+   "id": "R02",
+   "seconds": 4.483230588026345,
+   "usage": {
+    "prompt_tokens": 3293,
+    "completion_tokens": 33,
+    "total_tokens": 3326
+   }
+  },
+  {
+   "id": "R03",
+   "seconds": 5.478674903977662,
+   "usage": {
+    "prompt_tokens": 3298,
+    "completion_tokens": 38,
+    "total_tokens": 3336
+   }
+  },
+  {
+   "id": "R04",
+   "seconds": 5.345093433279544,
+   "usage": {
+    "prompt_tokens": 3293,
+    "completion_tokens": 35,
+    "total_tokens": 3328
+   }
+  },
+  {
+   "id": "R05",
+   "seconds": 4.957901888992637,
+   "usage": {
+    "prompt_tokens": 3295,
+    "completion_tokens": 37,
+    "total_tokens": 3332
+   }
+  },
+  {
+   "id": "R06",
+   "seconds": 5.0304479519836605,
+   "usage": {
+    "prompt_tokens": 3293,
+    "completion_tokens": 37,
+    "total_tokens": 3330
+   }
+  },
+  {
+   "id": "R07",
+   "seconds": 5.456346685066819,
+   "usage": {
+    "prompt_tokens": 3295,
+    "completion_tokens": 39,
+    "total_tokens": 3334
+   }
+  },
+  {
+   "id": "R08",
+   "seconds": 5.2954475451260805,
+   "usage": {
+    "prompt_tokens": 3291,
+    "completion_tokens": 31,
+    "total_tokens": 3322
+   }
+  },
+  {
+   "id": "R09",
+   "seconds": 5.17823042627424,
+   "usage": {
+    "prompt_tokens": 3294,
+    "completion_tokens": 34,
+    "total_tokens": 3328
+   }
+  },
+  {
+   "id": "R10",
+   "seconds": 4.855941487941891,
+   "usage": {
+    "prompt_tokens": 3293,
+    "completion_tokens": 33,
+    "total_tokens": 3326
+   }
+  }
+ ],
+ "C_short_prompt": [
+  {
+   "id": "P01_near_sound",
+   "seconds": 0.6893116561695933,
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"打開車框\",\"t\":[1]}"
+  },
+  {
+   "id": "P02_near_sound",
+   "seconds": 1.0914714657701552,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"打开车筐\",\"t\":[],\"l\":\"zh\",\"q\":\"请帮我打开车筐\"}"
+  },
+  {
+   "id": "P03_near_sound",
+   "seconds": 1.1477742232382298,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"other\",\"n\":\"打开车筐\",\"t\":[],\"l\":\"zh\",\"q\":\"麻烦你打开车筐\"}"
+  },
+  {
+   "id": "P04_near_sound",
+   "seconds": 1.0910146599635482,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"打开车筐\",\"t\":[],\"l\":\"zh\",\"q\":\"现在帮我打开车筐\"}"
+  },
+  {
+   "id": "P05_near_sound",
+   "seconds": 1.0574807650409639,
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 25,
+    "total_tokens": 87
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"打开车筐\",\"t\":[],\"l\":\"zh\",\"q\":\"请把车筐打开\"}"
+  },
+  {
+   "id": "P06_near_sound",
+   "seconds": 0.6811775281094015,
+   "usage": {
+    "prompt_tokens": 62,
+    "completion_tokens": 15,
+    "total_tokens": 77
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"關閉車框\",\"t\":[1]}"
+  },
+  {
+   "id": "P07_near_sound",
+   "seconds": 1.15223071211949,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"关闭车框\",\"t\":[],\"l\":\"zh\",\"q\":\"请帮我关闭车框\"}"
+  },
+  {
+   "id": "P08_near_sound",
+   "seconds": 1.1599410292692482,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 26,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"关闭车框\",\"t\":[],\"l\":\"zh\",\"q\":\"麻烦你关闭车框\"}"
+  },
+  {
+   "id": "P09_near_sound",
+   "seconds": 0.7049196599982679,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"关闭车筐\",\"t\":[1]}"
+  },
+  {
+   "id": "P10_near_sound",
+   "seconds": 0.6991036897525191,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 15,
+    "total_tokens": 78
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"關閉車框\",\"t\":[1]}"
+  },
+  {
+   "id": "R01",
+   "seconds": 2.24457425205037,
+   "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 55,
+    "total_tokens": 122
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"檢查電路板電壓與風扇電磁鐵吸力，確認風扇電路板是否燒毀或風扇卡死，並檢查連接線束是否斷裂。\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R02",
+   "seconds": 0.9650797480717301,
+   "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"冷卻風扇故障\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R03",
+   "seconds": 1.7396163209341466,
+   "usage": {
+    "prompt_tokens": 70,
+    "completion_tokens": 41,
+    "total_tokens": 111
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"Check the fan relay and wiring harness for continuity, inspect the fan motor for damage, and verify the fan speed sensor if applicable.\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R04",
+   "seconds": 1.0083381519652903,
+   "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 23,
+    "total_tokens": 88
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"動力控制系統的電動水泵不會動\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R05",
+   "seconds": 1.8309532376006246,
+   "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 43,
+    "total_tokens": 110
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"檢查電路斷路器、電壓與脈衝信號、水幫浦電阻及電流、電路板故障\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R06",
+   "seconds": 1.0193095370195806,
+   "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 24,
+    "total_tokens": 89
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"檢查電池水泵電路及電壓\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R07",
+   "seconds": 1.8422443768940866,
+   "usage": {
+    "prompt_tokens": 67,
+    "completion_tokens": 45,
+    "total_tokens": 112
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"檢查電路連接、電壓及電流，確認水泵電路是否短路或斷路，並檢查水泵電阻值是否正常。\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R08",
+   "seconds": 1.7156990077346563,
+   "usage": {
+    "prompt_tokens": 63,
+    "completion_tokens": 41,
+    "total_tokens": 104
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"檢查OBC電路與溫度傳感器，確認是否因過熱導致故障，並檢查電壓是否穩定。\",\"t\":[1,2,3]}"
+  },
+  {
+   "id": "R09",
+   "seconds": 0.8381652282550931,
+   "usage": {
+    "prompt_tokens": 66,
+    "completion_tokens": 18,
+    "total_tokens": 84
+   },
+   "answer": "{\"k\":\"other\",\"n\":\"車載充電機發熱\",\"t\":[1]}"
+  },
+  {
+   "id": "R10",
+   "seconds": 0.8888105149380863,
+   "usage": {
+    "prompt_tokens": 65,
+    "completion_tokens": 21,
+    "total_tokens": 86
+   },
+   "answer": "{\"k\":\"repair\",\"n\":\"OBC temperature too high\",\"t\":[1,2,3]}"
+  }
+ ]
+}

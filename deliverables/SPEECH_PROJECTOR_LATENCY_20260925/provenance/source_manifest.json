@@ -1,0 +1,158 @@
+[
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/REPORT.md",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/REPORT.md",
+    "size_bytes": 6326,
+    "sha256": "736f71d5f36d25862d235e7048f0260d65f98b6f7cf958af43855c0b86efcb8b"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/chinese_single_command.csv",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/chinese_single_command.csv",
+    "size_bytes": 2360,
+    "sha256": "1ac5e701358c6d7fe6f2d7f709ef23a7fd1d4c70a05eeed142887eb7b2c31482"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/chinese_triple_command.csv",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/chinese_triple_command.csv",
+    "size_bytes": 2401,
+    "sha256": "926cbbd4c3218046ca989d2d7179f9a651a450f6b80d08023eeb53cbe4a5aa34"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/production_frontend/paired_runs.csv",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/production_frontend/paired_runs.csv",
+    "size_bytes": 4257,
+    "sha256": "463d9ae928bfbbd5210097ebde0ad04a01b918f3c0128876539a7a03de81ed03"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/production_frontend/summary.json",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/production_frontend/summary.json",
+    "size_bytes": 1857,
+    "sha256": "4a8aae06848cd0b71a85c7a19e9d836abf2a9fbf4a125e573e913e5b5f0e0889"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/test_audio.csv",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/test_audio.csv",
+    "size_bytes": 2951,
+    "sha256": "c733a48b713cac40eb8f8813da47a803e1a17ad4c8a17ab0436b076804e24883"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/user_window_recording/REPORT.md",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/user_window_recording/REPORT.md",
+    "size_bytes": 2924,
+    "sha256": "03e48d826b72c3d60135d1cf3187b8af147bbdfc77c82355a4f92992c079a32b"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/user_window_recording/intent_dry_run.json",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/user_window_recording/intent_dry_run.json",
+    "size_bytes": 6840,
+    "sha256": "b0f2d818893f17ed3c0b49f6557e980825ebdc257e3a40ebb55993da74df09b9"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/user_window_recording/paired_runs.csv",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/user_window_recording/paired_runs.csv",
+    "size_bytes": 1563,
+    "sha256": "4b6292fc1a954568e3c88e08718475c852339880ebd403d1026247f8595b35c7"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/user_window_recording/summary.json",
+    "package_path": "evaluation_results/speech_projector_latency_20260925/user_window_recording/summary.json",
+    "size_bytes": 1270,
+    "sha256": "4819e334a3c8314ae00b7557f36242a7f53a6cd5c9fa53829afcddadaa1821d4"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/PROJECT_ARCHITECTURE_REPORT.md",
+    "package_path": "PROJECT_ARCHITECTURE_REPORT.md",
+    "size_bytes": 46086,
+    "sha256": "de812a844723ba8dc0050e8dc77d24832be13125ae982d8f2ec97f2afa89ded3"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/both_whisper_LLM.py",
+    "package_path": "both_whisper_LLM.py",
+    "size_bytes": 31277,
+    "sha256": "37a774da187f10f52813e954f0a3911c7175c5a2952e8e8aaa9c28922a32ce2e"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/speech_qwen_decoder.py",
+    "package_path": "speech_qwen_decoder.py",
+    "size_bytes": 6963,
+    "sha256": "edf8518922d114caa7f3ba7399e89895d0b437a7df4013941f19b82257dd8218"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/llm_intent_classifier.py",
+    "package_path": "llm_intent_classifier.py",
+    "size_bytes": 37912,
+    "sha256": "b84a852bb3970701e5e2c39a680b2bc22954e8e989e999dc4b8888581308d8c2"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/skill_router.py",
+    "package_path": "skill_router.py",
+    "size_bytes": 10193,
+    "sha256": "7036831857b46d3d8774e6a08b96e62a43eb5085f2f1c5c1b1f26edc255eeb60"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/skill_registry.py",
+    "package_path": "skill_registry.py",
+    "size_bytes": 23111,
+    "sha256": "5e3b2dafb9ce72b2832feb385670adb94f476fca45e02f164f7a2c7fc521ddc3"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/start_vehicle_hmi_can.sh",
+    "package_path": "start_vehicle_hmi_can.sh",
+    "size_bytes": 1148,
+    "sha256": "ca23ed3f7a002a585feeed72349c272c330c5e1b9cd4cf7edf42b77e1e23f165"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/demov4.2_orin.py",
+    "package_path": "demov4.2_orin.py",
+    "size_bytes": 83290,
+    "sha256": "c979c529e3da2b627db9310e3e7c2d8de760fc95a3fb99e8cbf13c5d79795a6b"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/tools/benchmark_production_speech_frontend.py",
+    "package_path": "tools/benchmark_production_speech_frontend.py",
+    "size_bytes": 6516,
+    "sha256": "ca59d627eb53e39a01e98b0fd80c7d736103fb4d0aa0a7e9e93de5d5993b170c"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/tools/check_speech_intent_dry_run.py",
+    "package_path": "tools/check_speech_intent_dry_run.py",
+    "size_bytes": 2673,
+    "sha256": "12e5c66a078fe33e70f42bc3cec651e564958f3b7b169bbcc4f2c999fa9f85f6"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/tools/package_speech_projector_latency.py",
+    "package_path": "tools/package_speech_projector_latency.py",
+    "size_bytes": 9988,
+    "sha256": "5f01dc8c14fb76f17b347392d6cb7fdbfd3d52ba1ed674f3191cbac75a5e02cd"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/audio/test.wav",
+    "package_path": "audio/test.wav",
+    "size_bytes": 268524,
+    "sha256": "34ca3c197036a1cdb26f57d3065053253ecf8a54f8093751480ad0ddc8d7eba7"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/audio/tts_examples/01_單一指令_開啟天窗.wav",
+    "package_path": "audio/tts_examples/01_單一指令_開啟天窗.wav",
+    "size_bytes": 54940,
+    "sha256": "20b5f79244d126e8fe1b92c717e64645a1cb743d6b3cd9741ad9f3a6bfc95286"
+  },
+  {
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/audio/tts_examples/03_三指令_開啟天窗_提高音量_降低溫度.wav",
+    "package_path": "audio/tts_examples/03_三指令_開啟天窗_提高音量_降低溫度.wav",
+    "size_bytes": 160856,
+    "sha256": "256662418ae1695041161594749231a3fea702fc3d41d9f06daabf944ddbed7b"
+  },
+  {
+    "original_path": "/home/nvidia/Unlimited-OCR/local_llm.py",
+    "package_path": "external_code/Unlimited-OCR/local_llm.py",
+    "size_bytes": 22696,
+    "sha256": "c4bf131cf8dd11830c87de1e6c8c034f3a67dd60d1e7d55180ec2f2568629582"
+  },
+  {
+    "original_path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery3_record.wav",
+    "package_path": "audio/user_window_recording.wav",
+    "size_bytes": 61484,
+    "sha256": "e4d886cf9a9843cc08454307b4b08fb3bf016979deb105c34e51d1404f3357f8"
+  }
+]

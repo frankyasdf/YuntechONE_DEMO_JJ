@@ -1,0 +1,100 @@
+{
+ "adapter": "/home/nvidia/YuntechONE_DEMO_JJ/finetune/adapters/qwen35_2b_intent_lora_step200_f16.gguf",
+ "sets": {
+  "control_clean": {
+   "n": 100,
+   "baseline_final_ok": 99,
+   "lora_final_ok": 99,
+   "lora_raw_k_ok": 100,
+   "fixed": [
+    "P37_clean"
+   ],
+   "broken": [
+    "P67_clean"
+   ]
+  },
+  "control_near_sound": {
+   "n": 100,
+   "baseline_final_ok": 82,
+   "lora_final_ok": 71,
+   "lora_raw_k_ok": 100,
+   "fixed": [
+    "P32_near_sound",
+    "P41_near_sound",
+    "P46_near_sound",
+    "P51_near_sound",
+    "P52_near_sound"
+   ],
+   "broken": [
+    "P01_near_sound",
+    "P02_near_sound",
+    "P03_near_sound",
+    "P04_near_sound",
+    "P05_near_sound",
+    "P06_near_sound",
+    "P07_near_sound",
+    "P08_near_sound",
+    "P09_near_sound",
+    "P87_near_sound",
+    "P90_near_sound",
+    "P91_near_sound",
+    "P92_near_sound",
+    "P93_near_sound",
+    "P94_near_sound",
+    "P96_near_sound"
+   ]
+  },
+  "repair": {
+   "n": 36,
+   "baseline_final_ok": 32,
+   "lora_final_ok": 31,
+   "lora_raw_k_ok": 35,
+   "fixed": [],
+   "broken": [
+    "R31"
+   ],
+   "lora_raw_f_ok": 32
+  },
+  "other": {
+   "n": 24,
+   "baseline_final_ok": 18,
+   "lora_final_ok": 24,
+   "lora_raw_k_ok": 24,
+   "fixed": [
+    "O04",
+    "O05",
+    "O08",
+    "O11",
+    "O18",
+    "O23"
+   ],
+   "broken": []
+  }
+ },
+ "total": {
+  "baseline": 231,
+  "lora": 225,
+  "n": 260
+ },
+ "latency_lora": {
+  "n": 260,
+  "mean": 1.607,
+  "median": 1.658,
+  "p95": 1.769,
+  "max": 2.021
+ },
+ "latency_baseline_A": {
+  "n": 260,
+  "mean": 1.887,
+  "median": 1.902,
+  "p95": 2.186,
+  "max": 4.761
+ },
+ "prompt_tokens": 44,
+ "base_model_unchanged": true,
+ "base_probe": [
+  "雲林是台灣著名的「農業大縣」，以豐富的農產品、獨特的風土人情以及蓬勃的創意產業聞名。",
+  "雲林是台灣著名的「農業大縣」，以豐富的農產品、獨特的風土人情以及蓬勃的創意產業聞名。"
+ ],
+ "errors": []
+}

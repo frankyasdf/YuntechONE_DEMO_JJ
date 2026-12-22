@@ -1,0 +1,247 @@
+[
+    {
+        "id": 1,
+        "question": "進入檔位失敗",
+        "target": "入檔異常"
+    },
+    {
+        "id": 2,
+        "question": "無法進D檔",
+        "target": "入檔異常"
+    },
+    {
+        "id": 3,
+        "question": "D檔打不進去",
+        "target": "入檔異常"
+    },
+    {
+        "id": 4,
+        "question": "車子不能切換R檔",
+        "target": "入檔異常"
+    },
+    {
+        "id": 5,
+        "question": "排檔失效",
+        "target": "入檔異常"
+    },
+    {
+        "id": 6,
+        "question": "冷卻風扇不會動",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 7,
+        "question": "風扇完全沒反應",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 8,
+        "question": "車輛散熱異常",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 9,
+        "question": "冷卻系統風扇故障",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 10,
+        "question": "風扇一直不工作",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 11,
+        "question": "動力控制水泵沒有作用",
+        "target": "動力控制系統電動水泵無作用"
+    },
+    {
+        "id": 12,
+        "question": "水泵不運轉",
+        "target": "動力控制系統電動水泵無作用"
+    },
+    {
+        "id": 13,
+        "question": "動力系統冷卻泵故障",
+        "target": "動力控制系統電動水泵無作用"
+    },
+    {
+        "id": 14,
+        "question": "電池水泵壞掉",
+        "target": "鋰離子電池組電動水泵無作用"
+    },
+    {
+        "id": 15,
+        "question": "電池冷卻水泵異常",
+        "target": "鋰離子電池組電動水泵無作用"
+    },
+    {
+        "id": 16,
+        "question": "電池組水泵沒有工作",
+        "target": "鋰離子電池組電動水泵無作用"
+    },
+    {
+        "id": 17,
+        "question": "OBC溫度太高",
+        "target": "OBC溫度過高"
+    },
+    {
+        "id": 18,
+        "question": "充電器過熱",
+        "target": "OBC溫度過高"
+    },
+    {
+        "id": 19,
+        "question": "車載充電溫度異常",
+        "target": "OBC溫度過高"
+    },
+    {
+        "id": 20,
+        "question": "DC轉換器溫度過高",
+        "target": "DC轉換器溫度過高"
+    },
+    {
+        "id": 21,
+        "question": "轉換器過熱故障",
+        "target": "DC轉換器溫度過高"
+    },
+    {
+        "id": 22,
+        "question": "DC模組發熱異常",
+        "target": "DC轉換器溫度過高"
+    },
+    {
+        "id": 23,
+        "question": "MCU過熱",
+        "target": "MCU溫度過高"
+    },
+    {
+        "id": 24,
+        "question": "馬達控制器溫度太高",
+        "target": "MCU溫度過高"
+    },
+    {
+        "id": 25,
+        "question": "MCU溫度異常",
+        "target": "MCU溫度過高"
+    },
+    {
+        "id": 26,
+        "question": "驅動馬達溫度過高",
+        "target": "驅動馬達溫度過高"
+    },
+    {
+        "id": 27,
+        "question": "馬達過熱保護",
+        "target": "驅動馬達溫度過高"
+    },
+    {
+        "id": 28,
+        "question": "馬達熱故障",
+        "target": "驅動馬達溫度過高"
+    },
+    {
+        "id": 29,
+        "question": "電池溫度太高",
+        "target": "電池組溫度過高"
+    },
+    {
+        "id": 30,
+        "question": "電池過熱",
+        "target": "電池組溫度過高"
+    },
+    {
+        "id": 31,
+        "question": "電池包發燒",
+        "target": "電池組溫度過高"
+    },
+    {
+        "id": 32,
+        "question": "煞車踩了沒反應",
+        "target": "煞車控制故障"
+    },
+    {
+        "id": 33,
+        "question": "煞車沒有作用",
+        "target": "煞車控制故障"
+    },
+    {
+        "id": 34,
+        "question": "車子煞不住",
+        "target": "煞車控制故障"
+    },
+    {
+        "id": 35,
+        "question": "制動系統異常",
+        "target": "煞車控制故障"
+    },
+    {
+        "id": 36,
+        "question": "車輛沒有動力",
+        "target": "驅動馬達故障"
+    },
+    {
+        "id": 37,
+        "question": "踩油門車不動",
+        "target": "驅動馬達故障"
+    },
+    {
+        "id": 38,
+        "question": "D檔但是沒有前進",
+        "target": "驅動馬達故障"
+    },
+    {
+        "id": 39,
+        "question": "馬達故障車不能走",
+        "target": "驅動馬達故障"
+    },
+    {
+        "id": 40,
+        "question": "電流異常過大",
+        "target": "電流過大"
+    },
+    {
+        "id": 41,
+        "question": "系統過電流",
+        "target": "電流過大"
+    },
+    {
+        "id": 42,
+        "question": "電流超過限制",
+        "target": "電流過大"
+    },
+    {
+        "id": 43,
+        "question": "進入黨位失敗",
+        "target": "入檔異常"
+    },
+    {
+        "id": 44,
+        "question": "冷缺風扇故障",
+        "target": "冷卻風扇故障"
+    },
+    {
+        "id": 45,
+        "question": "電池溫度很高怎麼辦",
+        "target": "電池組溫度過高"
+    },
+    {
+        "id": 46,
+        "question": "充電的時候很燙",
+        "target": "OBC溫度過高"
+    },
+    {
+        "id": 47,
+        "question": "踩煞車沒有反映",
+        "target": "煞車控制故障"
+    },
+    {
+        "id": 48,
+        "question": "車子突然沒力",
+        "target": "驅動馬達故障"
+    },
+    {
+        "id": 49,
+        "question": "檔位進不去",
+        "target": "入檔異常"
+    }
+]

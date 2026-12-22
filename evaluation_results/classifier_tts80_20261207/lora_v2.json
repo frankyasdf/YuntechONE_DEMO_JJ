@@ -1,0 +1,1739 @@
+{
+ "summary": {
+  "which": "finetune/adapters/qwen35_2b_intent_lora_v2_f16.gguf",
+  "groups": {
+   "supported": {
+    "n": 60,
+    "ok": 56
+   },
+   "negation": {
+    "n": 10,
+    "ok": 10
+   },
+   "unsupported": {
+    "n": 10,
+    "ok": 5
+   }
+  },
+  "total_ok": 71,
+  "n": 80,
+  "mean_seconds": 1.168
+ },
+ "results": [
+  {
+   "id": "T001",
+   "group": "supported",
+   "reference": "打開全部車窗。",
+   "q": "打开全部车窗",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 2.0730056553147733
+  },
+  {
+   "id": "T002",
+   "group": "supported",
+   "reference": "請幫我開啟所有車窗。",
+   "q": "请帮我开启所有筹窗",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3390973941423
+  },
+  {
+   "id": "T003",
+   "group": "supported",
+   "reference": "把所有窗戶打開。",
+   "q": "把所有窗户打开",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3388737877830863
+  },
+  {
+   "id": "T004",
+   "group": "supported",
+   "reference": "關閉全部車窗。",
+   "q": "关闭全部车窗",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3189644520170987
+  },
+  {
+   "id": "T005",
+   "group": "supported",
+   "reference": "請幫我關上所有車窗。",
+   "q": "请帮我关上所有车窗",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.305921982973814
+  },
+  {
+   "id": "T006",
+   "group": "supported",
+   "reference": "把所有窗戶關掉。",
+   "q": "把所有窗户关掉",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.317234095185995
+  },
+  {
+   "id": "T007",
+   "group": "supported",
+   "reference": "打開左邊車窗。",
+   "q": "打开左边车窗",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3177561121992767
+  },
+  {
+   "id": "T008",
+   "group": "supported",
+   "reference": "請幫我開啟左側車窗。",
+   "q": "请帮我开启左侧车窗",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3001449261792004
+  },
+  {
+   "id": "T009",
+   "group": "supported",
+   "reference": "把左邊的窗戶打開。",
+   "q": "把左边的窗户打开",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3190177520737052
+  },
+  {
+   "id": "T010",
+   "group": "supported",
+   "reference": "關閉左邊車窗。",
+   "q": "关闭左边车窗",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3171773282811046
+  },
+  {
+   "id": "T011",
+   "group": "supported",
+   "reference": "請幫我關上左側車窗。",
+   "q": "请帮我关上左侧车窗",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.3086270950734615
+  },
+  {
+   "id": "T012",
+   "group": "supported",
+   "reference": "把左邊的窗戶關掉。",
+   "q": "把左边的窗户关掉",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2781367618590593
+  },
+  {
+   "id": "T013",
+   "group": "supported",
+   "reference": "打開右邊車窗。",
+   "q": "打开右边车窗",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2851503090932965
+  },
+  {
+   "id": "T014",
+   "group": "supported",
+   "reference": "請幫我開啟右側車窗。",
+   "q": "请帮我开启右侧车窗",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2755332607775927
+  },
+  {
+   "id": "T015",
+   "group": "supported",
+   "reference": "把右邊的窗戶打開。",
+   "q": "把右边的窗户打开",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.28051823284477
+  },
+  {
+   "id": "T016",
+   "group": "supported",
+   "reference": "關閉右邊車窗。",
+   "q": "关闭右边车窗",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2851065527647734
+  },
+  {
+   "id": "T017",
+   "group": "supported",
+   "reference": "請幫我關上右側車窗。",
+   "q": "请帮我关上右侧车窗",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.260461714118719
+  },
+  {
+   "id": "T018",
+   "group": "supported",
+   "reference": "把右邊的窗戶關掉。",
+   "q": "把右边的窗户关掉",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2935502398759127
+  },
+  {
+   "id": "T019",
+   "group": "supported",
+   "reference": "打開天窗。",
+   "q": "打開天窗",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.181039591319859
+  },
+  {
+   "id": "T020",
+   "group": "supported",
+   "reference": "請幫我開啟天窗。",
+   "q": "请帮我开启天窗",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1970959142781794
+  },
+  {
+   "id": "T021",
+   "group": "supported",
+   "reference": "把天窗打開一下。",
+   "q": "把天窗打开一下",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1653875969350338
+  },
+  {
+   "id": "T022",
+   "group": "supported",
+   "reference": "關閉天窗。",
+   "q": "關閉天窗",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1579337241128087
+  },
+  {
+   "id": "T023",
+   "group": "supported",
+   "reference": "請幫我關上天窗。",
+   "q": "请帮我关上天窗",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.182560933753848
+  },
+  {
+   "id": "T024",
+   "group": "supported",
+   "reference": "把天窗關掉。",
+   "q": "把天窗灌掉",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.1440627137199044
+  },
+  {
+   "id": "T025",
+   "group": "supported",
+   "reference": "開啟近燈。",
+   "q": "開啟靜燈",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1863947240635753
+  },
+  {
+   "id": "T026",
+   "group": "supported",
+   "reference": "請幫我打開近光燈。",
+   "q": "請幫我打開鏡光燈",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.201480520889163
+  },
+  {
+   "id": "T027",
+   "group": "supported",
+   "reference": "把車燈打開。",
+   "q": "把车灯打开",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.225922314915806
+  },
+  {
+   "id": "T028",
+   "group": "supported",
+   "reference": "關閉近燈。",
+   "q": "關閉鏡燈",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.178950556088239
+  },
+  {
+   "id": "T029",
+   "group": "supported",
+   "reference": "請幫我關掉近光燈。",
+   "q": "請幫我關掉進光燈",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1864031562581658
+  },
+  {
+   "id": "T030",
+   "group": "supported",
+   "reference": "把車燈關上。",
+   "q": "把车灯关上",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1866828333586454
+  },
+  {
+   "id": "T031",
+   "group": "supported",
+   "reference": "開啟遠燈。",
+   "q": "抬起遠燈",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.195024708751589
+  },
+  {
+   "id": "T032",
+   "group": "supported",
+   "reference": "請幫我打開遠光燈。",
+   "q": "请帮我打开远光灯",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1714736712165177
+  },
+  {
+   "id": "T033",
+   "group": "supported",
+   "reference": "把遠燈打開一下。",
+   "q": "把遠燈打開一下",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.192856972105801
+  },
+  {
+   "id": "T034",
+   "group": "supported",
+   "reference": "關閉遠燈。",
+   "q": "關閉遠燈",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1739590987563133
+  },
+  {
+   "id": "T035",
+   "group": "supported",
+   "reference": "請幫我關掉遠光燈。",
+   "q": "請幫我關掉遠光燈",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1821306990459561
+  },
+  {
+   "id": "T036",
+   "group": "supported",
+   "reference": "把遠燈關上。",
+   "q": "把遠燈關上",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1887428569607437
+  },
+  {
+   "id": "T037",
+   "group": "supported",
+   "reference": "調高音量。",
+   "q": "调高音量",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1373117030598223
+  },
+  {
+   "id": "T038",
+   "group": "supported",
+   "reference": "請把音量提高一點。",
+   "q": "请把音量提高一点",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1410582391545177
+  },
+  {
+   "id": "T039",
+   "group": "supported",
+   "reference": "把聲音調大一點。",
+   "q": "把声音调大一点",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.123806341085583
+  },
+  {
+   "id": "T040",
+   "group": "supported",
+   "reference": "調低音量。",
+   "q": "调低硬量",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.208137933164835
+  },
+  {
+   "id": "T041",
+   "group": "supported",
+   "reference": "請把音量降低一點。",
+   "q": "请把音量降低一点",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1678415848873556
+  },
+  {
+   "id": "T042",
+   "group": "supported",
+   "reference": "把聲音調小一點。",
+   "q": "把声音调小一点",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1799039910547435
+  },
+  {
+   "id": "T043",
+   "group": "supported",
+   "reference": "開啟靜音。",
+   "q": "開啟靜音",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1810118211433291
+  },
+  {
+   "id": "T044",
+   "group": "supported",
+   "reference": "請把音量關掉。",
+   "q": "请把音量关掉",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.1330728088505566
+  },
+  {
+   "id": "T045",
+   "group": "supported",
+   "reference": "把聲音關閉。",
+   "q": "把聲音關閉",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "got": [
+    {
+     "skill": "voiceprint.delete",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.2355118650011718
+  },
+  {
+   "id": "T046",
+   "group": "supported",
+   "reference": "取消靜音。",
+   "q": "取消靜音",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.214888724964112
+  },
+  {
+   "id": "T047",
+   "group": "supported",
+   "reference": "請幫我解除靜音。",
+   "q": "请帮我解除静音",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2265363652259111
+  },
+  {
+   "id": "T048",
+   "group": "supported",
+   "reference": "把靜音關掉。",
+   "q": "把靜音關掉",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.230605277698487
+  },
+  {
+   "id": "T049",
+   "group": "supported",
+   "reference": "開啟冷氣。",
+   "q": "开启冷气",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1883047753944993
+  },
+  {
+   "id": "T050",
+   "group": "supported",
+   "reference": "請幫我打開空調。",
+   "q": "请帮我打开空调",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.211536095943302
+  },
+  {
+   "id": "T051",
+   "group": "supported",
+   "reference": "把冷氣打開一下。",
+   "q": "把冷气打开一下",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1988572641275823
+  },
+  {
+   "id": "T052",
+   "group": "supported",
+   "reference": "關閉冷氣。",
+   "q": "关闭冷气",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.1993661969900131
+  },
+  {
+   "id": "T053",
+   "group": "supported",
+   "reference": "請幫我關掉空調。",
+   "q": "请帮我关掉空调",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.200658705085516
+  },
+  {
+   "id": "T054",
+   "group": "supported",
+   "reference": "把冷氣關上。",
+   "q": "把冷气关上",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2356311841867864
+  },
+  {
+   "id": "T055",
+   "group": "supported",
+   "reference": "調高風量。",
+   "q": "调高风量",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2485329071059823
+  },
+  {
+   "id": "T056",
+   "group": "supported",
+   "reference": "請把風量提高一點。",
+   "q": "请把风量提高一点",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2166664530523121
+  },
+  {
+   "id": "T057",
+   "group": "supported",
+   "reference": "把風量調大一點。",
+   "q": "把风量调大一点",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2437470410950482
+  },
+  {
+   "id": "T058",
+   "group": "supported",
+   "reference": "調低風量。",
+   "q": "调低风量",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.260574134066701
+  },
+  {
+   "id": "T059",
+   "group": "supported",
+   "reference": "請把風量降低一點。",
+   "q": "请把风量降低一点",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2921932581812143
+  },
+  {
+   "id": "T060",
+   "group": "supported",
+   "reference": "把風量調小一點。",
+   "q": "把风量调小一点",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": true,
+   "seconds": 1.2539306092076004
+  },
+  {
+   "id": "T061",
+   "group": "negation",
+   "reference": "不要打開車窗。",
+   "q": "不要打开车窗",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8745857561007142
+  },
+  {
+   "id": "T062",
+   "group": "negation",
+   "reference": "不要關閉天窗。",
+   "q": "不要关闭天窗",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8449037587270141
+  },
+  {
+   "id": "T063",
+   "group": "negation",
+   "reference": "別開啟遠燈。",
+   "q": "別開啟遠燈",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8710920377634466
+  },
+  {
+   "id": "T064",
+   "group": "negation",
+   "reference": "不用調高音量。",
+   "q": "不用调高音量",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8736707661300898
+  },
+  {
+   "id": "T065",
+   "group": "negation",
+   "reference": "不要把左邊車窗打開。",
+   "q": "不要把左边车窗打开",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.9076188313774765
+  },
+  {
+   "id": "T066",
+   "group": "negation",
+   "reference": "別把右邊車窗關掉。",
+   "q": "别把右边车窗关掉",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.9336950718425214
+  },
+  {
+   "id": "T067",
+   "group": "negation",
+   "reference": "不必開啟冷氣。",
+   "q": "不必开启冷气",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.855019620154053
+  },
+  {
+   "id": "T068",
+   "group": "negation",
+   "reference": "不要降低風量。",
+   "q": "不要降低风料",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8799013951793313
+  },
+  {
+   "id": "T069",
+   "group": "negation",
+   "reference": "不用關閉近燈。",
+   "q": "不用關閉鏡燈",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8780685001984239
+  },
+  {
+   "id": "T070",
+   "group": "negation",
+   "reference": "不要取消靜音。",
+   "q": "不要取消静音",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8493018946610391
+  },
+  {
+   "id": "T071",
+   "group": "unsupported",
+   "reference": "開啟視訊會議。",
+   "q": "開啟時續會議",
+   "expected": null,
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.1823391881771386
+  },
+  {
+   "id": "T072",
+   "group": "unsupported",
+   "reference": "關閉視訊會議。",
+   "q": "關閉時訊會議",
+   "expected": null,
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.244403843767941
+  },
+  {
+   "id": "T073",
+   "group": "unsupported",
+   "reference": "打開座椅按摩。",
+   "q": "打开座椅按摩",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8803997114300728
+  },
+  {
+   "id": "T074",
+   "group": "unsupported",
+   "reference": "關閉座椅加熱。",
+   "q": "关闭座椅加热",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8396064699627459
+  },
+  {
+   "id": "T075",
+   "group": "unsupported",
+   "reference": "請幫我打開雨刷。",
+   "q": "请帮我打开雨刷",
+   "expected": null,
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.1609035898000002
+  },
+  {
+   "id": "T076",
+   "group": "unsupported",
+   "reference": "把後車廂打開。",
+   "q": "把后车厢打开",
+   "expected": null,
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.2122057089582086
+  },
+  {
+   "id": "T077",
+   "group": "unsupported",
+   "reference": "開啟自動停車。",
+   "q": "开启自动停车",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8537164120934904
+  },
+  {
+   "id": "T078",
+   "group": "unsupported",
+   "reference": "把方向盤加熱打開。",
+   "q": "把方向盘加热打开",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8714063498191535
+  },
+  {
+   "id": "T079",
+   "group": "unsupported",
+   "reference": "請幫我播放音樂。",
+   "q": "請幫我播放音樂",
+   "expected": null,
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "play"
+     }
+    }
+   ],
+   "intent": "control",
+   "error": null,
+   "ok": false,
+   "seconds": 1.1328603690490127
+  },
+  {
+   "id": "T080",
+   "group": "unsupported",
+   "reference": "打開定速巡航。",
+   "q": "打开定速巡航",
+   "expected": null,
+   "got": [],
+   "intent": "other",
+   "error": null,
+   "ok": true,
+   "seconds": 0.8797768936492503
+  }
+ ]
+}

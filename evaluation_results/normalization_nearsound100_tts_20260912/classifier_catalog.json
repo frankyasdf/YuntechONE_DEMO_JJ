@@ -1,0 +1,195 @@
+[
+  {
+    "skill": "vehicle.engine.set",
+    "description": "啟動或關閉舊系統的引擎／黑畫面狀態。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.battery.read",
+    "description": "查詢剩餘電量。",
+    "arguments": {}
+  },
+  {
+    "skill": "vehicle.light.flash.set",
+    "description": "讓遠燈快速閃爍五次；enabled=false 僅停止燈光。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.light.high_beam.set",
+    "description": "開啟或關閉遠燈。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.light.low_beam.set",
+    "description": "開啟或關閉近燈。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.sunroof.set",
+    "description": "控制天窗。open/close 是舊版有效功能；up/down 舊版停用。",
+    "arguments": {
+      "action": [
+        "open",
+        "close",
+        "up",
+        "down"
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.window.left.set",
+    "description": "控制左側車窗。open/close 是舊版有效功能；up/down 舊版停用。",
+    "arguments": {
+      "action": [
+        "open",
+        "close",
+        "up",
+        "down"
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.window.right.set",
+    "description": "控制右側車窗。open/close 是舊版有效功能；up/down 舊版停用。",
+    "arguments": {
+      "action": [
+        "open",
+        "close",
+        "up",
+        "down"
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.window.all.set",
+    "description": "控制全部車窗。open/close 是舊版有效功能；up/down 舊版停用。",
+    "arguments": {
+      "action": [
+        "open",
+        "close",
+        "up",
+        "down"
+      ]
+    }
+  },
+  {
+    "skill": "audio.volume.set",
+    "description": "靜音、取消靜音、降低或提高音量。",
+    "arguments": {
+      "action": [
+        "mute",
+        "unmute",
+        "decrease",
+        "increase"
+      ]
+    }
+  },
+  {
+    "skill": "climate.ac.set",
+    "description": "關閉、開啟、降低、提高或設定空調溫度。",
+    "arguments": {
+      "action": [
+        "off",
+        "on",
+        "decrease",
+        "increase",
+        "set"
+      ]
+    }
+  },
+  {
+    "skill": "climate.fan.set",
+    "description": "降低、提高、最小或最大風量。",
+    "arguments": {
+      "action": [
+        "decrease",
+        "increase",
+        "minimum",
+        "maximum"
+      ]
+    }
+  },
+  {
+    "skill": "navigation.start",
+    "description": "啟動校園導航；原流程會再詢問使用者確認。",
+    "arguments": {
+      "destination": [
+        "gate",
+        "engineering_hall",
+        "gym",
+        "activity_center",
+        "design",
+        "humanities",
+        "management",
+        "yuntai_hall",
+        "parking"
+      ]
+    }
+  },
+  {
+    "skill": "voiceprint.register",
+    "description": "啟動聲紋註冊流程。",
+    "arguments": {}
+  },
+  {
+    "skill": "voiceprint.delete",
+    "description": "啟動聲紋刪除流程。",
+    "arguments": {}
+  },
+  {
+    "skill": "system.hidden_mode.activate",
+    "description": "啟動舊版隱藏模式／彩蛋。",
+    "arguments": {}
+  },
+  {
+    "skill": "vehicle.turn_signal.set",
+    "description": "啟動左／右方向燈，或關閉方向燈。",
+    "arguments": {
+      "side": [
+        "left",
+        "right",
+        "off"
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.light.driving.set",
+    "description": "開啟或關閉行車／直行燈。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  },
+  {
+    "skill": "vehicle.light.brake.set",
+    "description": "開啟或關閉煞車燈。",
+    "arguments": {
+      "enabled": [
+        true,
+        false
+      ]
+    }
+  }
+]

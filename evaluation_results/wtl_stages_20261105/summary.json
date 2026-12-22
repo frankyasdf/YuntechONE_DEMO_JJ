@@ -1,0 +1,35 @@
+[
+  {
+    "branch": "control",
+    "total_s": 1.155482518680704,
+    "preprocess_s": 0.14801985300922146,
+    "encoder_s": 0.831055814322705,
+    "projector_s": 0.009759268024936318,
+    "qwen_prefill_s": 0.05416080099530518,
+    "qwen_generate_s": 0.1084951536419491,
+    "output_tokens": 3,
+    "qwen_s": 0.1663647173360611
+  },
+  {
+    "branch": "repair",
+    "total_s": 1.2450962819857523,
+    "preprocess_s": 0.14663568034302443,
+    "encoder_s": 0.7835625683655962,
+    "projector_s": 0.011160432632702092,
+    "qwen_prefill_s": 0.06985332331775378,
+    "qwen_generate_s": 0.22970852733124048,
+    "output_tokens": 6.666666666666667,
+    "qwen_s": 0.3034954186684142
+  },
+  {
+    "branch": "conversation",
+    "total_s": 1.1866406982686992,
+    "preprocess_s": 0.1452327232885485,
+    "encoder_s": 0.785515223358137,
+    "projector_s": 0.013383100624196231,
+    "qwen_prefill_s": 0.06285667229288568,
+    "qwen_generate_s": 0.17423071273757765,
+    "output_tokens": 5,
+    "qwen_s": 0.24226507936449101
+  }
+]

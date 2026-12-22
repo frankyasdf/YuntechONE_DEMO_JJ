@@ -1,0 +1,8 @@
+2026-09-24 11:08:58 | INFO | 載入 RAG...
+2026-09-24 11:09:06 | INFO | 使用 RAG 搜尋模組：/home/nvidia/Unlimited-OCR/rag_search_reranker.py
+2026-09-24 11:09:06 | INFO | 載入 Embedding 模型：intfloat/multilingual-e5-base，device=cuda
+2026-09-24 11:09:11 | INFO | 載入 Qwen：/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+2026-09-24 11:09:19 | INFO | GUI 模型載入完成
+2026-09-24 11:09:19 | INFO | 載入 Reranker：BAAI/bge-reranker-v2-m3，device=cuda

@@ -1,0 +1,115 @@
+{
+  "dataset_n": 30,
+  "processed_n": 30,
+  "response_kinds": {
+    "generated": 23,
+    "refusal": 7
+  },
+  "retrieval_section_name_hit": {
+    "hit_n": 24,
+    "total_n": 30,
+    "definition": "Target chapter name occurs as a substring in one of the retrieved chunks; diagnostic only, not Ragas Context Recall"
+  },
+  "groups": {
+    "all_answered": {
+      "faithfulness": {
+        "mean": 0.8554741463472861,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      },
+      "context_precision_without_reference": {
+        "mean": 0.8676207729196209,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      },
+      "answer_relevancy": {
+        "mean": 0.6832561345211517,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      }
+    },
+    "generated": {
+      "faithfulness": {
+        "mean": 0.8554741463472861,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      },
+      "context_precision_without_reference": {
+        "mean": 0.8676207729196209,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      },
+      "answer_relevancy": {
+        "mean": 0.6832561345211517,
+        "valid_n": 23,
+        "group_n": 23,
+        "missing_n": 0
+      }
+    },
+    "source_fallback": {
+      "faithfulness": {
+        "mean": null,
+        "valid_n": 0,
+        "group_n": 0,
+        "missing_n": 0
+      },
+      "context_precision_without_reference": {
+        "mean": null,
+        "valid_n": 0,
+        "group_n": 0,
+        "missing_n": 0
+      },
+      "answer_relevancy": {
+        "mean": null,
+        "valid_n": 0,
+        "group_n": 0,
+        "missing_n": 0
+      }
+    },
+    "easy": {
+      "faithfulness": {
+        "mean": 0.8645352074212643,
+        "valid_n": 14,
+        "group_n": 15,
+        "missing_n": 1
+      },
+      "context_precision_without_reference": {
+        "mean": 0.8969841269518988,
+        "valid_n": 14,
+        "group_n": 15,
+        "missing_n": 1
+      },
+      "answer_relevancy": {
+        "mean": 0.7728564243397651,
+        "valid_n": 14,
+        "group_n": 15,
+        "missing_n": 1
+      }
+    },
+    "hard": {
+      "faithfulness": {
+        "mean": 0.8413791624544312,
+        "valid_n": 9,
+        "group_n": 15,
+        "missing_n": 6
+      },
+      "context_precision_without_reference": {
+        "mean": 0.8219444444249662,
+        "valid_n": 9,
+        "group_n": 15,
+        "missing_n": 6
+      },
+      "answer_relevancy": {
+        "mean": 0.5438779059144199,
+        "valid_n": 9,
+        "group_n": 15,
+        "missing_n": 6
+      }
+    }
+  }
+}

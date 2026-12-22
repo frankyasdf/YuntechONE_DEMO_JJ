@@ -1,0 +1,9 @@
+{
+  "rows": 200,
+  "pairs": 100,
+  "audio_files_verified": 200,
+  "html_audio_links": 200,
+  "manifest_and_source_hashes_match": true,
+  "recovery_arithmetic_valid": true,
+  "production_cleanup_difference_count": 0
+}

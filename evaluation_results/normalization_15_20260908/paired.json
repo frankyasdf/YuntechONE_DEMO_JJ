@@ -1,0 +1,932 @@
+[
+  {
+    "id": 1,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down1_record.wav",
+    "audio_sha256": "8014ca8236a6a70206751455b3c6d74addcd7bc2d71efcba6766b8e9d4d3c43e",
+    "reference": "開啟車窗",
+    "expected_command": [
+      "window",
+      "open"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "seconds_audio": 1.92,
+    "whisper_text": "開啟車窗",
+    "whisper_seconds": 4.358820430003107,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "開啟車窗",
+        "start": 0.02,
+        "end": 1.82,
+        "avg_logprob": -0.28991015752156574
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.window.all.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開車窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "開啟車窗"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.196384568000212,
+        "tokens_per_second": 7.1490111341955735,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 30,
+          "total_tokens": 2342
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開車窗",
+    "qwen_seconds": 4.220108167966828
+  },
+  {
+    "id": 2,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down2_record.wav",
+    "audio_sha256": "d7b977e2a592daf5ed184c0c706432d37108f9ecdb272e5ed9fdbd7156ddaeeb",
+    "reference": "關閉車窗",
+    "expected_command": [
+      "window",
+      "close"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "seconds_audio": 2.368,
+    "whisper_text": "關閉車窗",
+    "whisper_seconds": 2.3933584810001776,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉車窗",
+        "start": 0.21,
+        "end": 2.21,
+        "avg_logprob": -0.20441552003224692
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.window.all.set",
+          "arguments": {
+            "action": "close"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉全部車窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "關閉車窗"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.5746600029524416,
+        "tokens_per_second": 8.672153428408848,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 31,
+          "total_tokens": 2343
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉全部車窗",
+    "qwen_seconds": 3.5902411590795964
+  },
+  {
+    "id": 3,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down3_record.wav",
+    "audio_sha256": "50c91cb78d7bf7227e3c98bab0f4d90496b748254f724070bd30ad2722c9f79e",
+    "reference": "開啟天窗",
+    "expected_command": [
+      "sunroof",
+      "open"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "seconds_audio": 2.112,
+    "whisper_text": "開啟天窗",
+    "whisper_seconds": 2.369924362981692,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "開啟天窗",
+        "start": 0.05,
+        "end": 2.05,
+        "avg_logprob": -0.18931804762946236
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "開啟天窗"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.645580523996614,
+        "tokens_per_second": 7.680532583409755,
+        "usage": {
+          "prompt_tokens": 2311,
+          "completion_tokens": 28,
+          "total_tokens": 2339
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開天窗",
+    "qwen_seconds": 3.6584392450749874
+  },
+  {
+    "id": 4,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down4_record.wav",
+    "audio_sha256": "901a33022f208d99e54e6734b4d4a14b7c45e468a80d7e18a5f5d5db17a5adfd",
+    "reference": "關閉天窗",
+    "expected_command": [
+      "sunroof",
+      "close"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "seconds_audio": 2.304,
+    "whisper_text": "關閉天窗",
+    "whisper_seconds": 2.367214843048714,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉天窗",
+        "start": 0.02,
+        "end": 2.02,
+        "avg_logprob": -0.36872773700290257
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "close"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "關閉天窗"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8482478270307183,
+        "tokens_per_second": 7.276038669683238,
+        "usage": {
+          "prompt_tokens": 2311,
+          "completion_tokens": 28,
+          "total_tokens": 2339
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉天窗",
+    "qwen_seconds": 3.8609236950287595
+  },
+  {
+    "id": 5,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down5_record.wav",
+    "audio_sha256": "7f4722b55f6f17b5a359845105eeccb271dab0ca459dc79176a7e27fc158e186",
+    "reference": "開啟視訊會議",
+    "expected_command": [
+      "meeting",
+      "open"
+    ],
+    "expected_skill": null,
+    "seconds_audio": 2.048,
+    "whisper_text": "開啟視訊會議",
+    "whisper_seconds": 2.4192667260067537,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "開啟視訊會議",
+        "start": 0.0,
+        "end": 2.0,
+        "avg_logprob": -0.16575555909763684
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "開啟視訊會議",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.6411583019653335,
+        "tokens_per_second": 4.394206094078338,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 16,
+          "total_tokens": 2328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "開啟視訊會議",
+    "qwen_seconds": 3.6544538019225
+  },
+  {
+    "id": 6,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down6_record.wav",
+    "audio_sha256": "243e22a06833ac8903b4045ee1bcc8c4a3db90586c90840cc6d64a272f8b730a",
+    "reference": "關閉視訊會議",
+    "expected_command": [
+      "meeting",
+      "close"
+    ],
+    "expected_skill": null,
+    "seconds_audio": 2.304,
+    "whisper_text": "關閉視訊會議",
+    "whisper_seconds": 2.41842624603305,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉視訊會議",
+        "start": 0.0,
+        "end": 2.0,
+        "avg_logprob": -0.24760861288417468
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉視訊會議",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.4509329709690064,
+        "tokens_per_second": 4.636427347213085,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 16,
+          "total_tokens": 2328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉視訊會議",
+    "qwen_seconds": 3.466583410045132
+  },
+  {
+    "id": 7,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down7_record.wav",
+    "audio_sha256": "d56b2082475bd166a3aa0e57fb60f07f8fbd1465f711e6efe2475fc225f699ae",
+    "reference": "關閉視訊會議",
+    "expected_command": [
+      "meeting",
+      "close"
+    ],
+    "expected_skill": null,
+    "seconds_audio": 2.048,
+    "whisper_text": "關閉視訊會議",
+    "whisper_seconds": 2.45129228499718,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉視訊會議",
+        "start": 0.27,
+        "end": 2.27,
+        "avg_logprob": -0.3275040333921259
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "關閉視訊會議",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.289851209963672,
+        "tokens_per_second": 4.863441833339532,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 16,
+          "total_tokens": 2328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉視訊會議",
+    "qwen_seconds": 3.305771256913431
+  },
+  {
+    "id": 8,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down8_record.wav",
+    "audio_sha256": "2469b94a7efceeb1244b4623df04194d70f7f4d396cd3f6083201153881bfbe9",
+    "reference": "開啟視訊會議",
+    "expected_command": [
+      "meeting",
+      "open"
+    ],
+    "expected_skill": null,
+    "seconds_audio": 2.368,
+    "whisper_text": "開啟視訊會議",
+    "whisper_seconds": 2.410412074998021,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "開啟視訊會議",
+        "start": 0.24,
+        "end": 2.24,
+        "avg_logprob": -0.3167347474531694
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "開啟視訊會議",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.425228734035045,
+        "tokens_per_second": 4.671220885488548,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 16,
+          "total_tokens": 2328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "開啟視訊會議",
+    "qwen_seconds": 3.439493089914322
+  },
+  {
+    "id": 9,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down9_record.wav",
+    "audio_sha256": "e89a83a7c11c2a1dbfa797807f47a15bbd56be3e39319909f6bf69300e63e327",
+    "reference": "打開視訊會議",
+    "expected_command": [
+      "meeting",
+      "open"
+    ],
+    "expected_skill": null,
+    "seconds_audio": 2.752,
+    "whisper_text": "打開視訊會議",
+    "whisper_seconds": 2.349453581031412,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "打開視訊會議",
+        "start": 0.37,
+        "end": 2.37,
+        "avg_logprob": -0.2452567398548126
+      }
+    ],
+    "decision": {
+      "action": "conversation",
+      "assistant_response": "我不太確定您的意思。",
+      "skills": [],
+      "confidence": 0.0,
+      "normalized_text": "打開視訊會議",
+      "intent": "other",
+      "reply_mode": "dynamic_conversation",
+      "_llm_reported_confidence": 0.0,
+      "_evidence_rejected": [],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.3618347590090707,
+        "tokens_per_second": 4.759305898995504,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 16,
+          "total_tokens": 2328
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開視訊會議",
+    "qwen_seconds": 3.382375273038633
+  },
+  {
+    "id": 10,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down10_record.wav",
+    "audio_sha256": "8c94cdf428b74ad39f19d89978e5dbd661641035187cd73a23b6d066408431ee",
+    "reference": "關閉天窗",
+    "expected_command": [
+      "sunroof",
+      "close"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "seconds_audio": 2.816,
+    "whisper_text": "關閉天窗",
+    "whisper_seconds": 2.349316220032051,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉天窗",
+        "start": 0.05,
+        "end": 2.05,
+        "avg_logprob": -0.3973925643497043
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.sunroof.set",
+          "arguments": {
+            "action": "close"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉天窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "關閉天窗"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.6108467129524797,
+        "tokens_per_second": 7.754413916149115,
+        "usage": {
+          "prompt_tokens": 2311,
+          "completion_tokens": 28,
+          "total_tokens": 2339
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉天窗",
+    "qwen_seconds": 3.6214660520199686
+  },
+  {
+    "id": 11,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down11_record.wav",
+    "audio_sha256": "df4c328b9f457fd77dffdabbf244355a752673786a1915eb6295b0e48535d2ac",
+    "reference": "開啟車燈",
+    "expected_command": [
+      "light",
+      "open"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "seconds_audio": 2.176,
+    "whisper_text": "開啟車燈",
+    "whisper_seconds": 2.3409933790098876,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "開啟車燈",
+        "start": 0.0,
+        "end": 2.0,
+        "avg_logprob": -0.28292666541205513
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟車燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "開啟車燈"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8483553460100666,
+        "tokens_per_second": 7.795537912345771,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 30,
+          "total_tokens": 2342
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "開啟車燈",
+    "qwen_seconds": 3.863543343031779
+  },
+  {
+    "id": 12,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down12_record.wav",
+    "audio_sha256": "0d13c4c2ccda6be3308f37427d467d0808037074e12791f152e76a012f0ee974",
+    "reference": "調高音量",
+    "expected_command": [
+      "volume",
+      "increase"
+    ],
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "seconds_audio": 2.048,
+    "whisper_text": "調高音量",
+    "whisper_seconds": 2.2626105519011617,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "調高音量",
+        "start": 0.14,
+        "end": 2.14,
+        "avg_logprob": -0.4483909606933594
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "increase"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "提高音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "調高音量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8736092608887702,
+        "tokens_per_second": 7.4865578964839035,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 29,
+          "total_tokens": 2341
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "提高音量",
+    "qwen_seconds": 3.8884718409972265
+  },
+  {
+    "id": 13,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down13_record.wav",
+    "audio_sha256": "1deede4b86d765281e90e9a091afabee6c488bdb3b8b5b788d4da3670ed16f45",
+    "reference": "關閉音量",
+    "expected_command": [
+      "volume",
+      "mute"
+    ],
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "seconds_audio": 2.048,
+    "whisper_text": "關閉音量",
+    "whisper_seconds": 2.3283867710269988,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "關閉音量",
+        "start": 0.02,
+        "end": 2.02,
+        "avg_logprob": -0.264594204723835
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "關閉音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "關閉音量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8383920920314267,
+        "tokens_per_second": 7.294721156321815,
+        "usage": {
+          "prompt_tokens": 2311,
+          "completion_tokens": 28,
+          "total_tokens": 2339
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "關閉音量",
+    "qwen_seconds": 3.851155036012642
+  },
+  {
+    "id": 14,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down14_record.wav",
+    "audio_sha256": "e188f56cbca1dc6ab608280edbf72146c00fb72289e6b47e9255357e97fb2530",
+    "reference": "調低音量",
+    "expected_command": [
+      "volume",
+      "decrease"
+    ],
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "seconds_audio": 1.984,
+    "whisper_text": "調低音量",
+    "whisper_seconds": 2.2721591090084985,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "調低音量",
+        "start": 0.0,
+        "end": 2.0,
+        "avg_logprob": -0.31533418382917133
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "decrease"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "降低音量",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "調低音量"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.9416786819929257,
+        "tokens_per_second": 7.610970457092637,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 30,
+          "total_tokens": 2342
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "降低音量",
+    "qwen_seconds": 3.9564172269310802
+  },
+  {
+    "id": 15,
+    "file": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_add_0710_EN/1203_window_all_down/1203_window_all_down15_record.wav",
+    "audio_sha256": "1f98a18a8b94e097010414fab99f406791f7ee225da23ae65a0f43f6649b5998",
+    "reference": "打開窗戶",
+    "expected_command": [
+      "window",
+      "open"
+    ],
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "seconds_audio": 1.984,
+    "whisper_text": "打開窗戶",
+    "whisper_seconds": 2.3436635340331122,
+    "whisper_language": "zh",
+    "segments": [
+      {
+        "text": "打開窗戶",
+        "start": 0.11,
+        "end": 2.11,
+        "avg_logprob": -0.25055715772840714
+      }
+    ],
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.window.all.set",
+          "arguments": {
+            "action": "open"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "打開全部車窗",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "打開窗戶"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1172,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.077855217969045,
+        "tokens_per_second": 7.602035467909376,
+        "usage": {
+          "prompt_tokens": 2312,
+          "completion_tokens": 31,
+          "total_tokens": 2343
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "normalized_text": "打開全部車窗",
+    "qwen_seconds": 4.092303484096192
+  }
+]

@@ -1,0 +1,594 @@
+{
+  "reranker": [
+    {
+      "question": "進入檔位失敗",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7195925712585449
+    },
+    {
+      "question": "無法進D檔",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7533009052276611
+    },
+    {
+      "question": "D檔打不進去",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7441775798797607
+    },
+    {
+      "question": "車子不能切換R檔",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7342126369476318
+    },
+    {
+      "question": "排檔失效",
+      "target": "入檔異常",
+      "rank": 3,
+      "latency": 0.7232592105865479
+    },
+    {
+      "question": "冷卻風扇不會動",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.7361884117126465
+    },
+    {
+      "question": "風扇完全沒反應",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.7556724548339844
+    },
+    {
+      "question": "車輛散熱異常",
+      "target": "冷卻風扇故障",
+      "rank": 2,
+      "latency": 0.7419118881225586
+    },
+    {
+      "question": "冷卻系統風扇故障",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.7386190891265869
+    },
+    {
+      "question": "風扇一直不工作",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.7328982353210449
+    },
+    {
+      "question": "動力控制水泵沒有作用",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 1,
+      "latency": 0.7325918674468994
+    },
+    {
+      "question": "水泵不運轉",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 1,
+      "latency": 0.7369534969329834
+    },
+    {
+      "question": "動力系統冷卻泵故障",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 3,
+      "latency": 0.7359151840209961
+    },
+    {
+      "question": "電池水泵壞掉",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 3,
+      "latency": 0.732231855392456
+    },
+    {
+      "question": "電池冷卻水泵異常",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 3,
+      "latency": 0.7448422908782959
+    },
+    {
+      "question": "電池組水泵沒有工作",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 1,
+      "latency": 0.7377886772155762
+    },
+    {
+      "question": "OBC溫度太高",
+      "target": "OBC溫度過高",
+      "rank": 1,
+      "latency": 0.7468738555908203
+    },
+    {
+      "question": "充電器過熱",
+      "target": "OBC溫度過高",
+      "rank": 2,
+      "latency": 0.731339693069458
+    },
+    {
+      "question": "車載充電溫度異常",
+      "target": "OBC溫度過高",
+      "rank": 1,
+      "latency": 0.7324020862579346
+    },
+    {
+      "question": "DC轉換器溫度過高",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.7275655269622803
+    },
+    {
+      "question": "轉換器過熱故障",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.7270174026489258
+    },
+    {
+      "question": "DC模組發熱異常",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.7296960353851318
+    },
+    {
+      "question": "MCU過熱",
+      "target": "MCU溫度過高",
+      "rank": 1,
+      "latency": 0.7249345779418945
+    },
+    {
+      "question": "馬達控制器溫度太高",
+      "target": "MCU溫度過高",
+      "rank": 1,
+      "latency": 0.7343349456787109
+    },
+    {
+      "question": "MCU溫度異常",
+      "target": "MCU溫度過高",
+      "rank": 1,
+      "latency": 0.7315101623535156
+    },
+    {
+      "question": "驅動馬達溫度過高",
+      "target": "驅動馬達溫度過高",
+      "rank": 1,
+      "latency": 0.7264430522918701
+    },
+    {
+      "question": "馬達過熱保護",
+      "target": "驅動馬達溫度過高",
+      "rank": 3,
+      "latency": 0.7342631816864014
+    },
+    {
+      "question": "馬達熱故障",
+      "target": "驅動馬達溫度過高",
+      "rank": 1,
+      "latency": 0.7275407314300537
+    },
+    {
+      "question": "電池溫度太高",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.7467691898345947
+    },
+    {
+      "question": "電池過熱",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.7310440540313721
+    },
+    {
+      "question": "電池包發燒",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.7328469753265381
+    },
+    {
+      "question": "煞車踩了沒反應",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.7387239933013916
+    },
+    {
+      "question": "煞車沒有作用",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.7351408004760742
+    },
+    {
+      "question": "車子煞不住",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.7375731468200684
+    },
+    {
+      "question": "制動系統異常",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.7153918743133545
+    },
+    {
+      "question": "車輛沒有動力",
+      "target": "驅動馬達故障",
+      "rank": 2,
+      "latency": 0.7296278476715088
+    },
+    {
+      "question": "踩油門車不動",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.7405226230621338
+    },
+    {
+      "question": "D檔但是沒有前進",
+      "target": "驅動馬達故障",
+      "rank": 2,
+      "latency": 0.7553040981292725
+    },
+    {
+      "question": "馬達故障車不能走",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.7401416301727295
+    },
+    {
+      "question": "電流異常過大",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.7365124225616455
+    },
+    {
+      "question": "系統過電流",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.723426103591919
+    },
+    {
+      "question": "電流超過限制",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.7398049831390381
+    },
+    {
+      "question": "進入黨位失敗",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7258663177490234
+    },
+    {
+      "question": "冷缺風扇故障",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.7327208518981934
+    },
+    {
+      "question": "電池溫度很高怎麼辦",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.7300314903259277
+    },
+    {
+      "question": "充電的時候很燙",
+      "target": "OBC溫度過高",
+      "rank": 2,
+      "latency": 0.7315998077392578
+    },
+    {
+      "question": "踩煞車沒有反映",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.7282650470733643
+    },
+    {
+      "question": "車子突然沒力",
+      "target": "驅動馬達故障",
+      "rank": 2,
+      "latency": 0.7076237201690674
+    },
+    {
+      "question": "檔位進不去",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.7381174564361572
+    }
+  ],
+  "baseline": [
+    {
+      "question": "進入檔位失敗",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.03657674789428711
+    },
+    {
+      "question": "無法進D檔",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.042023420333862305
+    },
+    {
+      "question": "D檔打不進去",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.03624439239501953
+    },
+    {
+      "question": "車子不能切換R檔",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.046916961669921875
+    },
+    {
+      "question": "排檔失效",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.03866004943847656
+    },
+    {
+      "question": "冷卻風扇不會動",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.04357457160949707
+    },
+    {
+      "question": "風扇完全沒反應",
+      "target": "冷卻風扇故障",
+      "rank": 4,
+      "latency": 0.037072181701660156
+    },
+    {
+      "question": "車輛散熱異常",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.04309678077697754
+    },
+    {
+      "question": "冷卻系統風扇故障",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.03596901893615723
+    },
+    {
+      "question": "風扇一直不工作",
+      "target": "冷卻風扇故障",
+      "rank": 4,
+      "latency": 0.03811812400817871
+    },
+    {
+      "question": "動力控制水泵沒有作用",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 1,
+      "latency": 0.04157733917236328
+    },
+    {
+      "question": "水泵不運轉",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 1,
+      "latency": 0.04417252540588379
+    },
+    {
+      "question": "動力系統冷卻泵故障",
+      "target": "動力控制系統電動水泵無作用",
+      "rank": 1,
+      "latency": 0.03608131408691406
+    },
+    {
+      "question": "電池水泵壞掉",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 4,
+      "latency": 0.038915157318115234
+    },
+    {
+      "question": "電池冷卻水泵異常",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 2,
+      "latency": 0.04459786415100098
+    },
+    {
+      "question": "電池組水泵沒有工作",
+      "target": "鋰離子電池組電動水泵無作用",
+      "rank": 2,
+      "latency": 0.03760170936584473
+    },
+    {
+      "question": "OBC溫度太高",
+      "target": "OBC溫度過高",
+      "rank": 2,
+      "latency": 0.042041778564453125
+    },
+    {
+      "question": "充電器過熱",
+      "target": "OBC溫度過高",
+      "rank": 3,
+      "latency": 0.04485011100769043
+    },
+    {
+      "question": "車載充電溫度異常",
+      "target": "OBC溫度過高",
+      "rank": 2,
+      "latency": 0.04715371131896973
+    },
+    {
+      "question": "DC轉換器溫度過高",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.037007808685302734
+    },
+    {
+      "question": "轉換器過熱故障",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.036379098892211914
+    },
+    {
+      "question": "DC模組發熱異常",
+      "target": "DC轉換器溫度過高",
+      "rank": 1,
+      "latency": 0.037638187408447266
+    },
+    {
+      "question": "MCU過熱",
+      "target": "MCU溫度過高",
+      "rank": 1,
+      "latency": 0.03607487678527832
+    },
+    {
+      "question": "馬達控制器溫度太高",
+      "target": "MCU溫度過高",
+      "rank": 2,
+      "latency": 0.03715085983276367
+    },
+    {
+      "question": "MCU溫度異常",
+      "target": "MCU溫度過高",
+      "rank": 1,
+      "latency": 0.03821086883544922
+    },
+    {
+      "question": "驅動馬達溫度過高",
+      "target": "驅動馬達溫度過高",
+      "rank": 1,
+      "latency": 0.03300881385803223
+    },
+    {
+      "question": "馬達過熱保護",
+      "target": "驅動馬達溫度過高",
+      "rank": 2,
+      "latency": 0.04205632209777832
+    },
+    {
+      "question": "馬達熱故障",
+      "target": "驅動馬達溫度過高",
+      "rank": 1,
+      "latency": 0.03564023971557617
+    },
+    {
+      "question": "電池溫度太高",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.043370962142944336
+    },
+    {
+      "question": "電池過熱",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.03555107116699219
+    },
+    {
+      "question": "電池包發燒",
+      "target": "電池組溫度過高",
+      "rank": 3,
+      "latency": 0.03664684295654297
+    },
+    {
+      "question": "煞車踩了沒反應",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.039385080337524414
+    },
+    {
+      "question": "煞車沒有作用",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.03456759452819824
+    },
+    {
+      "question": "車子煞不住",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.037184715270996094
+    },
+    {
+      "question": "制動系統異常",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.03277850151062012
+    },
+    {
+      "question": "車輛沒有動力",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.03756213188171387
+    },
+    {
+      "question": "踩油門車不動",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.03629422187805176
+    },
+    {
+      "question": "D檔但是沒有前進",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.04329419136047363
+    },
+    {
+      "question": "馬達故障車不能走",
+      "target": "驅動馬達故障",
+      "rank": 1,
+      "latency": 0.04351687431335449
+    },
+    {
+      "question": "電流異常過大",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.04018115997314453
+    },
+    {
+      "question": "系統過電流",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.03483295440673828
+    },
+    {
+      "question": "電流超過限制",
+      "target": "電流過大",
+      "rank": 1,
+      "latency": 0.03589940071105957
+    },
+    {
+      "question": "進入黨位失敗",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.035231828689575195
+    },
+    {
+      "question": "冷缺風扇故障",
+      "target": "冷卻風扇故障",
+      "rank": 1,
+      "latency": 0.03774690628051758
+    },
+    {
+      "question": "電池溫度很高怎麼辦",
+      "target": "電池組溫度過高",
+      "rank": 1,
+      "latency": 0.029125690460205078
+    },
+    {
+      "question": "充電的時候很燙",
+      "target": "OBC溫度過高",
+      "rank": 3,
+      "latency": 0.03606247901916504
+    },
+    {
+      "question": "踩煞車沒有反映",
+      "target": "煞車控制故障",
+      "rank": 1,
+      "latency": 0.03550457954406738
+    },
+    {
+      "question": "車子突然沒力",
+      "target": "驅動馬達故障",
+      "rank": 2,
+      "latency": 0.036536216735839844
+    },
+    {
+      "question": "檔位進不去",
+      "target": "入檔異常",
+      "rank": 1,
+      "latency": 0.03630971908569336
+    }
+  ]
+}

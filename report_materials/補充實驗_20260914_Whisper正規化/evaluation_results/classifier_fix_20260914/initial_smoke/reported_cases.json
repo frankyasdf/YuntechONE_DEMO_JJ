@@ -1,0 +1,1580 @@
+[
+  {
+    "text": "請把靜音開啟",
+    "expected": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟靜音",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請把靜音開啟"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.555291975149885,
+        "tokens_per_second": 7.463846485686855,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 34,
+          "total_tokens": 2431
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "dry_run_ready",
+      "approved": true,
+      "dry_run": true,
+      "message": "1 個 Skill 全部驗證通過。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "開啟靜音",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "請把靜音開啟"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 4.555291975149885,
+          "tokens_per_second": 7.463846485686855,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 34,
+            "total_tokens": 2431
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 22,
+        "command_code": "0900",
+        "legacy_name": "0900_volume_off",
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "mute"
+        },
+        "execution_kind": "dashboard",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": null
+      },
+      "routes": [
+        {
+          "label": 22,
+          "command_code": "0900",
+          "legacy_name": "0900_volume_off",
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "execution_kind": "dashboard",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": null
+        }
+      ],
+      "item_results": [
+        {
+          "status": "dry_run_ready",
+          "approved": true,
+          "dry_run": true,
+          "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 22,
+            "command_code": "0900",
+            "legacy_name": "0900_volume_off",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "execution_kind": "dashboard",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": null
+          },
+          "routes": [
+            {
+              "label": 22,
+              "command_code": "0900",
+              "legacy_name": "0900_volume_off",
+              "skill": "audio.volume.set",
+              "arguments": {
+                "action": "mute"
+              },
+              "execution_kind": "dashboard",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": null
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 4.601312401005998,
+    "passed": true
+  },
+  {
+    "text": "請幫我開啟靜燈",
+    "expected": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟近燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請幫我開啟靜燈"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.084938932210207,
+        "tokens_per_second": 8.812861244053348,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 36,
+          "total_tokens": 2433
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "batch_rejected",
+      "approved": false,
+      "dry_run": true,
+      "message": "至少一個 Skill 未通過驗證；未來實際執行時整批都不會送出。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "開啟近燈",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "請幫我開啟靜燈"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 4.084938932210207,
+          "tokens_per_second": 8.812861244053348,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 36,
+            "total_tokens": 2433
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 9,
+        "command_code": "0501",
+        "legacy_name": "0501_light_low_on",
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": true
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "CANbus_Control.canbus_low_light(True)",
+        "requires_voiceprint": true,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x302",
+          "data": [
+            "0x01",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      },
+      "routes": [
+        {
+          "label": 9,
+          "command_code": "0501",
+          "legacy_name": "0501_light_low_on",
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "execution_kind": "can",
+          "legacy_enabled": true,
+          "executor": "CANbus_Control.canbus_low_light(True)",
+          "requires_voiceprint": true,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": {
+            "can_id": "0x302",
+            "data": [
+              "0x01",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99"
+            ],
+            "is_extended_id": true
+          }
+        }
+      ],
+      "item_results": [
+        {
+          "status": "voiceprint_required",
+          "approved": false,
+          "dry_run": true,
+          "message": "此 Skill 需要聲紋驗證。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 9,
+            "command_code": "0501",
+            "legacy_name": "0501_light_low_on",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "execution_kind": "can",
+            "legacy_enabled": true,
+            "executor": "CANbus_Control.canbus_low_light(True)",
+            "requires_voiceprint": true,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": {
+              "can_id": "0x302",
+              "data": [
+                "0x01",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99"
+              ],
+              "is_extended_id": true
+            }
+          },
+          "routes": [
+            {
+              "label": 9,
+              "command_code": "0501",
+              "legacy_name": "0501_light_low_on",
+              "skill": "vehicle.light.low_beam.set",
+              "arguments": {
+                "enabled": true
+              },
+              "execution_kind": "can",
+              "legacy_enabled": true,
+              "executor": "CANbus_Control.canbus_low_light(True)",
+              "requires_voiceprint": true,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": {
+                "can_id": "0x302",
+                "data": [
+                  "0x01",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99"
+                ],
+                "is_extended_id": true
+              }
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 4.099797930102795,
+    "passed": false
+  },
+  {
+    "text": "麻煩你開啟靜音",
+    "expected": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟靜音",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "麻煩你開啟靜音"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.000999050913379,
+        "tokens_per_second": 8.497877546918742,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 34,
+          "total_tokens": 2431
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "dry_run_ready",
+      "approved": true,
+      "dry_run": true,
+      "message": "1 個 Skill 全部驗證通過。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "開啟靜音",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "麻煩你開啟靜音"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 4.000999050913379,
+          "tokens_per_second": 8.497877546918742,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 34,
+            "total_tokens": 2431
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 22,
+        "command_code": "0900",
+        "legacy_name": "0900_volume_off",
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "mute"
+        },
+        "execution_kind": "dashboard",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": null
+      },
+      "routes": [
+        {
+          "label": 22,
+          "command_code": "0900",
+          "legacy_name": "0900_volume_off",
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "execution_kind": "dashboard",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": null
+        }
+      ],
+      "item_results": [
+        {
+          "status": "dry_run_ready",
+          "approved": true,
+          "dry_run": true,
+          "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 22,
+            "command_code": "0900",
+            "legacy_name": "0900_volume_off",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "execution_kind": "dashboard",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": null
+          },
+          "routes": [
+            {
+              "label": 22,
+              "command_code": "0900",
+              "legacy_name": "0900_volume_off",
+              "skill": "audio.volume.set",
+              "arguments": {
+                "action": "mute"
+              },
+              "execution_kind": "dashboard",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": null
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 4.019478508038446,
+    "passed": true
+  },
+  {
+    "text": "请把静音开启",
+    "expected": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟靜音",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "请把静音开启"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.798927888041362,
+        "tokens_per_second": 7.896964850119146,
+        "usage": {
+          "prompt_tokens": 2395,
+          "completion_tokens": 30,
+          "total_tokens": 2425
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "dry_run_ready",
+      "approved": true,
+      "dry_run": true,
+      "message": "1 個 Skill 全部驗證通過。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "開啟靜音",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "请把静音开启"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 3.798927888041362,
+          "tokens_per_second": 7.896964850119146,
+          "usage": {
+            "prompt_tokens": 2395,
+            "completion_tokens": 30,
+            "total_tokens": 2425
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 22,
+        "command_code": "0900",
+        "legacy_name": "0900_volume_off",
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "mute"
+        },
+        "execution_kind": "dashboard",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": null
+      },
+      "routes": [
+        {
+          "label": 22,
+          "command_code": "0900",
+          "legacy_name": "0900_volume_off",
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "mute"
+          },
+          "execution_kind": "dashboard",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": null
+        }
+      ],
+      "item_results": [
+        {
+          "status": "dry_run_ready",
+          "approved": true,
+          "dry_run": true,
+          "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 22,
+            "command_code": "0900",
+            "legacy_name": "0900_volume_off",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "mute"
+            },
+            "execution_kind": "dashboard",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": null
+          },
+          "routes": [
+            {
+              "label": 22,
+              "command_code": "0900",
+              "legacy_name": "0900_volume_off",
+              "skill": "audio.volume.set",
+              "arguments": {
+                "action": "mute"
+              },
+              "execution_kind": "dashboard",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('0900') → VolumeControl.mute()",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": null
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 3.817851677071303,
+    "passed": true
+  },
+  {
+    "text": "請把靜音關閉",
+    "expected": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "unmute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "取消靜音",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請把靜音關閉"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 4.116755250841379,
+        "tokens_per_second": 8.50184134527957,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 35,
+          "total_tokens": 2432
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "dry_run_ready",
+      "approved": true,
+      "dry_run": true,
+      "message": "1 個 Skill 全部驗證通過。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "取消靜音",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "請把靜音關閉"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 4.116755250841379,
+          "tokens_per_second": 8.50184134527957,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 35,
+            "total_tokens": 2432
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 23,
+        "command_code": "0901",
+        "legacy_name": "0901_volume_on",
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "unmute"
+        },
+        "execution_kind": "dashboard",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": null
+      },
+      "routes": [
+        {
+          "label": 23,
+          "command_code": "0901",
+          "legacy_name": "0901_volume_on",
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "unmute"
+          },
+          "execution_kind": "dashboard",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": null
+        }
+      ],
+      "item_results": [
+        {
+          "status": "dry_run_ready",
+          "approved": true,
+          "dry_run": true,
+          "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 23,
+            "command_code": "0901",
+            "legacy_name": "0901_volume_on",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "execution_kind": "dashboard",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": null
+          },
+          "routes": [
+            {
+              "label": 23,
+              "command_code": "0901",
+              "legacy_name": "0901_volume_on",
+              "skill": "audio.volume.set",
+              "arguments": {
+                "action": "unmute"
+              },
+              "execution_kind": "dashboard",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": null
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 4.134409048827365,
+    "passed": true
+  },
+  {
+    "text": "請幫我取消靜音",
+    "expected": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "unmute"
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "取消靜音",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "請幫我取消靜音"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.9346415370237082,
+        "tokens_per_second": 8.387041027621104,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 33,
+          "total_tokens": 2430
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "dry_run_ready",
+      "approved": true,
+      "dry_run": true,
+      "message": "1 個 Skill 全部驗證通過。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "取消靜音",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "請幫我取消靜音"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 3.9346415370237082,
+          "tokens_per_second": 8.387041027621104,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 33,
+            "total_tokens": 2430
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 23,
+        "command_code": "0901",
+        "legacy_name": "0901_volume_on",
+        "skill": "audio.volume.set",
+        "arguments": {
+          "action": "unmute"
+        },
+        "execution_kind": "dashboard",
+        "legacy_enabled": true,
+        "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+        "requires_voiceprint": false,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": null
+      },
+      "routes": [
+        {
+          "label": 23,
+          "command_code": "0901",
+          "legacy_name": "0901_volume_on",
+          "skill": "audio.volume.set",
+          "arguments": {
+            "action": "unmute"
+          },
+          "execution_kind": "dashboard",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": null
+        }
+      ],
+      "item_results": [
+        {
+          "status": "dry_run_ready",
+          "approved": true,
+          "dry_run": true,
+          "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 23,
+            "command_code": "0901",
+            "legacy_name": "0901_volume_on",
+            "skill": "audio.volume.set",
+            "arguments": {
+              "action": "unmute"
+            },
+            "execution_kind": "dashboard",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": null
+          },
+          "routes": [
+            {
+              "label": 23,
+              "command_code": "0901",
+              "legacy_name": "0901_volume_on",
+              "skill": "audio.volume.set",
+              "arguments": {
+                "action": "unmute"
+              },
+              "execution_kind": "dashboard",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('0901') → VolumeControl.set_volume(...)",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": null
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 3.9527921190019697,
+    "passed": true
+  },
+  {
+    "text": "请把镜灯关闭",
+    "expected": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": false
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "关闭近灯",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "请把镜灯关闭"
+      ],
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.8336613799910992,
+        "tokens_per_second": 8.08626452033486,
+        "usage": {
+          "prompt_tokens": 2396,
+          "completion_tokens": 31,
+          "total_tokens": 2427
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "batch_rejected",
+      "approved": false,
+      "dry_run": true,
+      "message": "至少一個 Skill 未通過驗證；未來實際執行時整批都不會送出。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": false
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "关闭近灯",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "请把镜灯关闭"
+        ],
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 3.8336613799910992,
+          "tokens_per_second": 8.08626452033486,
+          "usage": {
+            "prompt_tokens": 2396,
+            "completion_tokens": 31,
+            "total_tokens": 2427
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 8,
+        "command_code": "0500",
+        "legacy_name": "0500_light_low_off",
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": false
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "CANbus_Control.canbus_low_light(False)",
+        "requires_voiceprint": true,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x302",
+          "data": [
+            "0x00",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      },
+      "routes": [
+        {
+          "label": 8,
+          "command_code": "0500",
+          "legacy_name": "0500_light_low_off",
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": false
+          },
+          "execution_kind": "can",
+          "legacy_enabled": true,
+          "executor": "CANbus_Control.canbus_low_light(False)",
+          "requires_voiceprint": true,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": {
+            "can_id": "0x302",
+            "data": [
+              "0x00",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99"
+            ],
+            "is_extended_id": true
+          }
+        }
+      ],
+      "item_results": [
+        {
+          "status": "voiceprint_required",
+          "approved": false,
+          "dry_run": true,
+          "message": "此 Skill 需要聲紋驗證。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": false
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 8,
+            "command_code": "0500",
+            "legacy_name": "0500_light_low_off",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": false
+            },
+            "execution_kind": "can",
+            "legacy_enabled": true,
+            "executor": "CANbus_Control.canbus_low_light(False)",
+            "requires_voiceprint": true,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": {
+              "can_id": "0x302",
+              "data": [
+                "0x00",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99"
+              ],
+              "is_extended_id": true
+            }
+          },
+          "routes": [
+            {
+              "label": 8,
+              "command_code": "0500",
+              "legacy_name": "0500_light_low_off",
+              "skill": "vehicle.light.low_beam.set",
+              "arguments": {
+                "enabled": false
+              },
+              "execution_kind": "can",
+              "legacy_enabled": true,
+              "executor": "CANbus_Control.canbus_low_light(False)",
+              "requires_voiceprint": true,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": {
+                "can_id": "0x302",
+                "data": [
+                  "0x00",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99"
+                ],
+                "is_extended_id": true
+              }
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 3.8532454760279506,
+    "passed": false
+  },
+  {
+    "text": "現在幫我開啟緊燈",
+    "expected": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "decision": {
+      "action": "execute_skills",
+      "assistant_response": "",
+      "skills": [
+        {
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "confidence": 1.0
+        }
+      ],
+      "confidence": 1.0,
+      "normalized_text": "開啟近燈",
+      "intent": "control",
+      "reply_mode": "fixed_skill",
+      "_llm_reported_confidence": 0.0,
+      "_evidence": [
+        "現在幫我開啟緊燈"
+      ],
+      "_intent_override": "explicit_audio_or_low_beam_command",
+      "source_language": "zh",
+      "_compact": {
+        "system_prompt_chars": 1299,
+        "catalog_chars": 4453,
+        "tool_count": 19
+      },
+      "_llm": {
+        "elapsed_seconds": 3.883477722061798,
+        "tokens_per_second": 8.240036969495144,
+        "usage": {
+          "prompt_tokens": 2397,
+          "completion_tokens": 32,
+          "total_tokens": 2429
+        },
+        "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+      }
+    },
+    "route": {
+      "status": "batch_rejected",
+      "approved": false,
+      "dry_run": true,
+      "message": "至少一個 Skill 未通過驗證；未來實際執行時整批都不會送出。",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "開啟近燈",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "現在幫我開啟緊燈"
+        ],
+        "_intent_override": "explicit_audio_or_low_beam_command",
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1299,
+          "catalog_chars": 4453,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 3.883477722061798,
+          "tokens_per_second": 8.240036969495144,
+          "usage": {
+            "prompt_tokens": 2397,
+            "completion_tokens": 32,
+            "total_tokens": 2429
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "route": {
+        "label": 9,
+        "command_code": "0501",
+        "legacy_name": "0501_light_low_on",
+        "skill": "vehicle.light.low_beam.set",
+        "arguments": {
+          "enabled": true
+        },
+        "execution_kind": "can",
+        "legacy_enabled": true,
+        "executor": "CANbus_Control.canbus_low_light(True)",
+        "requires_voiceprint": true,
+        "requires_confirmation": false,
+        "notes": "",
+        "can_preview": {
+          "can_id": "0x302",
+          "data": [
+            "0x01",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99",
+            "0x99"
+          ],
+          "is_extended_id": true
+        }
+      },
+      "routes": [
+        {
+          "label": 9,
+          "command_code": "0501",
+          "legacy_name": "0501_light_low_on",
+          "skill": "vehicle.light.low_beam.set",
+          "arguments": {
+            "enabled": true
+          },
+          "execution_kind": "can",
+          "legacy_enabled": true,
+          "executor": "CANbus_Control.canbus_low_light(True)",
+          "requires_voiceprint": true,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": {
+            "can_id": "0x302",
+            "data": [
+              "0x01",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99"
+            ],
+            "is_extended_id": true
+          }
+        }
+      ],
+      "item_results": [
+        {
+          "status": "voiceprint_required",
+          "approved": false,
+          "dry_run": true,
+          "message": "此 Skill 需要聲紋驗證。",
+          "decision": {
+            "action": "execute_skill",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "confidence": 1.0
+          },
+          "route": {
+            "label": 9,
+            "command_code": "0501",
+            "legacy_name": "0501_light_low_on",
+            "skill": "vehicle.light.low_beam.set",
+            "arguments": {
+              "enabled": true
+            },
+            "execution_kind": "can",
+            "legacy_enabled": true,
+            "executor": "CANbus_Control.canbus_low_light(True)",
+            "requires_voiceprint": true,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": {
+              "can_id": "0x302",
+              "data": [
+                "0x01",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99"
+              ],
+              "is_extended_id": true
+            }
+          },
+          "routes": [
+            {
+              "label": 9,
+              "command_code": "0501",
+              "legacy_name": "0501_light_low_on",
+              "skill": "vehicle.light.low_beam.set",
+              "arguments": {
+                "enabled": true
+              },
+              "execution_kind": "can",
+              "legacy_enabled": true,
+              "executor": "CANbus_Control.canbus_low_light(True)",
+              "requires_voiceprint": true,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": {
+                "can_id": "0x302",
+                "data": [
+                  "0x01",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99"
+                ],
+                "is_extended_id": true
+              }
+            }
+          ],
+          "item_results": []
+        }
+      ]
+    },
+    "seconds": 3.898521779803559,
+    "passed": false
+  }
+]

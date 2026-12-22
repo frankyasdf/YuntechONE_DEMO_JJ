@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whisper–WTL–LLM 車載系統流程圖</title>
+<style>body{margin:0;background:#f4f6f8;color:#20262e;font:16px/1.7 system-ui,"Noto Sans CJK TC",sans-serif}main{max-width:1460px;margin:28px auto;padding:0 24px}h1{font-size:26px;margin-bottom:8px}p{margin:8px 0 18px}a{color:#215a91}.button{display:inline-block;background:#215a91;color:white;text-decoration:none;padding:12px 22px;border-radius:8px;margin-right:16px}section{margin-top:30px}img{width:100%;height:auto;border:1px solid #dce2e8;background:white}h2{font-size:19px}small{color:#596472}</style>
+<main><h1>Whisper–WTL–LLM 車載系統流程圖</h1>
+<p>使用 Microsoft Visio 開啟 .vsdx 檔，即可修改方框、文字與連線；共三頁：目前 HMI 主流程、CAN 自動告警、完整 Whisper／WTL 兩路對照。</p>
+<p><a class="button" href="vehicle_hmi_wtl_flowchart.vsdx" download>下載 Visio 流程圖（.vsdx）</a>
+<a href="vehicle_hmi_wtl_flowchart.pdf" target="_blank" rel="noopener">查看 PDF 預覽</a></p>
+<p><a href="vehicle_hmi_wtl_flowchart.drawio" download>其他格式：draw.io 原始檔</a></p>
+<section><h2>第 1 頁：語音指令主流程</h2><img src="01_voice_wtl.drawio.svg" alt="Whisper Encoder 經過 WTL Projector，由 Qwen 解碼文字後進行車控、維修或一般對話。"></section>
+<section><h2>第 2 頁：CAN 車況與自動告警</h2><img src="02_can_alerts.drawio.svg" alt="CAN 訊框解析、異常監控、維修建議與 HMI／語音告警。"></section>
+<section><h2>第 3 頁：完整 Whisper 與 WTL 兩路對照</h2><img src="03_whisper_wtl_comparison.drawio.svg" alt="完整 Whisper Encoder 與 Decoder 產生文字，再交給 Qwen；另一條使用 Whisper Encoder、WTL Projector 及 Qwen 產生文字。"></section>
+<p><small>依 start_vehicle_hmi_can.sh、demov4.2_orin.py、speech_qwen_decoder.py、vehicle_fault_rag_api.py 與 skill_router.py 繪製。圖中使用程式預設模型；未啟動車控。</small></p></main></html>

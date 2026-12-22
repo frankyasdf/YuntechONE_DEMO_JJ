@@ -1,0 +1,562 @@
+[
+  {
+    "id": "P01_clean",
+    "pair_id": "P01",
+    "group": "clean",
+    "reference": "幫我打開車窗。",
+    "intended_reference": "幫我打開車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P01_clean.wav"
+  },
+  {
+    "id": "P01_near_sound",
+    "pair_id": "P01",
+    "group": "near_sound",
+    "reference": "幫我打開車匡。",
+    "intended_reference": "幫我打開車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P01_near_sound.wav"
+  },
+  {
+    "id": "P02_near_sound",
+    "pair_id": "P02",
+    "group": "near_sound",
+    "reference": "幫我關閉車匡。",
+    "intended_reference": "幫我關閉車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P02_near_sound.wav"
+  },
+  {
+    "id": "P02_clean",
+    "pair_id": "P02",
+    "group": "clean",
+    "reference": "幫我關閉車窗。",
+    "intended_reference": "幫我關閉車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P02_clean.wav"
+  },
+  {
+    "id": "P03_clean",
+    "pair_id": "P03",
+    "group": "clean",
+    "reference": "幫我打開左邊車窗。",
+    "intended_reference": "幫我打開左邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P03_clean.wav"
+  },
+  {
+    "id": "P03_near_sound",
+    "pair_id": "P03",
+    "group": "near_sound",
+    "reference": "幫我打開左邊車匡。",
+    "intended_reference": "幫我打開左邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P03_near_sound.wav"
+  },
+  {
+    "id": "P04_near_sound",
+    "pair_id": "P04",
+    "group": "near_sound",
+    "reference": "幫我關閉左邊車匡。",
+    "intended_reference": "幫我關閉左邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P04_near_sound.wav"
+  },
+  {
+    "id": "P04_clean",
+    "pair_id": "P04",
+    "group": "clean",
+    "reference": "幫我關閉左邊車窗。",
+    "intended_reference": "幫我關閉左邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P04_clean.wav"
+  },
+  {
+    "id": "P05_clean",
+    "pair_id": "P05",
+    "group": "clean",
+    "reference": "幫我打開右邊車窗。",
+    "intended_reference": "幫我打開右邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P05_clean.wav"
+  },
+  {
+    "id": "P05_near_sound",
+    "pair_id": "P05",
+    "group": "near_sound",
+    "reference": "幫我打開右邊車匡。",
+    "intended_reference": "幫我打開右邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P05_near_sound.wav"
+  },
+  {
+    "id": "P06_near_sound",
+    "pair_id": "P06",
+    "group": "near_sound",
+    "reference": "幫我關閉右邊車匡。",
+    "intended_reference": "幫我關閉右邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P06_near_sound.wav"
+  },
+  {
+    "id": "P06_clean",
+    "pair_id": "P06",
+    "group": "clean",
+    "reference": "幫我關閉右邊車窗。",
+    "intended_reference": "幫我關閉右邊車窗。",
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P06_clean.wav"
+  },
+  {
+    "id": "P07_clean",
+    "pair_id": "P07",
+    "group": "clean",
+    "reference": "幫我打開天窗。",
+    "intended_reference": "幫我打開天窗。",
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P07_clean.wav"
+  },
+  {
+    "id": "P07_near_sound",
+    "pair_id": "P07",
+    "group": "near_sound",
+    "reference": "幫我打開天創。",
+    "intended_reference": "幫我打開天窗。",
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "audio_file": "audio/P07_near_sound.wav"
+  },
+  {
+    "id": "P08_near_sound",
+    "pair_id": "P08",
+    "group": "near_sound",
+    "reference": "幫我關閉天創。",
+    "intended_reference": "幫我關閉天窗。",
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P08_near_sound.wav"
+  },
+  {
+    "id": "P08_clean",
+    "pair_id": "P08",
+    "group": "clean",
+    "reference": "幫我關閉天窗。",
+    "intended_reference": "幫我關閉天窗。",
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "audio_file": "audio/P08_clean.wav"
+  },
+  {
+    "id": "P09_clean",
+    "pair_id": "P09",
+    "group": "clean",
+    "reference": "幫我開啟近燈。",
+    "intended_reference": "幫我開啟近燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P09_clean.wav"
+  },
+  {
+    "id": "P09_near_sound",
+    "pair_id": "P09",
+    "group": "near_sound",
+    "reference": "幫我開啟鏡登。",
+    "intended_reference": "幫我開啟近燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P09_near_sound.wav"
+  },
+  {
+    "id": "P10_near_sound",
+    "pair_id": "P10",
+    "group": "near_sound",
+    "reference": "幫我關閉鏡登。",
+    "intended_reference": "幫我關閉近燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P10_near_sound.wav"
+  },
+  {
+    "id": "P10_clean",
+    "pair_id": "P10",
+    "group": "clean",
+    "reference": "幫我關閉近燈。",
+    "intended_reference": "幫我關閉近燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P10_clean.wav"
+  },
+  {
+    "id": "P11_clean",
+    "pair_id": "P11",
+    "group": "clean",
+    "reference": "幫我開啟遠燈。",
+    "intended_reference": "幫我開啟遠燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P11_clean.wav"
+  },
+  {
+    "id": "P11_near_sound",
+    "pair_id": "P11",
+    "group": "near_sound",
+    "reference": "幫我開啟圓燈。",
+    "intended_reference": "幫我開啟遠燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "audio_file": "audio/P11_near_sound.wav"
+  },
+  {
+    "id": "P12_near_sound",
+    "pair_id": "P12",
+    "group": "near_sound",
+    "reference": "幫我關閉圓燈。",
+    "intended_reference": "幫我關閉遠燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P12_near_sound.wav"
+  },
+  {
+    "id": "P12_clean",
+    "pair_id": "P12",
+    "group": "clean",
+    "reference": "幫我關閉遠燈。",
+    "intended_reference": "幫我關閉遠燈。",
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "audio_file": "audio/P12_clean.wav"
+  },
+  {
+    "id": "P13_clean",
+    "pair_id": "P13",
+    "group": "clean",
+    "reference": "幫我調高音量。",
+    "intended_reference": "幫我調高音量。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P13_clean.wav"
+  },
+  {
+    "id": "P13_near_sound",
+    "pair_id": "P13",
+    "group": "near_sound",
+    "reference": "幫我調高銀兩。",
+    "intended_reference": "幫我調高音量。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P13_near_sound.wav"
+  },
+  {
+    "id": "P14_near_sound",
+    "pair_id": "P14",
+    "group": "near_sound",
+    "reference": "幫我調低銀兩。",
+    "intended_reference": "幫我調低音量。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P14_near_sound.wav"
+  },
+  {
+    "id": "P14_clean",
+    "pair_id": "P14",
+    "group": "clean",
+    "reference": "幫我調低音量。",
+    "intended_reference": "幫我調低音量。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P14_clean.wav"
+  },
+  {
+    "id": "P15_clean",
+    "pair_id": "P15",
+    "group": "clean",
+    "reference": "幫我開啟靜音。",
+    "intended_reference": "幫我開啟靜音。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P15_clean.wav"
+  },
+  {
+    "id": "P15_near_sound",
+    "pair_id": "P15",
+    "group": "near_sound",
+    "reference": "幫我開啟近音。",
+    "intended_reference": "幫我開啟靜音。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "audio_file": "audio/P15_near_sound.wav"
+  },
+  {
+    "id": "P16_near_sound",
+    "pair_id": "P16",
+    "group": "near_sound",
+    "reference": "幫我取消近音。",
+    "intended_reference": "幫我取消靜音。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P16_near_sound.wav"
+  },
+  {
+    "id": "P16_clean",
+    "pair_id": "P16",
+    "group": "clean",
+    "reference": "幫我取消靜音。",
+    "intended_reference": "幫我取消靜音。",
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "audio_file": "audio/P16_clean.wav"
+  },
+  {
+    "id": "P17_clean",
+    "pair_id": "P17",
+    "group": "clean",
+    "reference": "幫我打開冷氣。",
+    "intended_reference": "幫我打開冷氣。",
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P17_clean.wav"
+  },
+  {
+    "id": "P17_near_sound",
+    "pair_id": "P17",
+    "group": "near_sound",
+    "reference": "幫我打開冷記。",
+    "intended_reference": "幫我打開冷氣。",
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "audio_file": "audio/P17_near_sound.wav"
+  },
+  {
+    "id": "P18_near_sound",
+    "pair_id": "P18",
+    "group": "near_sound",
+    "reference": "幫我關閉冷記。",
+    "intended_reference": "幫我關閉冷氣。",
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P18_near_sound.wav"
+  },
+  {
+    "id": "P18_clean",
+    "pair_id": "P18",
+    "group": "clean",
+    "reference": "幫我關閉冷氣。",
+    "intended_reference": "幫我關閉冷氣。",
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "audio_file": "audio/P18_clean.wav"
+  },
+  {
+    "id": "P19_clean",
+    "pair_id": "P19",
+    "group": "clean",
+    "reference": "幫我調高風量。",
+    "intended_reference": "幫我調高風量。",
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P19_clean.wav"
+  },
+  {
+    "id": "P19_near_sound",
+    "pair_id": "P19",
+    "group": "near_sound",
+    "reference": "幫我調高分量。",
+    "intended_reference": "幫我調高風量。",
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "audio_file": "audio/P19_near_sound.wav"
+  },
+  {
+    "id": "P20_near_sound",
+    "pair_id": "P20",
+    "group": "near_sound",
+    "reference": "幫我調低分量。",
+    "intended_reference": "幫我調低風量。",
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P20_near_sound.wav"
+  },
+  {
+    "id": "P20_clean",
+    "pair_id": "P20",
+    "group": "clean",
+    "reference": "幫我調低風量。",
+    "intended_reference": "幫我調低風量。",
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "audio_file": "audio/P20_clean.wav"
+  }
+]

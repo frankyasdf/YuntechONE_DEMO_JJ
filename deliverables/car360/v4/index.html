@@ -1,0 +1,62 @@
+<!doctype html><meta charset=utf-8><title>YunTech ONE · 360°</title>
+<style>
+body{height:100vh;margin:0;background:radial-gradient(ellipse at 52% 65%,#596976 0%,#293744 43%,#0b1420 82%);color:#e6fcff;font:14px sans-serif;text-align:center;overflow:hidden}
+header,footer{position:absolute;left:0;width:100%;z-index:2}header{top:6%;letter-spacing:4px}footer{bottom:5%}button,a{color:#bcdee6;font:inherit;border:1px solid #ffffff28;border-radius:24px;padding:9px 16px;background:#071821ad;cursor:pointer;text-decoration:none}button:hover,button.on{background:#8af4df;color:#092031}canvas{touch-action:none;cursor:grab;display:block;position:absolute}small{color:#78dacc}body.mini{background:transparent;font-size:11px}.mini footer,.mini header,.mini .direct,.mini a,.mini p{display:none}.mini button{padding:5px 9px}.mini footer{bottom:1%}
+</style>
+<header>YUNTECH <b>ONE</b>　<small>360°</small></header>
+<footer><p>左右拖曳旋轉 · 上下拖曳調整視角</p>
+<span class="direct"><button onclick="setPanes([100,100,100,100])">開窗</button> <button onclick="setPanes([50,50,50,50])">半開</button> <button onclick="setPanes([0,0,0,0])">關窗</button> </span><button id="spin">自動旋轉</button> <button id="topview">俯視</button> <button id="home">復位</button> <a href="preview/index.html">儀表板預覽 ↗</a></footer>
+<script src="three.min.js"></script><script src="GLTFLoader.js"></script><script src="data.js"></script>
+<script src="BufferGeometryUtils.js"></script><script src="RGBELoader.js"></script><script src="motor.js"></script><script src="panes.js"></script><script>
+const mini=window!==parent
+if(mini)document.body.className='mini'
+const T=THREE,scene=new T.Scene(),cam=new T.PerspectiveCamera(mini?24:30,1,.1,80),r=new T.WebGLRenderer({alpha:true,antialias:true}),c=r.domElement
+document.body.append(c);r.outputEncoding=T.sRGBEncoding;r.setPixelRatio(Math.min(2,devicePixelRatio))
+r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=.95;scene.add(new T.HemisphereLight(0xe2faff,0x698396,.25))
+for(const [x,y,z,i] of [[-4,5,3,.41],[2,3,-4,.56],[2,1,4,.18]]){
+ const l=new T.DirectionalLight(0xffffff,i);l.position.set(x,y,z);scene.add(l)
+}
+const pad=document.createElement('canvas');pad.width=pad.height=256
+const ctx=pad.getContext('2d'),g=ctx.createRadialGradient(128,128,0,128,128,128)
+g.addColorStop(0,'#000e');g.addColorStop(.6,'#0009');g.addColorStop(1,'#0000');ctx.fillStyle=g;ctx.fillRect(0,0,256,256)
+const shadow=new T.Mesh(new T.PlaneGeometry(6.4,3.4),new T.MeshBasicMaterial({map:new T.CanvasTexture(pad),transparent:true,depthWrite:false}))
+shadow.rotation.x=-Math.PI/2;scene.add(shadow)
+for(const x of [-1.43,1.42])for(const z of [-.82,.82]){
+ const patch=shadow.clone();patch.scale.set(.18,.21,1);patch.position.set(x,.002,z);scene.add(patch)
+}
+const under=shadow.clone();under.scale.set(.88,.74,1);under.position.y=.001;scene.add(under)
+let yaw=mini?-.78:-.91,pitch=mini?.185:.195,drag,auto=false
+function draw(){
+ const d=mini?1.26*Math.max(5.85+5.35*Math.sin(pitch)+.86*Math.pow(Math.sin(pitch),5),11.85/cam.aspect):Math.max(8.65,9.65/cam.aspect)
+ if(mini){
+  const dx=Math.sin(2*yaw)*Math.cos(pitch)*.042*innerWidth
+  cam.setViewOffset(innerWidth,innerHeight,dx,innerHeight*.023,innerWidth,innerHeight)
+ }
+ cam.position.set(d*Math.cos(pitch)*Math.sin(yaw),.54+d*Math.sin(pitch),d*Math.cos(pitch)*Math.cos(yaw));cam.lookAt(0,.54,0);r.render(scene,cam)
+}
+onresize=()=>{r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.updateProjectionMatrix();draw()};onresize()
+new T.GLTFLoader().parse(Uint8Array.from(atob(model),x=>x.charCodeAt(0)).buffer,'',v=>install(v.scene))
+function run(b){auto=b;spin.classList.toggle('on',b);spin.textContent=b?'暫停旋轉':'自動旋轉';r.setAnimationLoop(b?(t=>{yaw+=.006;draw()}):null)}
+spin.onclick=()=>run(!auto)
+home.onclick=()=>{run(false);yaw=mini?-.78:-.91;pitch=mini?.185:.195;draw()}
+topview.onclick=()=>{run(false);pitch=1.569;yaw=Math.PI/2;draw()}
+c.onpointerdown=e=>{run(false);c.setPointerCapture(e.pointerId);drag=e}
+c.onpointermove=e=>{if(!drag)return;yaw-=(e.clientX-drag.clientX)*6/innerWidth;pitch=Math.max(.03,Math.min(1.569,pitch+(e.clientY-drag.clientY)*3/innerHeight));drag=e;draw()}
+c.onlostpointercapture=()=>drag=null
+</script>
+<script>
+if(mini){
+ const cameraMode=mode=>parent.postMessage({camera:mode},'*')
+ addEventListener('message',e=>{
+  if(e.source!==parent||!e.data?.angle)return
+  const mode=e.data.angle
+  if(mode==='spin')run(!auto)
+  else if(mode==='home')home.click()
+  else if(mode==='top')topview.click()
+  else if(mode==='back'){run(false);yaw=2.48;pitch=.21;draw()}
+  else if(mode==='side'){run(false);yaw=0;pitch=.072;draw()}
+  cameraMode(mode==='spin'&&!auto?'free':mode)
+ })
+ c.addEventListener('pointerdown',()=>cameraMode('free'))
+}
+</script>

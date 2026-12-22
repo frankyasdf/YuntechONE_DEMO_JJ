@@ -1,0 +1,649 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>近音指令還原測試</title>
+<style>body{font-family:system-ui,sans-serif;margin:24px;background:#f5f7fa;color:#172e43}h1{font-size:26px}p{max-width:1100px;line-height:1.65}table{border-collapse:collapse;background:white;width:100%}th,td{padding:12px;border-bottom:1px solid #dae1e8;text-align:left;vertical-align:top}th{background:#e2ebf3;position:sticky;top:0}audio{width:190px}input,select{padding:10px;margin:12px 10px 20px 0}.saved{background:#ebf8ed}.failed{background:#fff0ec}small{color:#5d7081}details{max-width:260px}pre{white-space:pre-wrap}</style>
+<h1>唸錯／近音詞 → 正確指令</h1>
+<p>20 組配對、40 段合成音檔。近音組：Whisper 已還原 <b>8/20</b>；Qwen 正規化後 <b>14/20</b>。Qwen 新救回 <b>7 筆</b>，改錯 <b>1 筆</b>。工具與參數正確 <b>12/20</b>。</p>
+<p>這是單一 PrimeTTS 聲音的人工近音測試。Whisper 輸出直接交給 Qwen；字形一致化僅用於計分。音檔未經獨立人工聽打驗證，數據不代表真人車內表現。</p>
+<input id="q" placeholder="搜尋車匡、車窗或 ID"><select id="kind"><option value="all">全部 40 筆</option value="near_sound" selected>近音 20 筆</option value="clean">正確說法 20 筆</option value="saved">只看 Qwen 救回</option></select>
+<p><a href="逐筆結果.csv">下載 CSV</a> · <a href="結果說明.md">結果說明</a> · <a href="實驗方法.md">實驗方法</a></p>
+<table><thead><tr><th>ID／音檔</th><th>預期原意</th><th>TTS 真正唸出</th><th>Whisper</th><th>Qwen</th><th>結果</th></tr></thead><tbody>
+<tr data-group="clean" data-saved="0" class=""><td>P01 · 正確說法<br><audio controls preload="none" src="audio/P01_clean.wav"></audio></td><td>幫我打開車窗。</td><td>幫我打開車窗。</td><td>帮我打开车窗<br><small>3.435 秒</small></td><td>打開全部車窗<br><small>4.552 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開車窗跟車燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P01 · 近音<br><audio controls preload="none" src="audio/P01_near_sound.wav"></audio></td><td>幫我打開車窗。</td><td>幫我打開車匡。</td><td>帮我打开车筐<br><small>2.377 秒</small></td><td>打開車窗<br><small>3.764 秒</small></td><td>Qwen 救回<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P02 · 正確說法<br><audio controls preload="none" src="audio/P02_clean.wav"></audio></td><td>幫我關閉車窗。</td><td>幫我關閉車窗。</td><td>幫我關閉車窗<br><small>2.323 秒</small></td><td>關閉全部車窗<br><small>3.921 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P02 · 近音<br><audio controls preload="none" src="audio/P02_near_sound.wav"></audio></td><td>幫我關閉車窗。</td><td>幫我關閉車匡。</td><td>按我關閉車框<br><small>2.364 秒</small></td><td>關閉全部車窗<br><small>3.890 秒</small></td><td>Qwen 救回<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P03 · 正確說法<br><audio controls preload="none" src="audio/P03_clean.wav"></audio></td><td>幫我打開左邊車窗。</td><td>幫我打開左邊車窗。</td><td>帮我打开左边车窗<br><small>2.486 秒</small></td><td>打開左邊車窗<br><small>4.010 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P03 · 近音<br><audio controls preload="none" src="audio/P03_near_sound.wav"></audio></td><td>幫我打開左邊車窗。</td><td>幫我打開左邊車匡。</td><td>帮我打开左边车框<br><small>2.486 秒</small></td><td>打開左邊車窗<br><small>3.996 秒</small></td><td>Qwen 救回<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開左邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P04 · 正確說法<br><audio controls preload="none" src="audio/P04_clean.wav"></audio></td><td>幫我關閉左邊車窗。</td><td>幫我關閉左邊車窗。</td><td>幫我關閉左邊車窗<br><small>2.440 秒</small></td><td>關閉左邊車窗<br><small>3.946 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P04 · 近音<br><audio controls preload="none" src="audio/P04_near_sound.wav"></audio></td><td>幫我關閉左邊車窗。</td><td>幫我關閉左邊車匡。</td><td>按我关闭左边车框<br><small>2.433 秒</small></td><td>關閉左邊車窗<br><small>3.958 秒</small></td><td>Qwen 救回<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P05 · 正確說法<br><audio controls preload="none" src="audio/P05_clean.wav"></audio></td><td>幫我打開右邊車窗。</td><td>幫我打開右邊車窗。</td><td>帮我打开右边车窗<br><small>2.479 秒</small></td><td>打開右車窗<br><small>3.867 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P05 · 近音<br><audio controls preload="none" src="audio/P05_near_sound.wav"></audio></td><td>幫我打開右邊車窗。</td><td>幫我打開右邊車匡。</td><td>帮我打开右边车框<br><small>2.452 秒</small></td><td>打開右車窗<br><small>3.869 秒</small></td><td>Qwen 救回<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;打開右車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P06 · 正確說法<br><audio controls preload="none" src="audio/P06_clean.wav"></audio></td><td>幫我關閉右邊車窗。</td><td>幫我關閉右邊車窗。</td><td>帮我关闭右边车窗<br><small>2.501 秒</small></td><td>關閉右邊車窗<br><small>3.827 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉右邊車窗&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P06 · 近音<br><audio controls preload="none" src="audio/P06_near_sound.wav"></audio></td><td>幫我關閉右邊車窗。</td><td>幫我關閉右邊車匡。</td><td>幫我關閉右邊車框<br><small>2.446 秒</small></td><td>關閉右邊車窗<br><small>4.018 秒</small></td><td>Qwen 救回<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P07 · 正確說法<br><audio controls preload="none" src="audio/P07_clean.wav"></audio></td><td>幫我打開天窗。</td><td>幫我打開天窗。</td><td>幫我打開天窗<br><small>2.372 秒</small></td><td>打開天窗<br><small>3.808 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P07 · 近音<br><audio controls preload="none" src="audio/P07_near_sound.wav"></audio></td><td>幫我打開天窗。</td><td>幫我打開天創。</td><td>幫我打開天窗<br><small>2.373 秒</small></td><td>打開天窗<br><small>3.787 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P08 · 正確說法<br><audio controls preload="none" src="audio/P08_clean.wav"></audio></td><td>幫我關閉天窗。</td><td>幫我關閉天窗。</td><td>幫我關閉天窗<br><small>2.363 秒</small></td><td>關閉天窗<br><small>3.811 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P08 · 近音<br><audio controls preload="none" src="audio/P08_near_sound.wav"></audio></td><td>幫我關閉天窗。</td><td>幫我關閉天創。</td><td>按我關閉天窗<br><small>2.388 秒</small></td><td>關閉天窗<br><small>3.827 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class="failed"><td>P09 · 正確說法<br><audio controls preload="none" src="audio/P09_clean.wav"></audio></td><td>幫我開啟近燈。</td><td>幫我開啟近燈。</td><td>幫我開啟靜燈<br><small>2.394 秒</small></td><td>打開左方向燈<br><small>3.914 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.turn_signal.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;side&quot;: &quot;left&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="1" class="saved"><td>P09 · 近音<br><audio controls preload="none" src="audio/P09_near_sound.wav"></audio></td><td>幫我開啟近燈。</td><td>幫我開啟鏡登。</td><td>幫我開啟金燈<br><small>2.397 秒</small></td><td>打開近燈<br><small>3.843 秒</small></td><td>Qwen 救回<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="1" class="saved"><td>P10 · 正確說法<br><audio controls preload="none" src="audio/P10_clean.wav"></audio></td><td>幫我關閉近燈。</td><td>幫我關閉近燈。</td><td>幫我關閉鏡燈<br><small>2.414 秒</small></td><td>關閉近燈<br><small>3.816 秒</small></td><td>Qwen 救回<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P10 · 近音<br><audio controls preload="none" src="audio/P10_near_sound.wav"></audio></td><td>幫我關閉近燈。</td><td>幫我關閉鏡登。</td><td>幫我關閉警燈<br><small>2.413 秒</small></td><td>關閉警燈<br><small>3.892 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.turn_signal.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;side&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P11 · 正確說法<br><audio controls preload="none" src="audio/P11_clean.wav"></audio></td><td>幫我開啟遠燈。</td><td>幫我開啟遠燈。</td><td>幫我開啟遠燈<br><small>2.369 秒</small></td><td>開啟遠燈<br><small>3.832 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P11 · 近音<br><audio controls preload="none" src="audio/P11_near_sound.wav"></audio></td><td>幫我開啟遠燈。</td><td>幫我開啟圓燈。</td><td>幫我開啟圓燈<br><small>2.394 秒</small></td><td>打開近燈<br><small>3.844 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P12 · 正確說法<br><audio controls preload="none" src="audio/P12_clean.wav"></audio></td><td>幫我關閉遠燈。</td><td>幫我關閉遠燈。</td><td>幫我關閉遠燈<br><small>2.377 秒</small></td><td>關閉遠燈<br><small>3.806 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P12 · 近音<br><audio controls preload="none" src="audio/P12_near_sound.wav"></audio></td><td>幫我關閉遠燈。</td><td>幫我關閉圓燈。</td><td>幫我關閉原燈<br><small>2.383 秒</small></td><td>關閉近燈<br><small>3.807 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [],
+  &quot;evidence_rejected&quot;: [
+    &quot;關閉近燈&quot;
+  ]
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P13 · 正確說法<br><audio controls preload="none" src="audio/P13_clean.wav"></audio></td><td>幫我調高音量。</td><td>幫我調高音量。</td><td>按我调高音量<br><small>2.305 秒</small></td><td>提高音量<br><small>3.813 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P13 · 近音<br><audio controls preload="none" src="audio/P13_near_sound.wav"></audio></td><td>幫我調高音量。</td><td>幫我調高銀兩。</td><td>帮我调高音量<br><small>2.323 秒</small></td><td>提高音量<br><small>3.805 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P14 · 正確說法<br><audio controls preload="none" src="audio/P14_clean.wav"></audio></td><td>幫我調低音量。</td><td>幫我調低音量。</td><td>幫我調低音量<br><small>2.335 秒</small></td><td>降低音量<br><small>3.834 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P14 · 近音<br><audio controls preload="none" src="audio/P14_near_sound.wav"></audio></td><td>幫我調低音量。</td><td>幫我調低銀兩。</td><td>帮我调低音量<br><small>2.389 秒</small></td><td>降低音量<br><small>3.825 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class="failed"><td>P15 · 正確說法<br><audio controls preload="none" src="audio/P15_clean.wav"></audio></td><td>幫我開啟靜音。</td><td>幫我開啟靜音。</td><td>幫我開啟靜音<br><small>2.359 秒</small></td><td>請把音量調低<br><small>3.828 秒</small></td><td>Qwen 改錯<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P15 · 近音<br><audio controls preload="none" src="audio/P15_near_sound.wav"></audio></td><td>幫我開啟靜音。</td><td>幫我開啟近音。</td><td>幫我開啟靜音<br><small>2.370 秒</small></td><td>請把音量調低<br><small>3.904 秒</small></td><td>Qwen 改錯<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P16 · 正確說法<br><audio controls preload="none" src="audio/P16_clean.wav"></audio></td><td>幫我取消靜音。</td><td>幫我取消靜音。</td><td>幫我取消靜音<br><small>2.366 秒</small></td><td>取消靜音<br><small>3.544 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P16 · 近音<br><audio controls preload="none" src="audio/P16_near_sound.wav"></audio></td><td>幫我取消靜音。</td><td>幫我取消近音。</td><td>幫我取消靜音<br><small>2.391 秒</small></td><td>取消靜音<br><small>3.860 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P17 · 正確說法<br><audio controls preload="none" src="audio/P17_clean.wav"></audio></td><td>幫我打開冷氣。</td><td>幫我打開冷氣。</td><td>幫我打開冷氣<br><small>2.359 秒</small></td><td>打開冷氣<br><small>3.275 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P17 · 近音<br><audio controls preload="none" src="audio/P17_near_sound.wav"></audio></td><td>幫我打開冷氣。</td><td>幫我打開冷記。</td><td>幫我打開冷氣<br><small>2.310 秒</small></td><td>打開冷氣<br><small>3.276 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P18 · 正確說法<br><audio controls preload="none" src="audio/P18_clean.wav"></audio></td><td>幫我關閉冷氣。</td><td>幫我關閉冷氣。</td><td>幫我關閉冷氣<br><small>2.350 秒</small></td><td>關閉冷氣<br><small>3.276 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class=""><td>P18 · 近音<br><audio controls preload="none" src="audio/P18_near_sound.wav"></audio></td><td>幫我關閉冷氣。</td><td>幫我關閉冷記。</td><td>幫我關閉冷氣<br><small>2.383 秒</small></td><td>關閉冷氣<br><small>3.274 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P19 · 正確說法<br><audio controls preload="none" src="audio/P19_clean.wav"></audio></td><td>幫我調高風量。</td><td>幫我調高風量。</td><td>按我调高风量<br><small>2.389 秒</small></td><td>提高風量<br><small>3.342 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P19 · 近音<br><audio controls preload="none" src="audio/P19_near_sound.wav"></audio></td><td>幫我調高風量。</td><td>幫我調高分量。</td><td>幫我調高份量<br><small>2.362 秒</small></td><td>提高音量<br><small>3.243 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="clean" data-saved="0" class=""><td>P20 · 正確說法<br><audio controls preload="none" src="audio/P20_clean.wav"></audio></td><td>幫我調低風量。</td><td>幫我調低風量。</td><td>帮我调低风量<br><small>2.397 秒</small></td><td>降低风量<br><small>3.310 秒</small></td><td>Whisper 已符合；Qwen 保持<br>技能：正確<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+<tr data-group="near_sound" data-saved="0" class="failed"><td>P20 · 近音<br><audio controls preload="none" src="audio/P20_near_sound.wav"></audio></td><td>幫我調低風量。</td><td>幫我調低分量。</td><td>幫我調低分量<br><small>2.350 秒</small></td><td>降低音量<br><small>3.274 秒</small></td><td>正規化後仍未匹配<br>技能：不符<details><summary>工具與證據</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ],
+  &quot;evidence_rejected&quot;: []
+}</pre></details></td></tr>
+</tbody></table><script>function filter(){let q=document.querySelector("#q").value.toLowerCase(),k=document.querySelector("#kind").value;document.querySelectorAll("tbody tr").forEach(r=>r.hidden=!r.textContent.toLowerCase().includes(q)||(k!=="all"&&(k==="saved"?r.dataset.saved!=="1":r.dataset.group!==k)))}document.querySelector("#q").addEventListener("input",filter);document.querySelector("#kind").addEventListener("change",filter);document.querySelectorAll("audio").forEach(a=>a.addEventListener("play",()=>document.querySelectorAll("audio").forEach(b=>{if(a!==b)b.pause()})));filter()</script></html>

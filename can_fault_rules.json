@@ -1,0 +1,35 @@
+{
+  "channel": "can0",
+  "interface": "socketcan",
+  "rules": [
+    {
+      "name": "EXAMPLE_REPLACE_WITH_REAL_SIGNAL",
+      "enabled": false,
+      "arbitration_id": "0x321",
+      "is_extended_id": false,
+      "signal": {
+        "start_byte": 0,
+        "length": 2,
+        "byte_order": "big",
+        "signed": false,
+        "scale": 0.1,
+        "offset": 0.0
+      },
+      "condition": {
+        "operator": ">",
+        "threshold": 80.0
+      },
+      "clear_condition": {
+        "operator": "<=",
+        "threshold": 75.0
+      },
+      "duration_seconds": 3.0,
+      "clear_duration_seconds": 3.0,
+      "component": "REPLACE_COMPONENT",
+      "fault_code": "REPLACE_FAULT_CODE",
+      "severity": "critical",
+      "unit": "REPLACE_UNIT",
+      "summary": "範例規則，請換成車輛真實 CAN 定義"
+    }
+  ]
+}

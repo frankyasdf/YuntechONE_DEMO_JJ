@@ -1,0 +1,194 @@
+[
+  {
+    "repeat": 1,
+    "method": "two_stage",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64",
+      "--answer-max-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1466.2,
+      "Projector": 27.9,
+      "GGUF model load": 2069.0,
+      "GGUF speech prefill": 459.6,
+      "GGUF transcript decode": 312.7,
+      "Qwen text LLM": 2853.8,
+      "Warm transcript total": 2266.4,
+      "Warm full pipeline total": 5120.2,
+      "One-shot total": 11145.0
+    },
+    "warm_ms": 5120.2,
+    "answer": "您好！如果您是指**車內溫度過高**，請立即採取以下措施：\n\n1. **開啟空調**：將溫度設定調低（建議 24°C 左右），並開啟**冷風模式**。\n2. **使用除霧功能**：如果玻璃上有霧氣，請",
+    "transcript": "溫度過高怎麼辦？",
+    "answer_tokens": 64,
+    "transcript_tokens": 5
+  },
+  {
+    "repeat": 1,
+    "method": "direct",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL_direct_answer.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1430.5,
+      "Projector": 27.1,
+      "GGUF model load": 2102.0,
+      "Text prefix decode": 280.9,
+      "GGUF speech prefill": 180.4,
+      "Text suffix decode": 35.6,
+      "Answer generation": 2382.0,
+      "Warm single-pass total": 4336.5,
+      "One-shot total": 10286.0
+    },
+    "warm_ms": 4336.5,
+    "answer": "您好！您提到「溫度過高怎麼辦」，但您沒有提供具體的溫度數值或相關情境（例如：是車內溫度過高、設備溫度過高，還是其他情況？）。\n\n請告訴我更多細節，例如：\n- 您指的是車內溫度過高嗎？",
+    "transcript": null,
+    "answer_tokens": 64,
+    "transcript_tokens": 0
+  },
+  {
+    "repeat": 2,
+    "method": "direct",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL_direct_answer.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1351.1,
+      "Projector": 22.4,
+      "GGUF model load": 1894.0,
+      "Text prefix decode": 303.2,
+      "GGUF speech prefill": 172.2,
+      "Text suffix decode": 35.9,
+      "Answer generation": 2609.3,
+      "Warm single-pass total": 4494.0,
+      "One-shot total": 12485.0
+    },
+    "warm_ms": 4494.0,
+    "answer": "您好！您提到「溫度過高怎麼辦」，但您沒有提供具體的溫度數值或相關情境（例如：是車內溫度過高、設備溫度過高，還是其他情況？）。\n\n請告訴我更多細節，例如：\n- 您指的是車內溫度過高嗎？",
+    "transcript": null,
+    "answer_tokens": 64,
+    "transcript_tokens": 0
+  },
+  {
+    "repeat": 2,
+    "method": "two_stage",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64",
+      "--answer-max-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1338.3,
+      "Projector": 20.2,
+      "GGUF model load": 1935.0,
+      "GGUF speech prefill": 449.9,
+      "GGUF transcript decode": 323.1,
+      "Qwen text LLM": 2669.1,
+      "Warm transcript total": 2131.5,
+      "Warm full pipeline total": 4800.6,
+      "One-shot total": 9927.0
+    },
+    "warm_ms": 4800.6,
+    "answer": "您好！如果您是指**車內溫度過高**，請立即採取以下措施：\n\n1. **開啟空調**：將溫度設定調低（建議 24°C 左右），並開啟**冷風模式**。\n2. **使用除霧功能**：如果玻璃上有霧氣，請",
+    "transcript": "溫度過高怎麼辦？",
+    "answer_tokens": 64,
+    "transcript_tokens": 5
+  },
+  {
+    "repeat": 3,
+    "method": "two_stage",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64",
+      "--answer-max-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1389.2,
+      "Projector": 27.7,
+      "GGUF model load": 1983.0,
+      "GGUF speech prefill": 434.4,
+      "GGUF transcript decode": 317.2,
+      "Qwen text LLM": 2659.1,
+      "Warm transcript total": 2168.5,
+      "Warm full pipeline total": 4827.5,
+      "One-shot total": 10076.0
+    },
+    "warm_ms": 4827.5,
+    "answer": "您好！如果您是指**車內溫度過高**，請立即採取以下措施：\n\n1. **開啟空調**：將溫度設定調低（建議 24°C 左右），並開啟**冷風模式**。\n2. **使用除霧功能**：如果玻璃上有霧氣，請",
+    "transcript": "溫度過高怎麼辦？",
+    "answer_tokens": 64,
+    "transcript_tokens": 5
+  },
+  {
+    "repeat": 3,
+    "method": "direct",
+    "command": [
+      "/home/nvidia/miniconda3/envs/LLM/bin/python",
+      "/home/nvidia/YuntechONE_DEMO_JJ/test_WTL_direct_answer.py",
+      "--audio",
+      "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+      "--system-prompt",
+      "You are a helpful in-car voice assistant. The user's spoken request follows. Answer it directly.",
+      "--max-new-tokens",
+      "64"
+    ],
+    "timings_ms": {
+      "Audio duration": 3584.0,
+      "Whisper Encoder + feature": 1321.0,
+      "Projector": 22.1,
+      "GGUF model load": 1936.0,
+      "Text prefix decode": 290.2,
+      "GGUF speech prefill": 211.9,
+      "Text suffix decode": 36.7,
+      "Answer generation": 712.1,
+      "Warm single-pass total": 2594.0,
+      "One-shot total": 7615.0
+    },
+    "warm_ms": 2594.0,
+    "answer": "您好！請問您想詢問什麼呢？我隨時為您提供協助。",
+    "transcript": null,
+    "answer_tokens": 15,
+    "transcript_tokens": 0
+  }
+]

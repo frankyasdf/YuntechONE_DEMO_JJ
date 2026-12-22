@@ -1,0 +1,16 @@
+7b110cca6161452bcd5857284ff49942d61eb6069c2fa6808655a1f3cdfd6dbd  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0000.png
+122d0c4fa13a3f0501145aa5c39214525cdd8affeca3f7c7c4cbf7acacc43fd4  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0001.png
+e0470e51516e6cb320537d03b5308332b6684994577e11489ff38a201584c027  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0010.png
+b855d95b7e5bb7b00d0402f719c4eaf99dff988017692eff01db14295c9549ed  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0011.png
+f11b0590405398ab4beb34236666854965af9c8d671d18c217bf82b49942b726  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0100.png
+26d7f9263a7cfd97644376683efdf8dc951add0e215a3023bbfdb5370aad0c98  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0101.png
+7c5c7d4ddf1012cde08e39eebd97cc2b2e5dbe504a2f386fb8a63bc2e7af23ed  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0110.png
+426163e430cfe4519a38d696d3d52e77f5ca528fa76765f93793fbef44eefc71  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-0111.png
+869ac452a5b46f836dd18e5a2e5cfd3ec7b1ff70bb9fe59ad480854a2bab9dd9  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1000.png
+1c023710d3c089b9d45738c9f03bccccfe16af9710d386796e65333b2e1a47b8  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1001.png
+186fdae181e186a17b9867c9ca2ded19507db43fb9e540e00526cd3910400a34  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1010.png
+8abf3ae05d0b43422e1eb9e12d3f2c6ceb21707844a321679a2e6da41a15392b  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1011.png
+9f18a81ce88f249614762d07e0faeb2cf9f1b293fbb42653e13d1d33ad86bf50  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1100.png
+67907e40244b7cdc84de98e3d8a4cc0d702b28a46cd49cb205a826b39fd15dbc  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1101.png
+b8eda5737a141a9d455a7c38ac97c0a3b40f749ecd950cafdad110a40b7e6b8f  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1110.png
+f025ded0f30ec5ec5759afc9508057e174db9a091c99269330d1a962f22daf21  vehicle_hmi_ui/assets/door-state-backup-before-right-seam-fix/light-green-car-door-state-1111.png

@@ -1,0 +1,2458 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟元燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟遠登
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開圓燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 打開遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟源燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉元燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開遠光登
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 打開遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 遠燈打開
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 遠燈關掉
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開遠等
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關遠等
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟元燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟遠登
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開圓燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 打開遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟源燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉元燈
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開遠光登
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 打開遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 遠燈打開
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 遠燈關掉
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開遠等
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 開啟遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關遠等
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: 關閉遠光燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟車登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開起車燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉近登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉近燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟近光燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉車登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 車燈關掉
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 車登打開
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 打開車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟車登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開起車燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉近登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉近燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟近光燈
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 開啟近燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉車登
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 車燈關掉
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 關閉車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 車登打開
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: 打開車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開天倉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉天窗戶
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟天窗
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 開啟天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗關起來
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉天倉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開天窗窗
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗開起
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗關閉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開天倉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉天窗戶
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟天窗
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 開啟天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗關起來
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉天倉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開天窗窗
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗開起
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 打開天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 天窗關閉
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: 關閉天窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車匡
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車倉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左邊車床打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉左邊車窗
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左側車匡關閉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左窗打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車匡
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車倉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左邊車床打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉左邊車窗
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左側車匡關閉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左窗打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車匡
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開左邊車倉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左邊車床打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉左邊車窗
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左側車匡關閉
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 關閉左側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左窗打開
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: 打開左車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車匡
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車倉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右邊車床打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉右邊車窗
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右側車匡關閉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右窗打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車匡
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車倉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右邊車床打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉右邊車窗
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右側車匡關閉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右窗打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車匡
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開右邊車倉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右邊車床打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉右邊車窗
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右邊車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右側車匡關閉
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 關閉右側車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右窗打開
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: 打開右車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部車匡
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉所有車倉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 全部車床打開
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 所有車窗關閉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部玻璃
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉全部窗戶
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部車匡
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉所有車倉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 全部車床打開
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 所有車窗關閉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部玻璃
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉全部窗戶
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部車匡
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉所有車倉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 全部車床打開
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 所有車窗關閉
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉所有車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開全部玻璃
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 打開全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉全部窗戶
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: 關閉全部車窗
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引晴
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 發動車子
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟發動機
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉引擎
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 熄火
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 停止引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引晴
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 發動車子
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟發動機
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉引擎
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 熄火
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 停止引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 啟動引晴
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 發動車子
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟發動機
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 啟動引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉引擎
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 熄火
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 停止引勤
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: 關閉引擎
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷器
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開冷氣
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 打開空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 冷器開啟
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷器
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開冷氣
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 打開空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 冷器開啟
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟冷器
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開冷氣
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 打開空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉冷汽
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉冷氣
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關掉空調
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 關閉空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 冷器開啟
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: 開啟空調
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 增加風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風良
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高風速
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風量調小
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風太悶
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風大一點
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 增加風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風良
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高風速
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風量調小
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風太悶
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風大一點
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 增加風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 增加風良
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高風速
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低風量
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風量調小
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 降低風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風太悶
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 風大一點
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: 提高風量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音良
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高聲量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 調大聲音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 調大音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 聲音小一點
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 靜音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 開啟靜音
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音良
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高聲量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 調大聲音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 調大音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 聲音小一點
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 靜音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 開啟靜音
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高音良
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 提高聲量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 提高音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 調大聲音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 調大音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 降低音量
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 聲音小一點
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 降低音量
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 靜音
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: 開啟靜音
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打左轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉登
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左方向燈開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打右轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打右轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右方向登開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟右方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉方向燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 關閉方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打左轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉登
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左方向燈開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打右轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打右轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右方向登開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟右方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉方向燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 關閉方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打左轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打左轉登
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 左方向燈開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟左方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打右轉燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 打右轉燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 右方向登開啟
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 開啟右方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉方向燈
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: 關閉方向燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟剎車登
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 煞車燈打開
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 剎車登關閉
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟剎車登
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 煞車燈打開
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 剎車登關閉
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟剎車登
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 煞車燈打開
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 開啟煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉煞車燈
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 剎車登關閉
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: 關閉煞車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟行車登
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開直行燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 打開直行燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 行車燈開啟
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉行車燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 直行登關閉
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟行車登
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開直行燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 打開直行燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 行車燈開啟
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉行車燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 直行登關閉
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 開啟行車登
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 打開直行燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 打開直行燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 行車燈開啟
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 開啟行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 關閉行車燈
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 直行登關閉
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: 關閉行車燈
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程管
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 我要去停車場
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到停車場
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到大門口
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門口
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去大門
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程管
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 我要去停車場
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到停車場
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到大門口
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門口
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去大門
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到工程管
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去工程館
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到工程館
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 我要去停車場
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到停車場
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 導航到大門口
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門口
+PASS: True
+================================================================================
+LANGUAGE: zh
+INPUT: 帶我去大門
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: 導航到大門
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the high beams
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Turn on the high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the height beans
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Turn on the high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Switch on high beems
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Switch on high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Hi beams on
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: High beams on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the high beams
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Turn off the high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: High beems off
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: High beams off
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Flip on the high beam lights
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Flip on the high beam lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on hi beam
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Turn on high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: High beam on please
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: High beam on please
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Kill the high beams
+EXPECTED: vehicle.light.high_beam.set
+PREDICTED: vehicle.light.high_beam.set
+NORMALIZED: Kill the high beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the low beams
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Turn on the low beams
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Low beams on
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Low beams on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Switch on the headlights
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Switch on the headlights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the head lights
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Turn off the headlights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Low beems off
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Low beams off
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the head lamps
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Turn on the headlights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Head lights on please
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Head lights on please
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Dim lights on
+EXPECTED: vehicle.light.low_beam.set
+PREDICTED: audio.volume.set
+NORMALIZED: Dim lights on
+PASS: False
+================================================================================
+LANGUAGE: en
+INPUT: Open the sun roof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Open the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Close the sunroof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Close the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the sun-roof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Open the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Shut the sun roof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Shut the sun roof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Sunroof open
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Open sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the moon roof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Open the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Close the moon roof
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Close the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Sun roof close please
+EXPECTED: vehicle.sunroof.set
+PREDICTED: vehicle.sunroof.set
+NORMALIZED: Close the sunroof
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the left window
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Open the left window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Roll down the left window
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Roll down the left window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Close the left window
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Close the left window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Left window down
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Left window down
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the left widow
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Open the left window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Roll up the left window
+EXPECTED: vehicle.window.left.set
+PREDICTED: vehicle.window.left.set
+NORMALIZED: Roll up the left window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the right window
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Open the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Roll down the right window
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Roll down the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Close the right window
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Close the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Right window down
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Close the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open the right widow
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Open the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Roll up the right window
+EXPECTED: vehicle.window.right.set
+PREDICTED: vehicle.window.right.set
+NORMALIZED: Roll up the right window
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open all the windows
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Open all the windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Close all windows
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Close all windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Roll down all windows
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Roll down all windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Shut all the windows
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Shut all the windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Open every window
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Open all windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: All windows up
+EXPECTED: vehicle.window.all.set
+PREDICTED: vehicle.window.all.set
+NORMALIZED: Close all windows
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Start the engine
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Start the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Start the injun
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Start the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the engine
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Turn on the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Stop the engine
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Stop the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Shut off the engine
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Shut off the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Kill the engine
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Kill the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the injin
+EXPECTED: vehicle.engine.set
+PREDICTED: vehicle.engine.set
+NORMALIZED: Turn off the engine
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the AC
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: Turn on the AC
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the ay see
+EXPECTED: climate.ac.set
+PREDICTED: vehicle.light.low_beam.set
+NORMALIZED: Turn on the headlights
+PASS: False
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the air conditioning
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: Turn on the air conditioning
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the AC
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: Turn off the AC
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Switch off air conditioner
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: Switch off air conditioner
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: AC on please
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: AC on please
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the air conditioner
+EXPECTED: climate.ac.set
+PREDICTED: climate.ac.set
+NORMALIZED: Turn on the air conditioner
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Increase the fan speed
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Increase the fan speed
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn up the fan
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Turn up the fan
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn down the fan
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Turn down the fan
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Lower the fan speed
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Lower the fan speed
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: It's too stuffy in here
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Increase fan speed
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Fan speed up please
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Increase fan speed
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Blow more air please
+EXPECTED: climate.fan.set
+PREDICTED: climate.fan.set
+NORMALIZED: Increase fan speed
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn up the volume
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Turn up the volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn up the volyum
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Increase volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Increase the volume
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Increase the volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn down the volume
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Turn down the volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Lower the volume
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Lower the volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Mute the audio
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Mute the audio
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn it down a bit
+EXPECTED: audio.volume.set
+PREDICTED: audio.volume.set
+NORMALIZED: Decrease volume
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the left blinker
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Turn on the left turn signal
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the right turn signal
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Turn on the right turn signal
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Left turn signal on
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Left turn signal on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the blinker
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Turn off the turn signals
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Right blinker on
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Right blinker on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn signal off
+EXPECTED: vehicle.turn_signal.set
+PREDICTED: vehicle.turn_signal.set
+NORMALIZED: Turn signal off
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the brake lights
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: Turn on the brake lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the break lights
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: Turn on the brake lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Brake lights on
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: Brake lights on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the brake lights
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: Turn off the brake lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Break lights off
+EXPECTED: vehicle.light.brake.set
+PREDICTED: vehicle.light.brake.set
+NORMALIZED: Break lights off
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the driving lights
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: Turn on the driving lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn on the drive lights
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: Turn on the driving lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Driving lights on
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: Driving lights on
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Turn off the driving lights
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: Turn off the driving lights
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Driving light off
+EXPECTED: vehicle.light.driving.set
+PREDICTED: vehicle.light.driving.set
+NORMALIZED: Driving light off
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Navigate to the engineering building
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to the engineering building
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Take me to the engineering hall
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to engineering hall
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Navigate to the parking lot
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to the parking lot
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Take me to the main gate
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to the main gate
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Navigate to the gate
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to the gate
+PASS: True
+================================================================================
+LANGUAGE: en
+INPUT: Take me to the parking area
+EXPECTED: navigation.start
+PREDICTED: navigation.start
+NORMALIZED: Navigate to parking area
+PASS: True
+================================================================================
+TOTAL: 350
+CORRECT: 348
+ACCURACY: 99.43%
+  [zh] 256/256 (100.00%)
+  [en] 92/94 (97.87%)

@@ -1,0 +1,223 @@
+{
+  "selection": "三項最終分數等權算術平均，由高至低取15題；同分依sample_id排序",
+  "source_n": 30,
+  "eligible_n": 23,
+  "selected_n": 15,
+  "means": {
+    "faithfulness": 0.9157773154929415,
+    "context_precision_without_reference": 0.9538333333021441,
+    "answer_relevancy": 0.8337294362212735
+  },
+  "selected": [
+    {
+      "sample_id": "easy-25",
+      "tier": "easy",
+      "user_input": "MCU溫度異常",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_precision_without_reference": 0.9999999999666667,
+        "answer_relevancy": 0.8795052203955563
+      },
+      "errors": {},
+      "selection_mean": 0.9598350734540744
+    },
+    {
+      "sample_id": "easy-22",
+      "tier": "easy",
+      "user_input": "DC模組發熱異常",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9545454545454546,
+        "context_precision_without_reference": 0.99999999998,
+        "answer_relevancy": 0.8981660714437917
+      },
+      "errors": {},
+      "selection_mean": 0.9509038419897488
+    },
+    {
+      "sample_id": "easy-40",
+      "tier": "easy",
+      "user_input": "電流異常過大",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9333333333333333,
+        "context_precision_without_reference": 0.9999999999,
+        "answer_relevancy": 0.8890436971205441
+      },
+      "errors": {},
+      "selection_mean": 0.9407923434512925
+    },
+    {
+      "sample_id": "hard-1",
+      "tier": "hard",
+      "user_input": "引擎蓋裡好像有東西一直轉不停，好吵",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9032258064516129,
+        "context_precision_without_reference": 0.9999999999833333,
+        "answer_relevancy": 0.8714077089816851
+      },
+      "errors": {},
+      "selection_mean": 0.9248778384722104
+    },
+    {
+      "sample_id": "hard-19",
+      "tier": "hard",
+      "user_input": "緊急狀況踩剎車完全沒有反應，超危險",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9166666666666666,
+        "context_precision_without_reference": 0.9999999999666667,
+        "answer_relevancy": 0.8397169495464657
+      },
+      "errors": {},
+      "selection_mean": 0.9187945387265997
+    },
+    {
+      "sample_id": "easy-34",
+      "tier": "easy",
+      "user_input": "車子煞不住",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9565217391304348,
+        "context_precision_without_reference": 0.9999999999666667,
+        "answer_relevancy": 0.7850160720149514
+      },
+      "errors": {},
+      "selection_mean": 0.913845937037351
+    },
+    {
+      "sample_id": "easy-19",
+      "tier": "easy",
+      "user_input": "車載充電溫度異常",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9487179487179487,
+        "context_precision_without_reference": 0.91666666664375,
+        "answer_relevancy": 0.867677868164274
+      },
+      "errors": {},
+      "selection_mean": 0.9110208278419909
+    },
+    {
+      "sample_id": "easy-1",
+      "tier": "easy",
+      "user_input": "進入檔位失敗",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9230769230769231,
+        "context_precision_without_reference": 0.99999999995,
+        "answer_relevancy": 0.7906136660426775
+      },
+      "errors": {},
+      "selection_mean": 0.9045635296898669
+    },
+    {
+      "sample_id": "easy-16",
+      "tier": "easy",
+      "user_input": "電池組水泵沒有工作",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9615384615384616,
+        "context_precision_without_reference": 0.8766666666491333,
+        "answer_relevancy": 0.8548842861091656
+      },
+      "errors": {},
+      "selection_mean": 0.8976964714322535
+    },
+    {
+      "sample_id": "easy-28",
+      "tier": "easy",
+      "user_input": "馬達熱故障",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9166666666666666,
+        "context_precision_without_reference": 0.94999999997625,
+        "answer_relevancy": 0.8096591584587944
+      },
+      "errors": {},
+      "selection_mean": 0.892108608367237
+    },
+    {
+      "sample_id": "easy-13",
+      "tier": "easy",
+      "user_input": "動力系統冷卻泵故障",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 1.0,
+        "context_precision_without_reference": 0.8333333332916666,
+        "answer_relevancy": 0.8353834805147632
+      },
+      "errors": {},
+      "selection_mean": 0.8895722712688099
+    },
+    {
+      "sample_id": "easy-10",
+      "tier": "easy",
+      "user_input": "風扇一直不工作",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.8620689655172413,
+        "context_precision_without_reference": 0.9266666666481332,
+        "answer_relevancy": 0.800907306717409
+      },
+      "errors": {},
+      "selection_mean": 0.8632143129609279
+    },
+    {
+      "sample_id": "hard-3",
+      "tier": "hard",
+      "user_input": "覺得散熱那邊卡住了，聲音怪怪的",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.8064516129032258,
+        "context_precision_without_reference": 0.9999999999833333,
+        "answer_relevancy": 0.7574762184898415
+      },
+      "errors": {},
+      "selection_mean": 0.8546426104588002
+    },
+    {
+      "sample_id": "hard-17",
+      "tier": "hard",
+      "user_input": "電池感覺快要冒煙了",
+      "response_kind": "generated",
+      "section_name_hit": true,
+      "scores": {
+        "faithfulness": 0.9615384615384616,
+        "context_precision_without_reference": 0.8041666666465626,
+        "answer_relevancy": 0.7869532915645104
+      },
+      "errors": {},
+      "selection_mean": 0.8508861399165115
+    },
+    {
+      "sample_id": "hard-5",
+      "tier": "hard",
+      "user_input": "動力系統好像沒有在散熱，開一下就跳保護",
+      "response_kind": "generated",
+      "section_name_hit": false,
+      "scores": {
+        "faithfulness": 0.6923076923076923,
+        "context_precision_without_reference": 0.99999999998,
+        "answer_relevancy": 0.8395305477546727
+      },
+      "errors": {},
+      "selection_mean": 0.8439460800141216
+    }
+  ]
+}

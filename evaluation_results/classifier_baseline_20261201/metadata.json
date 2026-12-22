@@ -1,0 +1,9 @@
+{
+ "started": "2026-12-01T15:00:25+0800",
+ "model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+ "n_ctx": 4096,
+ "n_cases": 260,
+ "note": "production uses n_ctx=8192; ctx size does not change outputs at temp 0",
+ "load_and_prefix_warm_seconds": 13.18,
+ "finished": "2026-12-01T15:10:53+0800"
+}

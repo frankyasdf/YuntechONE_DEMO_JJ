@@ -1,0 +1,806 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+Compact Qwen 車載 Tool Calling。
+
+車控時 Qwen 輸出工具、完整參數與 Whisper 原文證據：
+{"k":"control","t":[{"i":工具ID,"a":{參數},"e":"原文片段"}]}
+
+一般聊天才輸出：
+{"r":"簡短回覆","t":[]}
+
+正式 Skill 名稱由 Python 依工具 ID 還原；分支一致性與原文證據通過後，
+再交給 SkillRouter 驗證。
+"""
+
+from __future__ import annotations
+
+import json
+import os
+import re
+import sys
+from pathlib import Path
+from typing import Any
+
+os.environ.setdefault("HF_HUB_OFFLINE", "1")
+os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
+os.environ.setdefault("HF_DATASETS_OFFLINE", "1")
+os.environ.setdefault("HF_HUB_DISABLE_TELEMETRY", "1")
+os.environ.setdefault("TOKENIZERS_PARALLELISM", "false")
+os.environ.setdefault("DO_NOT_TRACK", "1")
+
+from skill_registry import classifier_catalog
+
+DEFAULT_LLM_PROJECT = Path(
+    os.getenv(
+        "UNLIMITED_OCR_HOME",
+        "/home/nvidia/Unlimited-OCR",
+    )
+).expanduser().resolve()
+
+if str(DEFAULT_LLM_PROJECT) not in sys.path:
+    sys.path.insert(0, str(DEFAULT_LLM_PROJECT))
+
+try:
+    from local_llm import (
+        GenerationSettings,
+        LocalQwenLLM,
+        resolve_model_path,
+    )
+except ImportError as exc:
+    raise ImportError(
+        "無法匯入 /home/nvidia/Unlimited-OCR/local_llm.py"
+    ) from exc
+
+
+SYSTEM_PROMPT = """你是中英車載語音路由器。q 是 Whisper 原文，常有同音、近音、拼字及語言辨識錯誤。x 是完整車控工具集，每項格式為 [id,功能,允許參數,中英文例句,規則]。維修手冊內容不在這個 prompt，後續會從目前 PDF 動態檢索。比較 q 與全部車控功能後，只輸出一個短 JSON。
+
+三種輸出：
+車控：{"k":"control","n":"修正後完整句子","t":[{"i":工具id,"a":完整參數,"e":"q中包含動作和目標的原文片段"}]}
+故障：{"k":"repair","n":"保留元件與故障現象的整理文字","e":"q中的故障原文片段","t":[]}
+其他：{"k":"other","n":"保留原意的整理文字","r":"","t":[]}
+
+必須依此順序判定：
+1. q 有命令動作或可逆舒適需求，而且目標的語意或發音最接近 x 某工具：選 control。即使目標被 Whisper 拼錯、例句沒有該錯字，也必須依最接近功能修正並執行；不得因拼字不標準改選 other。
+2. q 描述故障、異常、失效、過熱、量測或查修：選 repair。n 只能整理 q 原有的元件與現象，不得改成另一個元件；後續會依 n 從目前 PDF 動態檢索。
+3. 以上皆無才選 other。other 用於一般聊天、談論、引用、過去式、假設、否定、詢問功能或不相干內容。
+
+其他規則：
+- control 必須從 x 選 id，依 q 語序最多 8 個；每個 a 必須包含該工具需要的完整合法參數，不得留空、複製 enum 或自創值。
+- e 必須逐字取自 q，且包含該項控制的動作與目標；不得填範例文字、修正後文字或 q 中不存在的字。複合命令若共用一個動詞，可讓每個工具的 e 都引用完整 q。
+- 若 q 是祈使句，例如 open/close/turn on/打開/關閉/調高/調低，應優先視為控制動作並用發音最接近的工具目標修正。
+- 未指定左或右的車窗開關依 x 規則選全部車窗；未指定燈種的「車燈/headlights」依 x 規則選近燈。
+- 偏冷只升溫，偏熱只降溫；明確要求風量才調風量。
+- 詢問故障、警示、元件異常、量測、接頭、保險絲或查修步驟時選 repair；e 必須逐字取自 q。
+- 沒有控制動作、舒適需求或故障語意時才可選 other，不得把已理解的命令或故障用解釋文字放進 other。
+- n 只放一句修正結果，不解釋分類理由；other 的 r 固定為空字串，由後續對話生成；不得輸出「正規化句子」「修正後完整句子」等欄位說明文字。
+- l=zh 時 n 必須使用繁體中文；l=en 時必須使用英文，不得自行翻譯成另一語言。
+- 不輸出 Markdown、CAN、程式碼或未定義欄位。"""
+
+
+# 維修候選直接隨每次請求送入模型，讓小模型執行封閉集合選擇，而不是
+# 只從 system prompt 的自然語言段落回想手冊章節名稱。
+FAULT_CATALOG: tuple[tuple[str, str], ...] = (
+    ("cooling_fan", "冷卻風扇故障"),
+    ("power_control_pump", "動力控制系統電動水泵無作用"),
+    ("battery_pump", "鋰離子電池組電動水泵無作用"),
+    ("obc_overheat", "OBC溫度過高"),
+    ("dc_converter_overheat", "DC轉換器溫度過高"),
+    ("mcu_overheat", "MCU溫度過高"),
+    ("drive_motor_overheat", "驅動馬達溫度過高"),
+    ("battery_overheat", "電池組溫度過高"),
+    ("brake_control", "煞車控制故障"),
+    ("gear_selection", "入檔異常"),
+    ("overcurrent", "電流過大"),
+    ("drive_motor", "驅動馬達故障"),
+)
+FAULT_ID_TO_NAME = dict(FAULT_CATALOG)
+FAULT_NAME_TO_ID = {
+    re.sub(r"[^\w\u3400-\u9fff]+", "", name, flags=re.UNICODE).casefold(): fault_id
+    for fault_id, name in FAULT_CATALOG
+}
+
+
+REPAIR_SIGNAL_PATTERN = re.compile(
+    r"異常|故障|失效|過熱|過高|過大|無作用|不作動|沒作用|沒有作用|"
+    r"無法|警示|告警|查修|維修|怎麼查|如何檢查|量測|測量|"
+    r"\bfault\b|\berror\b|\babnormal\b|overheat|failure|failed|"
+    r"malfunction|not\s+working|warning|diagnos|troubleshoot|measure",
+    flags=re.IGNORECASE,
+)
+
+
+GENERAL_CHAT_SYSTEM_PROMPTS = {
+    "zh": (
+        "你是車內語音助理，回答只能使用自然的繁體中文。"
+        "直接回答或完成使用者的要求，不要只說你可以幫忙，也不要重述問題。"
+        "故事、笑話、解釋都要直接給出實際內容。內容適合語音朗讀，不使用 Markdown。"
+        "一般回答控制在一到四句；使用者要求故事時可稍長，但保持精簡、有完整結尾。"
+    ),
+    "en": (
+        "You are an in-car voice assistant. Answer only in natural English. "
+        "Answer directly and complete the request; do not merely say that you can help or repeat it. "
+        "If asked for a story, joke, or explanation, provide the actual content. "
+        "Use speech-friendly plain text without Markdown. Keep ordinary answers to one to four sentences; "
+        "a requested story may be slightly longer but must remain concise and have an ending."
+    ),
+}
+
+
+def _canonical_fault_id(value: Any) -> str | None:
+    compact = re.sub(
+        r"[^\w\u3400-\u9fff]+",
+        "",
+        str(value or ""),
+        flags=re.UNICODE,
+    ).casefold()
+    return FAULT_NAME_TO_ID.get(compact)
+
+
+def _has_repair_signal(value: Any) -> bool:
+    return bool(REPAIR_SIGNAL_PATTERN.search(str(value or "")))
+
+
+def _deterministic_turn_signal_side(value: Any) -> str | None:
+    """Canonicalize an explicit turn-signal command before Router validation."""
+    text = str(value or "").strip().casefold()
+    has_target = bool(
+        re.search(r"方向燈|轉向燈|轉燈|turn\s+signals?|indicators?", text)
+    )
+    if not has_target:
+        return None
+
+    if re.search(
+        r"關閉|關掉|關上|停止|取消|熄掉|turn\s+off|switch\s+off|"
+        r"disable|stop|cancel",
+        text,
+    ):
+        return "off"
+
+    has_action = bool(
+        re.search(r"打開|開啟|啟動|打|turn\s+on|switch\s+on|activate|enable", text)
+    )
+    if not has_action:
+        return None
+    is_left = bool(re.search(r"左|\bleft\b", text))
+    is_right = bool(re.search(r"右|\bright\b", text))
+    if is_left == is_right:
+        return None
+    return "left" if is_left else "right"
+
+
+def _deterministic_driving_or_brake_light(
+    value: Any,
+) -> tuple[str, bool] | None:
+    """Guarantee explicit driving/brake-light voice commands reach the Router."""
+    text = str(value or "").strip().casefold()
+    if re.search(r"煞車燈|剎車燈|brake\s+lights?", text):
+        skill = "vehicle.light.brake.set"
+    elif re.search(
+        r"行車燈|直行燈|執行燈|driving\s+lights?|straight\s+lights?",
+        text,
+    ):
+        skill = "vehicle.light.driving.set"
+    else:
+        return None
+
+    if re.search(
+        r"關閉|關掉|關上|停止|取消|熄掉|turn\s+off|switch\s+off|"
+        r"disable|stop|cancel",
+        text,
+    ):
+        return skill, False
+    if re.search(
+        r"打開|開啟|啟動|turn\s+on|switch\s+on|activate|enable",
+        text,
+    ):
+        return skill, True
+    return None
+
+
+SHORT_DESC: dict[str, str] = {
+    "vehicle.engine.set": "引擎啟停 engine start stop",
+    "vehicle.battery.read": "查詢電量 battery level",
+    "vehicle.light.flash.set": "遠燈快速閃爍五次 flash high beams five times",
+    "vehicle.light.high_beam.set": "遠光燈 high beam",
+    "vehicle.light.low_beam.set": "近光燈 low beam",
+    "vehicle.sunroof.set": "天窗 sunroof sun roof sound roof soundloof",
+    "vehicle.window.left.set": "左車窗 left window",
+    "vehicle.window.right.set": "右車窗 right window",
+    "vehicle.window.all.set": "全部車窗 all windows",
+    "audio.volume.set": "音量 volume",
+    "climate.ac.set": "空調溫度 cabin temperature",
+    "climate.fan.set": "風量 fan speed",
+    "navigation.start": "校園導航 campus navigation",
+    "voiceprint.register": "註冊聲紋 register voiceprint",
+    "voiceprint.delete": "刪除聲紋 delete voiceprint",
+    "system.hidden_mode.activate": "隱藏模式 hidden mode",
+    "vehicle.turn_signal.set": "左右方向燈 left right turn signal indicator",
+    "vehicle.light.driving.set": "行車燈 直行燈 執行燈 driving straight light",
+    "vehicle.light.brake.set": "煞車燈 brake light",
+}
+
+
+COMMAND_EXAMPLES: dict[str, list[str]] = {
+    "vehicle.engine.set": ["啟動引擎", "關閉引擎", "start the engine", "turn off the engine"],
+    "vehicle.battery.read": ["剩餘電量多少", "查詢電池電量", "battery level", "how much battery is left"],
+    "vehicle.light.flash.set": ["閃五次遠燈", "停止閃燈", "flash the high beams", "stop flashing the lights"],
+    "vehicle.light.high_beam.set": ["開啟遠燈", "關閉遠光燈", "turn on the high beams", "turn off the high beams"],
+    "vehicle.light.low_beam.set": ["開啟車燈", "關閉近燈", "turn on the headlights", "turn off the low beams"],
+    "vehicle.sunroof.set": ["打開天窗", "關閉天窗", "open the sunroof or soundloof", "close the sun roof"],
+    "vehicle.window.left.set": ["打開左車窗", "關閉左邊車窗", "open the left window", "close the driver side window"],
+    "vehicle.window.right.set": ["打開右車窗", "關閉右邊車窗", "open the right window", "close the passenger side window"],
+    "vehicle.window.all.set": ["打開車窗或打拍車窗", "關閉全部車窗", "open the windows", "roll up all windows"],
+    "audio.volume.set": ["靜音", "取消靜音", "提高音量", "mute unmute increase or decrease volume"],
+    "climate.ac.set": ["開啟冷氣", "關閉空調", "溫度調高", "turn on AC or lower the temperature"],
+    "climate.fan.set": ["提高風量", "風量最小", "increase fan speed", "set fan speed to maximum"],
+    "navigation.start": ["導航到工程館", "帶我去停車場", "navigate to the gym", "directions to the main gate"],
+    "voiceprint.register": ["註冊聲紋", "新增我的聲音", "register my voiceprint", "add my voice profile"],
+    "voiceprint.delete": ["刪除聲紋", "移除我的聲音", "delete my voiceprint", "remove my voice profile"],
+    "system.hidden_mode.activate": ["啟動隱藏模式", "開啟彩蛋", "activate hidden mode", "enable the easter egg"],
+    "vehicle.turn_signal.set": [
+        "打左方向燈", "開啟右轉燈", "關閉方向燈",
+        "turn on the left turn signal", "activate the right indicator",
+        "turn off the indicators",
+    ],
+    "vehicle.light.driving.set": [
+        "開啟行車燈", "關閉直行燈", "打開執行燈",
+        "turn on the driving light", "turn off the straight light",
+    ],
+    "vehicle.light.brake.set": [
+        "開啟煞車燈", "關閉煞車燈",
+        "turn on the brake light", "turn off the brake light",
+    ],
+}
+
+
+COMMAND_RULES: dict[str, str] = {
+    "vehicle.engine.set": "啟動/start=>enabled=true；關閉/stop=>enabled=false",
+    "vehicle.light.flash.set": "開始閃燈=>enabled=true；停止閃燈=>enabled=false",
+    "vehicle.light.high_beam.set": "開啟/on=>enabled=true；關閉/off=>enabled=false",
+    "vehicle.light.low_beam.set": "未指定燈種的車燈/headlights預設近燈；開啟/on=>enabled=true；關閉/off=>enabled=false",
+    "vehicle.sunroof.set": "打開/open=>action=open；關閉/close=>action=close",
+    "vehicle.window.left.set": "打開/open/roll down=>action=open；關閉/close/roll up=>action=close",
+    "vehicle.window.right.set": "打開/open/roll down=>action=open；關閉/close/roll up=>action=close",
+    "vehicle.window.all.set": "未指定左或右的車窗/window預設全部車窗；打開/open=>action=open；關閉/close=>action=close",
+    "audio.volume.set": "靜音=mute；取消靜音=unmute；降低=decrease；提高=increase",
+    "climate.ac.set": "偏冷用increase；偏熱用decrease；只有明確數值才用set",
+    "climate.fan.set": "悶/stuffy是可逆舒適需求，預設increase；降低/提高/最小/最大對應decrease/increase/minimum/maximum",
+    "vehicle.turn_signal.set": "關閉/off優先=>side=off；否則左/left=>side=left、右/right=>side=right；必須明確說方向燈、轉向燈、轉燈或turn signal/indicator",
+    "vehicle.light.driving.set": "行車燈/直行燈/執行燈=>此工具；開啟/on=>enabled=true；關閉/off=>enabled=false",
+    "vehicle.light.brake.set": "煞車燈/brake light=>此工具；開啟/on=>enabled=true；關閉/off=>enabled=false",
+}
+
+
+FAULT_EXAMPLES: dict[str, list[str]] = {
+    "cooling_fan": ["冷卻風扇故障", "風扇不作動", "cooling fan failure"],
+    "power_control_pump": ["動力控制水泵沒有作用", "power control pump not working"],
+    "battery_pump": ["電池水泵故障", "battery pack pump not working"],
+    "obc_overheat": ["OBC溫度過高", "onboard charger overheating"],
+    "dc_converter_overheat": ["DC轉換器過熱", "DC converter overheating"],
+    "mcu_overheat": ["MCU溫度過高", "MCU overheating"],
+    "drive_motor_overheat": ["驅動馬達過熱", "drive motor overheating"],
+    "battery_overheat": ["電池組溫度過高", "battery pack overheating"],
+    "brake_control": ["煞車控制故障", "踩煞車沒有反應", "brake control failure"],
+    "gear_selection": ["入檔異常", "無法進入D檔", "gear selection problem"],
+    "overcurrent": ["電流過大", "overcurrent fault"],
+    "drive_motor": ["驅動馬達故障", "車輛沒有動力", "drive motor failure"],
+}
+
+
+def _compact_value(value: Any) -> Any:
+    if isinstance(value, dict):
+        enum = value.get("enum")
+        if isinstance(enum, list):
+            return enum
+
+        result: dict[str, Any] = {}
+        for key, item in value.items():
+            if key in {
+                "description",
+                "title",
+                "default",
+                "required",
+            }:
+                continue
+            result[str(key)] = _compact_value(item)
+
+        if set(result) == {"type"}:
+            return {
+                "string": "str",
+                "integer": "int",
+                "number": "num",
+                "boolean": "bool",
+            }.get(str(result["type"]), result["type"])
+        return result
+
+    if isinstance(value, list):
+        # 直接給 JSON array 時，小模型容易把整個 enum 原樣複製到輸出。
+        # 改成單選 schema 文字，語意不變，但清楚要求只輸出其中一值。
+        choices = [json.dumps(item, ensure_ascii=False) for item in value]
+        return "choose_one:" + "|".join(choices)
+    return value
+
+
+def _full_catalog() -> list[dict[str, Any]]:
+    return [
+        item
+        for item in classifier_catalog()
+        if str(item.get("skill")) != "conversation.no_skill"
+    ]
+
+
+def _compact_catalog() -> list[list[Any]]:
+    result: list[list[Any]] = []
+    for tool_id, item in enumerate(_full_catalog()):
+        skill = str(item["skill"])
+        result.append(
+            [
+                tool_id,
+                SHORT_DESC.get(
+                    skill,
+                    str(item.get("description") or skill),
+                ),
+                _compact_value(item.get("arguments") or {}),
+                COMMAND_EXAMPLES.get(skill, []),
+                COMMAND_RULES.get(skill, ""),
+            ]
+        )
+    return result
+
+
+def _fault_catalog_with_examples() -> list[list[Any]]:
+    return [
+        [fault_id, name, FAULT_EXAMPLES.get(fault_id, [])]
+        for fault_id, name in FAULT_CATALOG
+    ]
+
+
+def _evidence_is_verbatim(evidence: Any, user_text: str) -> bool:
+    """證據只做結構驗證，不在 Python 判斷語意或指令類別。"""
+    value = str(evidence or "").strip()
+    source = str(user_text or "").strip()
+    if not value or not source or value.casefold() not in source.casefold():
+        return False
+    compact = re.sub(r"[^\w\u3400-\u9fff]+", "", value, flags=re.UNICODE)
+    if len(compact) < 3:
+        return False
+    has_latin = bool(re.search(r"[A-Za-z]", value))
+    has_cjk = bool(re.search(r"[\u3400-\u9fff]", value))
+    if has_latin and not has_cjk and len(re.findall(r"[A-Za-z0-9]+", value)) < 2:
+        return False
+    return True
+
+
+class LLMIntentClassifier:
+    def __init__(
+        self,
+        model_path: str | Path | None = None,
+        *,
+        n_ctx: int = 2048,
+        n_gpu_layers: int = -1,
+        verbose: bool = False,
+    ) -> None:
+        generation = GenerationSettings(
+            fast_max_tokens=96,
+            thinking_max_tokens=96,
+            fast_temperature=0.0,
+            fast_top_p=1.0,
+            fast_top_k=1,
+            fast_min_p=0.0,
+            fast_presence_penalty=0.0,
+            fast_repeat_penalty=1.0,
+            thinking_temperature=0.0,
+            thinking_top_p=1.0,
+            thinking_top_k=1,
+            thinking_min_p=0.0,
+            thinking_presence_penalty=0.0,
+            thinking_repeat_penalty=1.0,
+        )
+
+        full_catalog = _full_catalog()
+        self.catalog = _compact_catalog()
+        self.fault_catalog = _fault_catalog_with_examples()
+        self.tool_id_to_skill = {
+            index: str(item["skill"])
+            for index, item in enumerate(full_catalog)
+        }
+        self.model_path = resolve_model_path(model_path)
+
+        self.llm = LocalQwenLLM(
+            self.model_path,
+            n_ctx=n_ctx,
+            n_batch=256,
+            n_ubatch=128,
+            n_gpu_layers=n_gpu_layers,
+            flash_attn=True,
+            use_mmap=True,
+            use_mlock=False,
+            default_mode="fast",
+            generation=generation,
+            verbose=verbose,
+        )
+
+    @staticmethod
+    def _extract_json(text: str) -> dict[str, Any]:
+        cleaned = str(text or "").strip()
+        cleaned = re.sub(
+            r"^```(?:json)?\s*",
+            "",
+            cleaned,
+            flags=re.IGNORECASE,
+        )
+        cleaned = re.sub(r"\s*```$", "", cleaned)
+
+        decoder = json.JSONDecoder()
+        candidates = [cleaned]
+        # 小模型偶爾只漏掉 JSON object key 的雙引號。這裡只修復格式，
+        # 不新增、刪除或改寫任何分類、工具、參數與語意內容。
+        repaired = re.sub(
+            r'([,{]\s*)([A-Za-z_][A-Za-z0-9_]*)\s*:',
+            r'\1"\2":',
+            cleaned,
+        )
+        if repaired != cleaned:
+            candidates.append(repaired)
+
+        for candidate in candidates:
+            for index, character in enumerate(candidate):
+                if character != "{":
+                    continue
+                try:
+                    value, _ = decoder.raw_decode(candidate[index:])
+                except json.JSONDecodeError:
+                    continue
+                if isinstance(value, dict):
+                    return value
+
+        raise ValueError(
+            "Qwen 沒有輸出可解析 JSON："
+            f"{cleaned[:500]}"
+        )
+
+    @staticmethod
+    def _confidence(value: Any) -> float:
+        try:
+            score = float(value)
+        except (TypeError, ValueError):
+            return 0.0
+        return max(0.0, min(1.0, score))
+
+    def generate_conversation_reply(
+        self,
+        text: str,
+        *,
+        source_language: str | None = None,
+        max_tokens: int = 220,
+    ) -> dict[str, Any]:
+        """使用不含工具目錄的短 prompt 生成一般對話答案。"""
+        language = str(source_language or "zh").strip().lower()
+        if language not in {"zh", "en"}:
+            language = "zh"
+        user_text = str(text or "").strip()
+        if not user_text:
+            raise ValueError("一般對話輸入不可為空")
+        return self.llm.generate_result(
+            [
+                {
+                    "role": "system",
+                    "content": GENERAL_CHAT_SYSTEM_PROMPTS[language],
+                },
+                {"role": "user", "content": user_text},
+            ],
+            mode="fast",
+            max_tokens=max_tokens,
+        )
+
+    def _normalize(
+        self,
+        raw: dict[str, Any],
+        *,
+        language: str,
+        user_text: str,
+    ) -> dict[str, Any]:
+        # 不使用 LLM 自己回報的 confidence 作為路由門檻。
+        # 小模型容易複製 schema 範例的 0.0，
+        # 而且自評分數本身不適合作為安全驗證。
+        reported_confidence = self._confidence(
+            raw.get("c", raw.get("confidence", 0.0))
+        )
+        raw_intent = str(raw.get("k") or raw.get("intent") or "").strip().lower()
+        deterministic_turn_side = _deterministic_turn_signal_side(user_text)
+        deterministic_aux_light = _deterministic_driving_or_brake_light(user_text)
+        calls = raw.get("t") if raw_intent == "control" else []
+        if not isinstance(calls, list):
+            calls = raw.get("tool_calls")
+        if not isinstance(calls, list):
+            calls = raw.get("skills")
+        if not isinstance(calls, list):
+            calls = []
+        if deterministic_turn_side is not None or deterministic_aux_light is not None:
+            raw_intent = "control"
+            calls = []
+            if deterministic_turn_side is not None:
+                calls.append({
+                    "skill": "vehicle.turn_signal.set",
+                    "arguments": {"side": deterministic_turn_side},
+                    "evidence": user_text,
+                })
+            if deterministic_aux_light is not None:
+                aux_skill, aux_enabled = deterministic_aux_light
+                calls.append({
+                    "skill": aux_skill,
+                    "arguments": {"enabled": aux_enabled},
+                    "evidence": user_text,
+                })
+
+        skills: list[dict[str, Any]] = []
+        accepted_evidence: list[str] = []
+        rejected_evidence: list[str] = []
+        seen: set[str] = set()
+
+        for item in calls[:8]:
+            if not isinstance(item, dict):
+                continue
+
+            skill: str | None = None
+            if "i" in item:
+                try:
+                    skill = self.tool_id_to_skill.get(
+                        int(item.get("i"))
+                    )
+                except (TypeError, ValueError):
+                    skill = None
+            elif isinstance(item.get("name"), str):
+                skill = str(item["name"])
+            elif isinstance(item.get("skill"), str):
+                skill = str(item["skill"])
+
+            arguments = item.get(
+                "a",
+                item.get("arguments", {}),
+            )
+            if not isinstance(arguments, dict):
+                arguments = {}
+
+            evidence = str(item.get("e") or item.get("evidence") or "").strip()
+
+            if not skill or not _evidence_is_verbatim(evidence, user_text):
+                if evidence:
+                    rejected_evidence.append(evidence)
+                continue
+
+            key = json.dumps(
+                [skill, arguments],
+                ensure_ascii=False,
+                sort_keys=True,
+                separators=(",", ":"),
+            )
+            if key in seen:
+                continue
+            seen.add(key)
+            accepted_evidence.append(evidence)
+
+            skills.append(
+                {
+                    "skill": skill,
+                    "arguments": arguments,
+                    # 真正安全邊界仍是 SkillRouter 的
+                    # Skill 白名單、arguments schema 與 DRY RUN。
+                    "confidence": 1.0,
+                }
+            )
+
+        if skills:
+            decision = {
+                "action": "execute_skills",
+                "assistant_response": "",
+                "skills": skills,
+                "confidence": 1.0,
+                "normalized_text": str(raw.get("n") or raw.get("normalized_text") or "").strip(),
+                "intent": "control",
+                "reply_mode": "fixed_skill",
+                "_llm_reported_confidence": (
+                    reported_confidence
+                ),
+                "_evidence": accepted_evidence,
+            }
+            if deterministic_turn_side is not None:
+                decision["_intent_override"] = "deterministic_turn_signal_command"
+            if deterministic_aux_light is not None:
+                decision["_intent_override"] = "deterministic_aux_light_command"
+            return decision
+
+        fault_id = str(
+            raw.get("d") or raw.get("fault_id") or ""
+        ).strip()
+        fault_name = FAULT_ID_TO_NAME.get(fault_id)
+        repair_evidence = str(raw.get("e") or raw.get("evidence") or "").strip()
+        repair_consistency_override = False
+
+        # f 只是常見例子，不是目前 PDF 的封閉清單。明確故障語意即使
+        # 沒命中 f，也應交給文件檢索判斷是否存在相關章節。
+        normalized_fault_id = _canonical_fault_id(
+            raw.get("n") or raw.get("normalized_text")
+        )
+        if (
+            raw_intent == "other"
+            and _has_repair_signal(user_text)
+        ):
+            if normalized_fault_id:
+                fault_id = normalized_fault_id
+                fault_name = FAULT_ID_TO_NAME[fault_id]
+            repair_evidence = user_text
+            raw_intent = "repair"
+            repair_consistency_override = True
+
+        if (
+            raw_intent == "repair"
+            and not _evidence_is_verbatim(repair_evidence, user_text)
+            and _has_repair_signal(user_text)
+        ):
+            repair_evidence = user_text
+
+        if (
+            raw_intent == "repair"
+            and _evidence_is_verbatim(repair_evidence, user_text)
+        ):
+            normalized_fault = str(
+                fault_name
+                or raw.get("n")
+                or raw.get("normalized_text")
+                or user_text
+            ).strip()
+            return {
+                "action": "conversation",
+                "assistant_response": "",
+                "skills": [],
+                "confidence": reported_confidence,
+                "normalized_text": normalized_fault,
+                "intent": "repair",
+                "fault_id": fault_id or None,
+                "reply_mode": "dynamic_conversation",
+                "_llm_reported_confidence": reported_confidence,
+                "_evidence": [repair_evidence],
+                **(
+                    {"_intent_override": "repair_catalog_consistency"}
+                    if repair_consistency_override
+                    else {}
+                ),
+            }
+
+        reply = str(
+            raw.get("r")
+            or raw.get("reply")
+            or raw.get("assistant_response")
+            or ""
+        ).strip()
+
+        if not reply:
+            reply = (
+                "我不太確定您的意思。"
+                if language == "zh"
+                else "I'm not sure what you mean."
+            )
+
+        return {
+            "action": "conversation",
+            "assistant_response": reply,
+            "skills": [],
+            "confidence": reported_confidence,
+            "normalized_text": str(raw.get("n") or raw.get("normalized_text") or "").strip(),
+            "intent": "other",
+            "reply_mode": "dynamic_conversation",
+            "_llm_reported_confidence": (
+                reported_confidence
+            ),
+            "_evidence_rejected": rejected_evidence,
+        }
+
+    def classify(
+        self,
+        text: str,
+        *,
+        source_language: str | None = None,
+        pending_context: dict[str, Any] | None = None,
+    ) -> dict[str, Any]:
+        del pending_context
+
+        user_text = str(text).strip()
+        if not user_text:
+            raise ValueError("輸入文字不可為空")
+
+        language = str(
+            source_language or "zh"
+        ).strip().lower()
+        if language not in {"zh", "en"}:
+            language = "zh"
+
+        payload = {
+            "l": language,
+            "q": user_text,
+        }
+        messages = [
+            {"role": "system", "content": SYSTEM_PROMPT},
+            {
+                "role": "user",
+                "content": json.dumps(
+                    {"x": self.catalog},
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                ),
+            },
+            {"role": "assistant", "content": '{"k":"other","n":"catalog loaded","r":"","t":[]}'},
+            {"role": "user", "content": '{"l":"en","q":"Turn on the height beans"}'},
+            {"role": "assistant", "content": '{"k":"control","n":"Turn on the high beams","t":[{"i":3,"a":{"enabled":true},"e":"Turn on the height beans"}]}'},
+            {"role": "user", "content": '{"l":"zh","q":"請把冷汽打開"}'},
+            {"role": "assistant", "content": '{"k":"control","n":"請把冷氣打開","t":[{"i":10,"a":{"action":"on"},"e":"請把冷汽打開"}]}'},
+            {"role": "user", "content": '{"l":"zh","q":"煞車一場怎麼查"}'},
+            {"role": "assistant", "content": '{"k":"repair","n":"煞車異常怎麼查","e":"煞車一場怎麼查","t":[]}'},
+            {"role": "user", "content": '{"l":"zh","q":"打開車窗跟車燈"}'},
+            {"role": "assistant", "content": '{"k":"control","n":"打開全部車窗和近燈","t":[{"i":8,"a":{"action":"open"},"e":"打開車窗跟車燈"},{"i":4,"a":{"enabled":true},"e":"打開車窗跟車燈"}]}'},
+            {"role": "user", "content": '{"l":"zh","q":"車裡感覺很悶"}'},
+            {"role": "assistant", "content": '{"k":"control","n":"提高風量","t":[{"i":11,"a":{"action":"increase"},"e":"車裡感覺很悶"}]}'},
+            {"role": "user", "content": '{"l":"en","q":"I opened the window yesterday"}'},
+            {"role": "assistant", "content": '{"k":"other","n":"I opened the window yesterday","r":"","t":[]}'},
+            {
+                "role": "user",
+                "content": json.dumps(
+                    payload,
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                ),
+            },
+        ]
+
+        result = self.llm.generate_result(
+            messages,
+            mode="fast",
+            max_tokens=160,
+        )
+        raw = self._extract_json(result["answer"])
+        decision = self._normalize(
+            raw,
+            language=language,
+            user_text=user_text,
+        )
+        normalized_value = str(decision.get("normalized_text") or "").strip()
+        if decision.get("intent") == "other":
+            source_has_cjk = bool(re.search(r"[\u3400-\u9fff]", user_text))
+            normalized_has_cjk = bool(re.search(r"[\u3400-\u9fff]", normalized_value))
+            language_mismatch = (
+                language == "zh" and source_has_cjk and not normalized_has_cjk
+            ) or (
+                language == "en" and not source_has_cjk and normalized_has_cjk
+            )
+            if language_mismatch:
+                decision["normalized_text"] = user_text
+                decision["_normalized_text_fallback"] = "source_language_mismatch"
+        if not decision.get("normalized_text"):
+            decision["normalized_text"] = user_text
+        if str(decision.get("normalized_text") or "").strip().lower() in {
+            "正規化句子",
+            "修正後完整句子",
+            "normalized sentence",
+        }:
+            decision["normalized_text"] = user_text
+            decision["_normalized_text_fallback"] = "schema_placeholder"
+        decision["source_language"] = language
+        decision["_compact"] = {
+            "system_prompt_chars": len(SYSTEM_PROMPT),
+            "catalog_chars": len(
+                json.dumps(
+                    {"x": self.catalog, "f": self.fault_catalog},
+                    ensure_ascii=False,
+                    separators=(",", ":"),
+                )
+            ),
+            "tool_count": len(self.catalog),
+        }
+        decision["_llm"] = {
+            "elapsed_seconds": result.get("elapsed_seconds"),
+            "tokens_per_second": result.get("tokens_per_second"),
+            "usage": result.get("usage"),
+            "model_path": str(self.model_path),
+        }
+        return decision

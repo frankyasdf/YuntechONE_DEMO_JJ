@@ -1,0 +1,10 @@
+{
+  "sample_id": "hard-15",
+  "method": "Escaped two unescaped quote pairs in reason strings; no statement/verdict edits",
+  "original_call_sha256": "3f796ababc7b53fa6a8f67d99c1c70641ca6a1627dddda96bae13b73800fc1c6",
+  "repaired_output_sha256": "07b2231b46b75d735eb3cff95a4ea8160d188c049af43a61b1b38ee99a674ad1",
+  "replacement_count": 2,
+  "verdict_n": 15,
+  "supported_n": 11,
+  "ragas_faithfulness": 0.7333333333333333
+}

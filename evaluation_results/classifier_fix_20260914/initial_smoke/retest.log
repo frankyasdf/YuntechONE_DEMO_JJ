@@ -1,0 +1,16 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+SMOKE 請把靜音開啟 開啟靜音 [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] dry_run_ready True
+SMOKE 請幫我開啟靜燈 開啟近燈 [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] batch_rejected False
+SMOKE 麻煩你開啟靜音 開啟靜音 [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] dry_run_ready True
+SMOKE 请把静音开启 開啟靜音 [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] dry_run_ready True
+SMOKE 請把靜音關閉 取消靜音 [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] dry_run_ready True
+SMOKE 請幫我取消靜音 取消靜音 [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] dry_run_ready True
+SMOKE 请把镜灯关闭 关闭近灯 [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] batch_rejected False
+SMOKE 現在幫我開啟緊燈 開啟近燈 [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] batch_rejected False
+Traceback (most recent call last):
+  File "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/classifier_fix_20260914/retest.py", line 95, in <module>
+    if __name__=='__main__':main()
+  File "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/classifier_fix_20260914/retest.py", line 56, in main
+    if not all(r['passed'] for r in smoke):raise RuntimeError('Reported-case regression failed; do not proceed to batch.')
+RuntimeError: Reported-case regression failed; do not proceed to batch.

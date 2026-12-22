@@ -1,0 +1,46 @@
+Evaluating 30 questions with GROUNDED+VALIDATED pipeline, min_rerank_score=0.0072
+2026-09-18 19:15:10 | INFO | 使用 RAG 搜尋模組：/home/nvidia/Unlimited-OCR/rag_search_reranker.py
+2026-09-18 19:15:10 | INFO | 載入 Embedding 模型：intfloat/multilingual-e5-base，device=cuda
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+2026-09-18 19:15:17 | INFO | 載入 Reranker：BAAI/bge-reranker-v2-m3，device=cuda
+[1/30] (19.0s) '進入檔位失敗' faith=None relevancy=None citation_rejected=False refusal=True status=ok
+[2/30] (18.9s) '車子不能切換R檔' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[3/30] (20.4s) '風扇完全沒反應' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[4/30] (27.9s) '風扇一直不工作' faith=0.5 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[5/30] (20.4s) '動力系統冷卻泵故障' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[6/30] (13.5s) '電池組水泵沒有工作' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[7/30] (19.5s) '車載充電溫度異常' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[8/30] (19.7s) 'DC模組發熱異常' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[9/30] (14.1s) 'MCU溫度異常' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[10/30] (12.1s) '馬達熱故障' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[11/30] (19.8s) '電池包發燒' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[12/30] (17.7s) '車子煞不住' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[13/30] (27.0s) '踩油門車不動' faith=0.0 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[14/30] (19.4s) '電流異常過大' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[15/30] (9.4s) '進入黨位失敗' faith=None relevancy=None citation_rejected=False refusal=True status=ok
+[16/30] (18.6s) '引擎蓋裡好像有東西一直轉不停，好吵' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[17/30] (31.2s) '覺得散熱那邊卡住了，聲音怪怪的' faith=0.5 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[18/30] (20.2s) '動力系統好像沒有在散熱，開一下就跳保護' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[19/30] (29.5s) '電池區塊好像循環停掉了' faith=1.0 relevancy=0.0 citation_rejected=False refusal=False status=ok
+[20/30] (28.8s) '車上充電系統充一半就自動斷電' faith=0.5 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[21/30] (2.7s) '低壓供電模組好像快壞了，儀表閃爍' faith=None relevancy=None citation_rejected=False refusal=True status=general_answer
+[22/30] (19.8s) '馬達控制的核心零件是不是燒掉了' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[23/30] (27.5s) '馬達那邊摸起來燙到不行' faith=0.5 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[24/30] (20.2s) '電池感覺快要冒煙了' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[25/30] (19.7s) '緊急狀況踩剎車完全沒有反應，超危險' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[26/30] (9.9s) '排到前進檔儀表卻顯示空檔' faith=None relevancy=None citation_rejected=False refusal=True status=ok
+[27/30] (19.9s) '檔位卡住切不過去' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[28/30] (19.4s) '加速時系統好像有過載保護跳出來' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+[29/30] (27.4s) '油門踩到底車子完全沒反應，像斷電一樣' faith=0.5 relevancy=1.0 citation_rejected=False refusal=False status=ok
+[30/30] (17.8s) '才剛啟動車子就完全沒力，很像沒通電' faith=None relevancy=None citation_rejected=True refusal=False status=ok
+
+===== SUMMARY (grounded + validated pipeline) =====
+n = 30
+faithfulness       : 0.5 (n=7)
+answer_relevancy   : 0.8571428571428571 (n=7)
+context_recall     : 0.9666666666666667
+appropriate_refusal: 0.0 (n=4)
+refusal rate       : 4/30
+citation_rejected  : 19/30 (answers caught and swapped for raw excerpt instead of shown)
+saved: /home/nvidia/Unlimited-OCR/rag_quality_eval_result_grounded.json

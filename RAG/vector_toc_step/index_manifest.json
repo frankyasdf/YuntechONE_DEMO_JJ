@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-09-24T14:24:24+00:00",
+  "elapsed_seconds": 4.841,
+  "embedding": {
+    "batch_size": 4,
+    "device": "cuda",
+    "dimension": 768,
+    "dtype": "float16",
+    "max_content_tokens": 400,
+    "max_seq_length": 512,
+    "model": "intfloat/multilingual-e5-base",
+    "model_fingerprint": "840e61586e4893761903969cd49659215db549fa6fbecd1ffc8f52beee1efdbd",
+    "model_revision": "main",
+    "normalized": true,
+    "passage_prefix": "passage:",
+    "token_overlap": 60
+  },
+  "embedding_stats": {
+    "cache_hit_record_count": 23,
+    "new_unique_embedding_count": 31,
+    "total_indexed_vector_count": 54
+  },
+  "faiss": {
+    "chunk_count": 54,
+    "chunk_index": "chunk.index",
+    "chunk_metadata": "chunk_metadata.jsonl",
+    "document_count": 2,
+    "document_index": "document.index",
+    "document_metadata": "document_metadata.jsonl",
+    "index_type": "IndexFlatIP",
+    "metric": "inner_product_on_L2_normalized_vectors"
+  },
+  "format_version": 1,
+  "preparation_stats": {
+    "indexed_chunk_count": 54,
+    "skipped_empty_count": 0,
+    "source_chunk_count": 54,
+    "split_source_chunk_count": 0
+  },
+  "source": {
+    "chunks_file": "/home/nvidia/Unlimited-OCR/flash/rag/all_chunks_toc_step.jsonl",
+    "chunks_file_sha256": "14ad491024fca4968a6a792a2ff016c2e0652e4ceb5290acdc83a3c21f739a7a",
+    "documents_file": "/home/nvidia/Unlimited-OCR/flash/rag/documents.jsonl"
+  }
+}

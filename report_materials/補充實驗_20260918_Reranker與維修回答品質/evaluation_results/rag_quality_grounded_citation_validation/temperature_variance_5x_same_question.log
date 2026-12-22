@@ -1,0 +1,26 @@
+2026-09-18 20:07:22 | INFO | 使用 RAG 搜尋模組：/home/nvidia/Unlimited-OCR/rag_search_reranker.py
+2026-09-18 20:07:22 | INFO | 載入 Embedding 模型：intfloat/multilingual-e5-base，device=cuda
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+fast_temperature: 0.7
+2026-09-18 20:07:29 | INFO | 載入 Reranker：BAAI/bge-reranker-v2-m3，device=cuda
+run 1: citation_valid=False, n_citation_tags=0, invalid=[]
+run 2: citation_valid=False, n_citation_tags=0, invalid=[]
+run 3: citation_valid=True, n_citation_tags=8, invalid=[]
+run 4: citation_valid=False, n_citation_tags=0, invalid=[]
+run 5: citation_valid=True, n_citation_tags=16, invalid=[]
+Exception ignored in: <function Llama.__del__ at 0xfffee0c643a0>
+Traceback (most recent call last):
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2285, in __del__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2282, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 340, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 86, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 449, in _exit_wrapper
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 75, in free_model
+TypeError: 'NoneType' object is not callable

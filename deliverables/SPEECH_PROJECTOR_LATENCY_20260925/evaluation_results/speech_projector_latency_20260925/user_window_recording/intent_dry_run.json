@@ -1,0 +1,227 @@
+{
+  "input_csv": "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/speech_projector_latency_20260925/user_window_recording/paired_runs.csv",
+  "source_language": "zh",
+  "notice": "Classifier and SkillRouter only; no executor, HMI, or CAN called",
+  "results": [
+    {
+      "transcript": "打開車窗",
+      "decision": {
+        "action": "execute_skills",
+        "assistant_response": "",
+        "skills": [
+          {
+            "skill": "vehicle.window.all.set",
+            "arguments": {
+              "action": "open"
+            },
+            "confidence": 1.0
+          }
+        ],
+        "confidence": 1.0,
+        "normalized_text": "打開全部車窗",
+        "intent": "control",
+        "reply_mode": "fixed_skill",
+        "_llm_reported_confidence": 0.0,
+        "_evidence": [
+          "打開車窗"
+        ],
+        "source_language": "zh",
+        "_compact": {
+          "system_prompt_chars": 1420,
+          "catalog_chars": 4698,
+          "tool_count": 19
+        },
+        "_llm": {
+          "elapsed_seconds": 4.705196299008094,
+          "tokens_per_second": 6.5884605083395,
+          "usage": {
+            "prompt_tokens": 2943,
+            "completion_tokens": 31,
+            "total_tokens": 2974
+          },
+          "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+        }
+      },
+      "dry_run_route": {
+        "status": "dry_run_ready",
+        "approved": true,
+        "dry_run": true,
+        "message": "1 個 Skill 全部驗證通過。",
+        "decision": {
+          "action": "execute_skills",
+          "assistant_response": "",
+          "skills": [
+            {
+              "skill": "vehicle.window.all.set",
+              "arguments": {
+                "action": "open"
+              },
+              "confidence": 1.0
+            }
+          ],
+          "confidence": 1.0,
+          "normalized_text": "打開全部車窗",
+          "intent": "control",
+          "reply_mode": "fixed_skill",
+          "_llm_reported_confidence": 0.0,
+          "_evidence": [
+            "打開車窗"
+          ],
+          "source_language": "zh",
+          "_compact": {
+            "system_prompt_chars": 1420,
+            "catalog_chars": 4698,
+            "tool_count": 19
+          },
+          "_llm": {
+            "elapsed_seconds": 4.705196299008094,
+            "tokens_per_second": 6.5884605083395,
+            "usage": {
+              "prompt_tokens": 2943,
+              "completion_tokens": 31,
+              "total_tokens": 2974
+            },
+            "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf"
+          }
+        },
+        "route": {
+          "label": 36,
+          "command_code": "1201",
+          "legacy_name": "1201_window_all_on",
+          "skill": "vehicle.window.all.set",
+          "arguments": {
+            "action": "open"
+          },
+          "execution_kind": "can",
+          "legacy_enabled": true,
+          "executor": "Dashboard.control('1201') → canbus_window_all(1)",
+          "requires_voiceprint": false,
+          "requires_confirmation": false,
+          "notes": "",
+          "can_preview": {
+            "can_id": "0x342",
+            "data": [
+              "0x00",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99",
+              "0x99"
+            ],
+            "is_extended_id": true
+          }
+        },
+        "routes": [
+          {
+            "label": 36,
+            "command_code": "1201",
+            "legacy_name": "1201_window_all_on",
+            "skill": "vehicle.window.all.set",
+            "arguments": {
+              "action": "open"
+            },
+            "execution_kind": "can",
+            "legacy_enabled": true,
+            "executor": "Dashboard.control('1201') → canbus_window_all(1)",
+            "requires_voiceprint": false,
+            "requires_confirmation": false,
+            "notes": "",
+            "can_preview": {
+              "can_id": "0x342",
+              "data": [
+                "0x00",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99",
+                "0x99"
+              ],
+              "is_extended_id": true
+            }
+          }
+        ],
+        "item_results": [
+          {
+            "status": "dry_run_ready",
+            "approved": true,
+            "dry_run": true,
+            "message": "Skill 驗證通過；第一階段固定 DRY RUN。",
+            "decision": {
+              "action": "execute_skill",
+              "skill": "vehicle.window.all.set",
+              "arguments": {
+                "action": "open"
+              },
+              "confidence": 1.0
+            },
+            "route": {
+              "label": 36,
+              "command_code": "1201",
+              "legacy_name": "1201_window_all_on",
+              "skill": "vehicle.window.all.set",
+              "arguments": {
+                "action": "open"
+              },
+              "execution_kind": "can",
+              "legacy_enabled": true,
+              "executor": "Dashboard.control('1201') → canbus_window_all(1)",
+              "requires_voiceprint": false,
+              "requires_confirmation": false,
+              "notes": "",
+              "can_preview": {
+                "can_id": "0x342",
+                "data": [
+                  "0x00",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99",
+                  "0x99"
+                ],
+                "is_extended_id": true
+              }
+            },
+            "routes": [
+              {
+                "label": 36,
+                "command_code": "1201",
+                "legacy_name": "1201_window_all_on",
+                "skill": "vehicle.window.all.set",
+                "arguments": {
+                  "action": "open"
+                },
+                "execution_kind": "can",
+                "legacy_enabled": true,
+                "executor": "Dashboard.control('1201') → canbus_window_all(1)",
+                "requires_voiceprint": false,
+                "requires_confirmation": false,
+                "notes": "",
+                "can_preview": {
+                  "can_id": "0x342",
+                  "data": [
+                    "0x00",
+                    "0x99",
+                    "0x99",
+                    "0x99",
+                    "0x99",
+                    "0x99",
+                    "0x99",
+                    "0x99"
+                  ],
+                  "is_extended_id": true
+                }
+              }
+            ],
+            "item_results": []
+          }
+        ]
+      }
+    }
+  ]
+}

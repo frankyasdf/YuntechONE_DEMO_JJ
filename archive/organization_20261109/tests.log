@@ -1,0 +1,267 @@
+test_both_word_orders_scripts_and_inverse_actions (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_corrected_light_still_requires_existing_voiceprint_check (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_grammar_does_not_capture_unsafe_or_ambiguous_contexts (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_reported_mute_inversion_is_corrected_in_text_and_tool (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_reported_near_light_keeps_real_source_evidence (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_rewritten_evidence_does_not_block_model_control (test_classifier_command_consistency.CommandConsistencyTests) ... ok
+test_duplicate_aliases_do_not_repeat_execution (test_compound_control_requests.CompoundControlTests) ... ok
+test_reported_rewritten_evidence_uses_original_source_and_two_routes (test_compound_control_requests.CompoundControlTests) ... ok
+test_rewritten_or_missing_evidence_keeps_both_model_calls (test_compound_control_requests.CompoundControlTests) ... ok
+test_router_still_rejects_unknown_tools_or_invalid_parameters_for_entire_batch (test_compound_control_requests.CompoundControlTests) ... ok
+test_shared_verb_target_order_sides_and_open_close_polarity (test_compound_control_requests.CompoundControlTests) ... ok
+test_source_action_corrects_inverted_or_missing_llm_tools_without_mutation (test_compound_control_requests.CompoundControlTests) ... ok
+test_source_parser_requires_a_complete_unambiguous_shared_action_request (test_compound_control_requests.CompoundControlTests) ... ok
+test_valid_llm_evidence_still_supports_separate_actions (test_compound_control_requests.CompoundControlTests) ... ok
+test_invalid_arguments_never_reach_executor_in_real_mode (test_compound_control_requests.CompoundHandlerTests) ... ok
+test_reported_command_reaches_two_executor_previews_without_chat (test_compound_control_requests.CompoundHandlerTests) ... ok
+test_rewritten_evidence_reaches_router_and_executor_preview_without_chat (test_compound_control_requests.CompoundHandlerTests) ... ok
+test_answer_is_not_a_user_rewrite (test_conversation_normalization.ConversationNormalizationTests) ... ok
+test_correct_source_unchanged (test_conversation_normalization.ConversationNormalizationTests) ... ok
+test_reported_prompt_echo (test_conversation_normalization.ConversationNormalizationTests) ... ok
+test_bare_chinese_mute_remains_supported_without_verbatim_validation (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_classify_preserves_english_for_controls_with_chinese_rewrite (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_classify_replays_full_reported_llm_response (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_english_guard_does_not_substring_match_other_contexts (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_explicit_english_light_variants_use_source_action (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_open_command_is_not_inverted_into_close (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_reported_close_headlight_overrides_on_and_routes_to_0500 (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_translated_control_evidence_is_accepted_for_other_tools (test_headlight_command_consistency.HeadlightConsistencyTests) ... ok
+test_capability_questions_negations_quotes_and_compounds_are_not_overridden (test_polite_control_requests.PoliteControlRequestTests) ... ok
+test_courtesy_and_direction_variants (test_polite_control_requests.PoliteControlRequestTests) ... ok
+test_polite_headlight_requests_keep_open_close_polarity (test_polite_control_requests.PoliteControlRequestTests) ... ok
+test_reported_other_response_becomes_open_all_windows (test_polite_control_requests.PoliteControlRequestTests) ... ok
+test_source_window_action_overrides_wrong_model_direction_and_side (test_polite_control_requests.PoliteControlRequestTests) ... ok
+test_already_concrete_source_heading_is_accepted (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.001s
+ok
+test_bad_citation_retries_then_returns_valid_answer (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=unknown_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='查線路[P9999-L0001]'
+[REPAIR/LLM] attempt=2 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_failure_returns_sources_not_raw_chunks (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=missing_citations, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='沒有引用'
+[REPAIR/LLM] attempt=2 validation=missing_citations, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='沒有引用'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_full_flow_fallback_preserves_switch_conditions_and_branches (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] section=水泵無作用
+[REPAIR/LLM] attempt=1 validation=generation_timeout, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer=''
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_heading_only_answer_is_refined_into_concrete_source_supported_checks (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=heading_only_summary, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='1. 檢查接頭端子狀況。[P0008-L0001]'
+[REPAIR/LLM] attempt=2 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_mixed_citations_cannot_be_used_to_invent_headings (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=missing_section_heading, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='檢查水泵[P0004-L0001][P0006-L0001]'
+[REPAIR/LLM] attempt=2 validation=missing_section_heading, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='檢查水泵[P0004-L0001][P0006-L0001]'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_ocr_space_in_concrete_heading_does_not_reject_conduction_check (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_omitted_second_component_is_rejected (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=missing_section_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='動力水泵[P0004-L0001]'
+[REPAIR/LLM] attempt=2 validation=missing_section_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='動力水泵[P0004-L0001]'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_reversed_replacement_conclusion_not_accepted_as_summary (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=repair_conclusion_in_summary, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='檢查電壓，若為NG則更換EVPCU。[P0004-L0001]'
+[REPAIR/LLM] attempt=2 validation=repair_conclusion_in_summary, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='檢查電壓，若為NG則更換EVPCU。[P0004-L0001]'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_sections_have_isolated_prompts_and_independent_answers (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] section=動力水泵
+[REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] section=電池水泵
+[REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_shortened_headings_are_recovered_without_retry (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] 已依引用補上正式章節標題
+[REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_source_warning_retained_even_when_model_omits_it (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] section=動力水泵
+[REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_specific_question_can_receive_one_detailed_answer_without_forcing_other_directions (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_swapped_section_citations_are_rejected (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=cross_section_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='動力水泵：查接頭[P0006-L0001]\n電池水泵：查線路[P0004-L0001]'
+[REPAIR/LLM] attempt=2 validation=cross_section_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='動力水泵：查接頭[P0006-L0001]\n電池水泵：查線路[P0004-L0001]'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_truncated_retry_starts_over_with_short_answer_instruction (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] attempt=1 validation=generation_truncated, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='未完成的步驟[P0004-L0001]'
+[REPAIR/LLM] attempt=2 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_voice_failure_uses_all_source_checks_without_a_second_generation (test_repair_answer.RepairAnswerTests) ... [REPAIR/LLM] section=電池組溫度過高
+[REPAIR/LLM] attempt=1 validation=generation_timeout, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer=''
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+[REPAIR/LLM] section=電池組溫度過高
+[REPAIR/LLM] attempt=1 validation=generation_truncated, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer=''
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+[REPAIR/LLM] section=電池組溫度過高
+[REPAIR/LLM] attempt=1 validation=unknown_citation, generation=0.000s, validation_time=0.000s
+[REPAIR/LLM] rejected_answer='1. 檢查端子。[P9999-L0001]'
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+[REPAIR/LLM] section=電池組溫度過高
+[REPAIR/LLM] attempt=1 generation_failed=inference failed
+[REPAIR/LLM] 使用已檢索章節的手冊摘錄
+ok
+test_deadline_stops_decode_and_does_not_parse_partial_json (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.000s, lock_wait=0.000s, inference=12.100s, prompt_tokens=1, completion_tokens=0, source_ids=1, budget=320, limit=12.0s, timed_out=True
+ok
+test_full_procedure_retains_larger_output_budget (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.000s, lock_wait=0.000s, inference=0.000s, prompt_tokens=1, completion_tokens=0, source_ids=1, budget=1800, limit=45.0s, timed_out=False
+ok
+test_grammar_restricts_sources_and_renderer_attaches_citations (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.001s, lock_wait=0.000s, inference=0.000s, prompt_tokens=20, completion_tokens=0, source_ids=1, budget=320, limit=12.0s, timed_out=False
+ok
+test_nine_direction_chapter_never_inflates_token_budget (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.001s, lock_wait=0.000s, inference=0.000s, prompt_tokens=1, completion_tokens=0, source_ids=18, budget=320, limit=12.0s, timed_out=False
+ok
+test_numeric_reference_grammar_compiles_with_real_parser (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.000s, lock_wait=0.000s, inference=0.000s, prompt_tokens=1, completion_tokens=0, source_ids=1, budget=320, limit=12.0s, timed_out=False
+ok
+test_numeric_sources_expand_back_in_order_without_mutating_input (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.000s, lock_wait=0.000s, inference=0.000s, prompt_tokens=20, completion_tokens=0, source_ids=2, budget=320, limit=12.0s, timed_out=False
+ok
+test_summary_has_no_fixed_item_count_for_four_source_directions (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.001s, lock_wait=0.000s, inference=0.000s, prompt_tokens=1, completion_tokens=0, source_ids=8, budget=320, limit=12.0s, timed_out=False
+ok
+test_truncated_json_is_not_rendered (test_repair_generation.RepairGenerationTests) ... [REPAIR/LLM/TIMING] prepare=0.000s, lock_wait=0.000s, inference=0.000s, prompt_tokens=1, completion_tokens=0, source_ids=1, budget=320, limit=12.0s, timed_out=False
+ok
+test_battery_symptom_uses_complete_correct_section_without_loading_models (test_repair_optimization.FastRepairRetrievalTests) ... ok
+test_bundled_index_requires_matching_pdf_fingerprint (test_repair_optimization.FastRepairRetrievalTests) ... ok
+test_default_warmup_prepares_documents_without_semantic_models (test_repair_optimization.FastRepairRetrievalTests) ... [RAG/WARMUP] ready, seconds=0.027
+ok
+test_full_warmup_can_upgrade_document_warmup_and_is_reused (test_repair_optimization.FastRepairRetrievalTests) ... [RAG/WARMUP] ready, seconds=0.027
+[RAG/WARMUP] ready, seconds=0.028
+ok
+test_legacy_index_table_of_contents_is_excluded (test_repair_optimization.FastRepairRetrievalTests) ... ok
+test_named_fault_keeps_direct_manual_behavior (test_repair_optimization.FastRepairRetrievalTests) ... ok
+test_unknown_heading_still_uses_semantic_retrieval (test_repair_optimization.FastRepairRetrievalTests) ... ok
+test_fast_section_still_calls_qwen_and_keeps_full_text_on_screen (test_repair_optimization.RepairHandlerTests) ... ok
+test_no_match_and_unavailable_service_have_distinct_messages (test_repair_optimization.RepairHandlerTests) ... ok
+test_processing_failure_after_retrieval_keeps_found_manual (test_repair_optimization.RepairHandlerTests) ... ok
+test_reported_pump_timeout_shows_nine_manual_checks_and_pages (test_repair_optimization.RepairHandlerTests) ... ok
+test_reported_second_answer_is_accepted_after_ocr_heading_fix (test_repair_optimization.RepairHandlerTests) ... ok
+test_ambiguous_components_are_not_spoken_without_their_identity (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_brief_voice_keeps_warning_and_first_whole_check (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_complete_source_warning_is_added_when_qwen_omits_it (test_repair_optimization.RepairNoticesAndSpeechTests) ... [REPAIR/LLM] section=電池組溫度過高
+[REPAIR/LLM] attempt=1 validation=ok, generation=0.000s, validation_time=0.000s
+ok
+test_long_safety_notice_is_never_cut_to_fit_voice_budget (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_reference_followed_by_required_action_is_not_removed (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_reference_with_additional_safety_requirement_is_retained (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_wrapped_warning_is_complete_and_empty_duplicates_disappear (test_repair_optimization.RepairNoticesAndSpeechTests) ... ok
+test_default_startup_prepares_only_document_lookup (test_repair_optimization.StartupWarmupTests) ... [MAIN] 維修檢索預熱完成，耗時 0.001 秒
+ok
+test_optional_full_warmup_and_disable (test_repair_optimization.StartupWarmupTests) ... [MAIN] 維修檢索預熱完成，耗時 0.001 秒
+ok
+test_unavailable_api_does_not_prevent_hmi_startup (test_repair_optimization.StartupWarmupTests) ... [MAIN] 維修檢索預熱失敗，查詢時會再載入：RuntimeError: unavailable
+ok
+test_cancel_terminates_playback_and_releases_lock (test_repair_speech.RepairSpeechTests) ... [REPAIR/TTS] start
+[REPAIR/TTS/TIMING] lock_wait=0.000s, synthesis=0.000s, audio_duration=None, text_chars=2
+[REPAIR/TTS/TIMING] playback=0.000s
+[REPAIR/TTS] end interrupted=True, elapsed=0.001s
+ok
+test_generation_failure_clears_active_state (test_repair_speech.RepairSpeechTests) ... [REPAIR/TTS] start
+[REPAIR/TTS] failed: test failure
+[REPAIR/TTS] end interrupted=False, elapsed=0.000s
+ok
+test_synthesis_timeout_returns_without_later_playback (test_repair_speech.RepairSpeechTests) ... [REPAIR/TTS] start
+[REPAIR/TTS] end interrupted=True, elapsed=1.251s
+[REPAIR/TTS/TIMING] lock_wait=0.000s, synthesis=1.251s, audio_duration=None, text_chars=2
+ok
+test_environment_can_select_whisper_for_one_launch (test_speech_frontend.LauncherModeTests) ... ok
+test_explicit_wtl_overrides_whisper_environment (test_speech_frontend.LauncherModeTests) ... ok
+test_help_and_invalid_options_do_not_start_hmi (test_speech_frontend.LauncherModeTests) ... ok
+test_invalid_environment_is_rejected_before_startup (test_speech_frontend.LauncherModeTests) ... ok
+test_no_argument_still_launches_wtl_and_preserves_existing_flags (test_speech_frontend.LauncherModeTests) ... ok
+test_whisper_flag_is_passed_to_hmi (test_speech_frontend.LauncherModeTests) ... ok
+test_backend_validation_defaults_to_wtl_and_rejects_unknown (test_speech_frontend.SpeechFrontendTests) ... ok
+test_default_wtl_keeps_resident_qwen_lock_audio_and_token_limit (test_speech_frontend.SpeechFrontendTests) ... ok
+test_empty_audio_results_are_preserved_for_both_routes (test_speech_frontend.SpeechFrontendTests) ... ok
+test_full_whisper_does_not_load_projector_or_use_qwen_and_consumes_generator (test_speech_frontend.SpeechFrontendTests) ... ok
+test_full_whisper_warmup_completes_decoder_without_projector (test_speech_frontend.SpeechFrontendTests) ... ok
+test_lazy_whisper_failure_reaches_existing_retry_handler (test_speech_frontend.SpeechFrontendTests) ... ok
+test_wtl_honors_existing_token_limit_override (test_speech_frontend.SpeechFrontendTests) ... ok
+test_wtl_warmup_still_only_projects_audio (test_speech_frontend.SpeechFrontendTests) ... ok
+test_named_battery_fault_includes_both_pdf_pages (test_vehicle_fault_indexed_pdf.IndexedPdfRetrievalTests) ... ok
+test_symptom_uses_e5_match_then_pdf_section (test_vehicle_fault_indexed_pdf.IndexedPdfRetrievalTests) ... ok
+test_ambiguous_pump_keeps_two_sections_separate (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_battery_temperature_uses_complete_battery_section (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_brake_fault_alias_uses_original (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_can_warning_keeps_direct_answer (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_normalization_cannot_erase_a_specific_symptom (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_other_overheat_faults_keep_their_own_sections (test_vehicle_fault_retrieval.VehicleFaultRetrievalTests) ... ok
+test_acronyms_and_genuine_bilingual_commands_keep_content_without_retry (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_alternate_decoder_failure_preserves_first_result (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 結果疑似重複或無效，補以 en 辨識並比較品質
+[Whisper] 補辨識失敗，保留首個結果：RuntimeError: alternate failed
+ok
+test_chinese_and_english_auto_detections_do_not_repeat_asr (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_chinese_english_mixed_text_numbers_and_units_are_retained (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_detected_korean_uses_chinese_when_chinese_score_is_higher (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko；中英皆解碼比較，先以 zh 辨識
+[Whisper] 語言偵測異常，補以 en 辨識並比較品質
+[Whisper] 採用 zh；無重複=True，avg_logprob=-inf
+ok
+test_detected_korean_uses_english_when_english_score_is_higher (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko；中英皆解碼比較，先以 en 辨識
+[Whisper] 語言偵測異常，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+ok
+test_empty_or_failed_next_recording_clears_previous_language (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_explicit_chinese_or_english_is_not_changed (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_explicit_foreign_language_is_rejected_before_asr (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_foreign_detection_can_choose_chinese_when_english_detector_score_is_higher (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ca；中英皆解碼比較，先以 en 辨識
+[Whisper] 語言偵測異常，補以 zh 辨識並比較品質
+[Whisper] 採用 zh；無重複=True，avg_logprob=-0.300
+ok
+test_foreign_detection_compares_both_and_retains_good_chinese (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ca；中英皆解碼比較，先以 zh 辨識
+[Whisper] 語言偵測異常，補以 en 辨識並比較品質
+[Whisper] 採用 zh；無重複=True，avg_logprob=-0.300
+ok
+test_foreign_letters_after_forced_retry_are_not_forwarded (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko；中英皆解碼比較，先以 en 辨識
+[Whisper] 語言偵測異常，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+[Whisper] 結果包含非中英語系文字，請重新錄音
+ok
+test_foreign_script_is_rejected_even_with_supported_metadata (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 結果疑似重複或無效，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+[Whisper] 結果包含非中英語系文字，請重新錄音
+[Whisper] 結果疑似重複或無效，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+[Whisper] 結果包含非中英語系文字，請重新錄音
+[Whisper] 結果疑似重複或無效，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+[Whisper] 結果包含非中英語系文字，請重新錄音
+[Whisper] 結果疑似重複或無效，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+[Whisper] 結果包含非中英語系文字，請重新錄音
+ok
+test_invalid_supported_scores_are_not_selected (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko，沒有可用的中英語言分數，請重新錄音
+ok
+test_missing_probability_list_does_not_guess_a_language (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko，沒有可用的中英語言分數，請重新錄音
+ok
+test_missing_supported_language_scores_returns_empty_for_rerecording (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko，沒有可用的中英語言分數，請重新錄音
+ok
+test_repetition_is_detected_without_decoder_metrics (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 結果疑似重複或無效，補以 en 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+ok
+test_reported_open_window_beats_fluent_wrong_chinese_despite_detector_scores (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ca；中英皆解碼比較，先以 zh 辨識
+[Whisper] 語言偵測異常，補以 en 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-0.460
+ok
+test_reported_sunroof_recording_prefers_clean_english_over_repetitive_chinese (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ca；中英皆解碼比較，先以 zh 辨識
+[Whisper] 語言偵測異常，補以 en 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-0.471
+ok
+test_selected_english_reaches_hmi_normalization_and_english_fixed_reply (test_whisper_bilingual.BilingualWhisperTests) ... ok
+test_unlikely_alternate_does_not_win_just_by_avoiding_repetition (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 結果疑似重複或無效，補以 en 辨識並比較品質
+[Whisper] 採用 zh；無重複=False，avg_logprob=-0.300
+ok
+test_warmup_uses_same_bilingual_restriction (test_whisper_bilingual.BilingualWhisperTests) ... [Whisper] 偵測為 ko；中英皆解碼比較，先以 en 辨識
+[Whisper] 語言偵測異常，補以 zh 辨識並比較品質
+[Whisper] 採用 en；無重複=True，avg_logprob=-inf
+ok
+
+----------------------------------------------------------------------
+Ran 126 tests in 3.966s
+
+OK

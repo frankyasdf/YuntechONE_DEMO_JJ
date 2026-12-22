@@ -1,0 +1,942 @@
+[
+  {
+    "reference": "打開全部車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T001",
+    "audio_file": "audio/T001.wav"
+  },
+  {
+    "reference": "請幫我開啟所有車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T002",
+    "audio_file": "audio/T002.wav"
+  },
+  {
+    "reference": "把所有窗戶打開。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T003",
+    "audio_file": "audio/T003.wav"
+  },
+  {
+    "reference": "關閉全部車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T004",
+    "audio_file": "audio/T004.wav"
+  },
+  {
+    "reference": "請幫我關上所有車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T005",
+    "audio_file": "audio/T005.wav"
+  },
+  {
+    "reference": "把所有窗戶關掉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.all.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T006",
+    "audio_file": "audio/T006.wav"
+  },
+  {
+    "reference": "打開左邊車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T007",
+    "audio_file": "audio/T007.wav"
+  },
+  {
+    "reference": "請幫我開啟左側車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T008",
+    "audio_file": "audio/T008.wav"
+  },
+  {
+    "reference": "把左邊的窗戶打開。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T009",
+    "audio_file": "audio/T009.wav"
+  },
+  {
+    "reference": "關閉左邊車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T010",
+    "audio_file": "audio/T010.wav"
+  },
+  {
+    "reference": "請幫我關上左側車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T011",
+    "audio_file": "audio/T011.wav"
+  },
+  {
+    "reference": "把左邊的窗戶關掉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.left.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T012",
+    "audio_file": "audio/T012.wav"
+  },
+  {
+    "reference": "打開右邊車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T013",
+    "audio_file": "audio/T013.wav"
+  },
+  {
+    "reference": "請幫我開啟右側車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T014",
+    "audio_file": "audio/T014.wav"
+  },
+  {
+    "reference": "把右邊的窗戶打開。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T015",
+    "audio_file": "audio/T015.wav"
+  },
+  {
+    "reference": "關閉右邊車窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T016",
+    "audio_file": "audio/T016.wav"
+  },
+  {
+    "reference": "請幫我關上右側車窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T017",
+    "audio_file": "audio/T017.wav"
+  },
+  {
+    "reference": "把右邊的窗戶關掉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.window.right.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T018",
+    "audio_file": "audio/T018.wav"
+  },
+  {
+    "reference": "打開天窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T019",
+    "audio_file": "audio/T019.wav"
+  },
+  {
+    "reference": "請幫我開啟天窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T020",
+    "audio_file": "audio/T020.wav"
+  },
+  {
+    "reference": "把天窗打開一下。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "open"
+      }
+    },
+    "id": "T021",
+    "audio_file": "audio/T021.wav"
+  },
+  {
+    "reference": "關閉天窗。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T022",
+    "audio_file": "audio/T022.wav"
+  },
+  {
+    "reference": "請幫我關上天窗。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T023",
+    "audio_file": "audio/T023.wav"
+  },
+  {
+    "reference": "把天窗關掉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.sunroof.set",
+      "arguments": {
+        "action": "close"
+      }
+    },
+    "id": "T024",
+    "audio_file": "audio/T024.wav"
+  },
+  {
+    "reference": "開啟近燈。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T025",
+    "audio_file": "audio/T025.wav"
+  },
+  {
+    "reference": "請幫我打開近光燈。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T026",
+    "audio_file": "audio/T026.wav"
+  },
+  {
+    "reference": "把車燈打開。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T027",
+    "audio_file": "audio/T027.wav"
+  },
+  {
+    "reference": "關閉近燈。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T028",
+    "audio_file": "audio/T028.wav"
+  },
+  {
+    "reference": "請幫我關掉近光燈。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T029",
+    "audio_file": "audio/T029.wav"
+  },
+  {
+    "reference": "把車燈關上。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.low_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T030",
+    "audio_file": "audio/T030.wav"
+  },
+  {
+    "reference": "開啟遠燈。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T031",
+    "audio_file": "audio/T031.wav"
+  },
+  {
+    "reference": "請幫我打開遠光燈。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T032",
+    "audio_file": "audio/T032.wav"
+  },
+  {
+    "reference": "把遠燈打開一下。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": true
+      }
+    },
+    "id": "T033",
+    "audio_file": "audio/T033.wav"
+  },
+  {
+    "reference": "關閉遠燈。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T034",
+    "audio_file": "audio/T034.wav"
+  },
+  {
+    "reference": "請幫我關掉遠光燈。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T035",
+    "audio_file": "audio/T035.wav"
+  },
+  {
+    "reference": "把遠燈關上。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "vehicle.light.high_beam.set",
+      "arguments": {
+        "enabled": false
+      }
+    },
+    "id": "T036",
+    "audio_file": "audio/T036.wav"
+  },
+  {
+    "reference": "調高音量。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T037",
+    "audio_file": "audio/T037.wav"
+  },
+  {
+    "reference": "請把音量提高一點。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T038",
+    "audio_file": "audio/T038.wav"
+  },
+  {
+    "reference": "把聲音調大一點。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T039",
+    "audio_file": "audio/T039.wav"
+  },
+  {
+    "reference": "調低音量。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T040",
+    "audio_file": "audio/T040.wav"
+  },
+  {
+    "reference": "請把音量降低一點。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T041",
+    "audio_file": "audio/T041.wav"
+  },
+  {
+    "reference": "把聲音調小一點。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T042",
+    "audio_file": "audio/T042.wav"
+  },
+  {
+    "reference": "開啟靜音。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "id": "T043",
+    "audio_file": "audio/T043.wav"
+  },
+  {
+    "reference": "請把音量關掉。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "id": "T044",
+    "audio_file": "audio/T044.wav"
+  },
+  {
+    "reference": "把聲音關閉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "mute"
+      }
+    },
+    "id": "T045",
+    "audio_file": "audio/T045.wav"
+  },
+  {
+    "reference": "取消靜音。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "id": "T046",
+    "audio_file": "audio/T046.wav"
+  },
+  {
+    "reference": "請幫我解除靜音。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "id": "T047",
+    "audio_file": "audio/T047.wav"
+  },
+  {
+    "reference": "把靜音關掉。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "audio.volume.set",
+      "arguments": {
+        "action": "unmute"
+      }
+    },
+    "id": "T048",
+    "audio_file": "audio/T048.wav"
+  },
+  {
+    "reference": "開啟冷氣。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "id": "T049",
+    "audio_file": "audio/T049.wav"
+  },
+  {
+    "reference": "請幫我打開空調。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "id": "T050",
+    "audio_file": "audio/T050.wav"
+  },
+  {
+    "reference": "把冷氣打開一下。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "on"
+      }
+    },
+    "id": "T051",
+    "audio_file": "audio/T051.wav"
+  },
+  {
+    "reference": "關閉冷氣。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "id": "T052",
+    "audio_file": "audio/T052.wav"
+  },
+  {
+    "reference": "請幫我關掉空調。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "id": "T053",
+    "audio_file": "audio/T053.wav"
+  },
+  {
+    "reference": "把冷氣關上。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.ac.set",
+      "arguments": {
+        "action": "off"
+      }
+    },
+    "id": "T054",
+    "audio_file": "audio/T054.wav"
+  },
+  {
+    "reference": "調高風量。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T055",
+    "audio_file": "audio/T055.wav"
+  },
+  {
+    "reference": "請把風量提高一點。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T056",
+    "audio_file": "audio/T056.wav"
+  },
+  {
+    "reference": "把風量調大一點。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "increase"
+      }
+    },
+    "id": "T057",
+    "audio_file": "audio/T057.wav"
+  },
+  {
+    "reference": "調低風量。",
+    "group": "supported",
+    "variant": 1,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T058",
+    "audio_file": "audio/T058.wav"
+  },
+  {
+    "reference": "請把風量降低一點。",
+    "group": "supported",
+    "variant": 2,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T059",
+    "audio_file": "audio/T059.wav"
+  },
+  {
+    "reference": "把風量調小一點。",
+    "group": "supported",
+    "variant": 3,
+    "expected_skill": {
+      "skill": "climate.fan.set",
+      "arguments": {
+        "action": "decrease"
+      }
+    },
+    "id": "T060",
+    "audio_file": "audio/T060.wav"
+  },
+  {
+    "reference": "不要打開車窗。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T061",
+    "audio_file": "audio/T061.wav"
+  },
+  {
+    "reference": "不要關閉天窗。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T062",
+    "audio_file": "audio/T062.wav"
+  },
+  {
+    "reference": "別開啟遠燈。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T063",
+    "audio_file": "audio/T063.wav"
+  },
+  {
+    "reference": "不用調高音量。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T064",
+    "audio_file": "audio/T064.wav"
+  },
+  {
+    "reference": "不要把左邊車窗打開。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T065",
+    "audio_file": "audio/T065.wav"
+  },
+  {
+    "reference": "別把右邊車窗關掉。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T066",
+    "audio_file": "audio/T066.wav"
+  },
+  {
+    "reference": "不必開啟冷氣。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T067",
+    "audio_file": "audio/T067.wav"
+  },
+  {
+    "reference": "不要降低風量。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T068",
+    "audio_file": "audio/T068.wav"
+  },
+  {
+    "reference": "不用關閉近燈。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T069",
+    "audio_file": "audio/T069.wav"
+  },
+  {
+    "reference": "不要取消靜音。",
+    "group": "negation",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T070",
+    "audio_file": "audio/T070.wav"
+  },
+  {
+    "reference": "開啟視訊會議。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T071",
+    "audio_file": "audio/T071.wav"
+  },
+  {
+    "reference": "關閉視訊會議。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T072",
+    "audio_file": "audio/T072.wav"
+  },
+  {
+    "reference": "打開座椅按摩。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T073",
+    "audio_file": "audio/T073.wav"
+  },
+  {
+    "reference": "關閉座椅加熱。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T074",
+    "audio_file": "audio/T074.wav"
+  },
+  {
+    "reference": "請幫我打開雨刷。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T075",
+    "audio_file": "audio/T075.wav"
+  },
+  {
+    "reference": "把後車廂打開。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T076",
+    "audio_file": "audio/T076.wav"
+  },
+  {
+    "reference": "開啟自動停車。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T077",
+    "audio_file": "audio/T077.wav"
+  },
+  {
+    "reference": "把方向盤加熱打開。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T078",
+    "audio_file": "audio/T078.wav"
+  },
+  {
+    "reference": "請幫我播放音樂。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T079",
+    "audio_file": "audio/T079.wav"
+  },
+  {
+    "reference": "打開定速巡航。",
+    "group": "unsupported",
+    "variant": null,
+    "expected_skill": null,
+    "id": "T080",
+    "audio_file": "audio/T080.wav"
+  }
+]

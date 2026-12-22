@@ -1,0 +1,182 @@
+[
+  {
+    "question": "進入檔位失敗",
+    "tier": "easy",
+    "best_rerank_score": 0.36962890625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "車子不能切換R檔",
+    "tier": "easy",
+    "best_rerank_score": 0.6455078125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "風扇完全沒反應",
+    "tier": "easy",
+    "best_rerank_score": 0.5830078125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "風扇一直不工作",
+    "tier": "easy",
+    "best_rerank_score": 0.7509765625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "動力系統冷卻泵故障",
+    "tier": "easy",
+    "best_rerank_score": 0.7021484375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "電池組水泵沒有工作",
+    "tier": "easy",
+    "best_rerank_score": 0.826171875,
+    "has_target_in_context": true
+  },
+  {
+    "question": "車載充電溫度異常",
+    "tier": "easy",
+    "best_rerank_score": 0.10211181640625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "DC模組發熱異常",
+    "tier": "easy",
+    "best_rerank_score": 0.03271484375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "MCU溫度異常",
+    "tier": "easy",
+    "best_rerank_score": 0.6318359375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "馬達熱故障",
+    "tier": "easy",
+    "best_rerank_score": 0.4892578125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "電池包發燒",
+    "tier": "easy",
+    "best_rerank_score": 0.06695556640625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "車子煞不住",
+    "tier": "easy",
+    "best_rerank_score": 0.38623046875,
+    "has_target_in_context": true
+  },
+  {
+    "question": "踩油門車不動",
+    "tier": "easy",
+    "best_rerank_score": 0.397216796875,
+    "has_target_in_context": true
+  },
+  {
+    "question": "電流異常過大",
+    "tier": "easy",
+    "best_rerank_score": 0.63427734375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "進入黨位失敗",
+    "tier": "easy",
+    "best_rerank_score": 0.0012645721435546875,
+    "has_target_in_context": true
+  },
+  {
+    "question": "引擎蓋裡好像有東西一直轉不停，好吵",
+    "tier": "hard",
+    "best_rerank_score": 0.007549285888671875,
+    "has_target_in_context": true
+  },
+  {
+    "question": "覺得散熱那邊卡住了，聲音怪怪的",
+    "tier": "hard",
+    "best_rerank_score": 0.004520416259765625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "動力系統好像沒有在散熱，開一下就跳保護",
+    "tier": "hard",
+    "best_rerank_score": 0.0142822265625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "電池區塊好像循環停掉了",
+    "tier": "hard",
+    "best_rerank_score": 0.00701141357421875,
+    "has_target_in_context": false
+  },
+  {
+    "question": "車上充電系統充一半就自動斷電",
+    "tier": "hard",
+    "best_rerank_score": 0.312255859375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "低壓供電模組好像快壞了，儀表閃爍",
+    "tier": "hard",
+    "best_rerank_score": 0.004505157470703125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "馬達控制的核心零件是不是燒掉了",
+    "tier": "hard",
+    "best_rerank_score": 0.007965087890625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "馬達那邊摸起來燙到不行",
+    "tier": "hard",
+    "best_rerank_score": 0.049224853515625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "電池感覺快要冒煙了",
+    "tier": "hard",
+    "best_rerank_score": 0.0062408447265625,
+    "has_target_in_context": true
+  },
+  {
+    "question": "緊急狀況踩剎車完全沒有反應，超危險",
+    "tier": "hard",
+    "best_rerank_score": 0.0135345458984375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "排到前進檔儀表卻顯示空檔",
+    "tier": "hard",
+    "best_rerank_score": 0.07989501953125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "檔位卡住切不過去",
+    "tier": "hard",
+    "best_rerank_score": 0.06085205078125,
+    "has_target_in_context": true
+  },
+  {
+    "question": "加速時系統好像有過載保護跳出來",
+    "tier": "hard",
+    "best_rerank_score": 0.00881195068359375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "油門踩到底車子完全沒反應，像斷電一樣",
+    "tier": "hard",
+    "best_rerank_score": 0.478271484375,
+    "has_target_in_context": true
+  },
+  {
+    "question": "才剛啟動車子就完全沒力，很像沒通電",
+    "tier": "hard",
+    "best_rerank_score": 0.0982666015625,
+    "has_target_in_context": true
+  }
+]

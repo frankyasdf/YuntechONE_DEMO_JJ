@@ -1,0 +1,28 @@
+{
+  "created_at": "2026-09-24T22:59:42+0800",
+  "scope": "Existing OCR index -> Unlimited-OCR app.chat_submit; not OCR character accuracy",
+  "source_file": "故障查修.pdf",
+  "questions": 10,
+  "vector_dir": "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step",
+  "model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "min_rerank_score": 0.25,
+  "n_ctx": 8192,
+  "rag_context_chars": 7000,
+  "generation": "Original app fast defaults; seed set to 42 before each question",
+  "allow_general_answer": false,
+  "reference_answer": null,
+  "dataset_limitations": "Existing AI-authored regression questions, not independent human ground truth",
+  "sha256": {
+    "/home/nvidia/Unlimited-OCR/app.py": "f5a518c8a0bc19eb54ea7a15222a2bc4552106e292f8ce32f132358848a5fee0",
+    "/home/nvidia/Unlimited-OCR/local_llm.py": "c4bf131cf8dd11830c87de1e6c8c034f3a67dd60d1e7d55180ec2f2568629582",
+    "/home/nvidia/Unlimited-OCR/rag_chat_engine.py": "c13987f7ca94cfc64d9c31ce981043a8d3f80fce495bb875186c9efe40e10fd0",
+    "/home/nvidia/Unlimited-OCR/rag_search_reranker.py": "08c8c0f3663e577c91c6a0c5dfe0742f2f704049b4c5a6fd779d3998822c2e7e",
+    "/home/nvidia/Unlimited-OCR/rag_benchmark_questions_50.json": "a33143073f87db27ac68debed889e2d6c407756d0484f045af2537934cfb7d17",
+    "/home/nvidia/Unlimited-OCR/rag_benchmark_questions_hard.json": "a6638ed1419beede645d0b27f7a3b8aecf1ffeae1328d31515a4ff9c06243ecf",
+    "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step/index_manifest.json": "d53d908409b1635e30ce1c1fc1a22c3cc0f24bd896a6b30fc25d3063ab675a8c",
+    "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step/chunk_metadata.jsonl": "ae2b92996cbb120787e5bc305fb69602de85b81e7eb1f0bf5fa375bd4e7267c8",
+    "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step/chunk.index": "a65942ce4aafc41c523814ae5e5a255fd81f2b56fc05c553705aa5209bd17837",
+    "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step/document_metadata.jsonl": "113fb229763fcad50acd4bdc6db6241b65e5a1f244996eddc505a22006c3d5c6",
+    "/home/nvidia/YuntechONE_DEMO_JJ/RAG/vector_toc_step/document.index": "85de4f9a650ebd8860dc0eea754fa89d89e7d8445ca600104e92d19e7e2db2b0"
+  }
+}

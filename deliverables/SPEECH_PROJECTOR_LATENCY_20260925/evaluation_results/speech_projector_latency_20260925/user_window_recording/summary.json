@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-09-25T08:27:00.803179+00:00",
+  "purpose": "audio file to transcript ready for LLM; production SpeechQwenDecoder versus full Whisper ASR",
+  "comparison_note": "Whisper baseline uses the settings retained in demov4.2_orin.py transcribe_fast; current main loop uses SpeechQwenDecoder",
+  "whisper_model": "/home/nvidia/YuntechONE_DEMO_JJ/Whisper_Models/faster-whisper-medium",
+  "qwen_model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "projector": "/home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors",
+  "runs_per_audio": 6,
+  "warmup_runs_per_audio": 1,
+  "measured_runs": 5,
+  "by_audio": {
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery3_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2181.4251774107106,
+      "projector_mean_ms": 1207.3633295949548,
+      "saved_mean_ms": 974.0618478157558,
+      "reduction_pct": 44.652544488000245,
+      "speedup_x": 1.8067677922125838
+    }
+  },
+  "pooled": {
+    "original_mean_ms": 2181.4251774107106,
+    "projector_mean_ms": 1207.3633295949548,
+    "saved_mean_ms": 974.0618478157558,
+    "reduction_pct": 44.652544488000245,
+    "speedup_x": 1.8067677922125838
+  }
+}

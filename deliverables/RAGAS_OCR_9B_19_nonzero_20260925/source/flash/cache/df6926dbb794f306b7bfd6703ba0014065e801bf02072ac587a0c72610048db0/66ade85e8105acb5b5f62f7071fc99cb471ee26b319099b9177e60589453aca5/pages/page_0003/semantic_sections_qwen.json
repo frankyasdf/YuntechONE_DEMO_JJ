@@ -1,0 +1,12 @@
+{
+  "detector_version": 1,
+  "page_sha256": "af6c2d2266579fb227c8fa65aaf1d746b1ee79f5a19c20714ddefa476361de38",
+  "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "headings": [
+    {
+      "start_line": 2,
+      "level": 1,
+      "title": "4.4 結案條件"
+    }
+  ]
+}

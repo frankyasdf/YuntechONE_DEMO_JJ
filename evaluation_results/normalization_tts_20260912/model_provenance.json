@@ -1,0 +1,21 @@
+{
+  "hardware": "EAC-6000 - Orin NX 16GB Super",
+  "models": [
+    {
+      "path": "/home/nvidia/YuntechONE_DEMO_JJ/TTS_Models/PrimeTTS/v2_mbistft_16k/primetts_v2_xinran.onnx",
+      "bytes": 110422467,
+      "sha256": "1c679ef219ac0fd675c24eab8175f48b7fcd43cfe55e9cb88f7ff8fb3eaf1579"
+    },
+    {
+      "path": "/home/nvidia/YuntechONE_DEMO_JJ/Whisper_Models/faster-whisper-medium/model.bin",
+      "bytes": 1527906378,
+      "sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae"
+    },
+    {
+      "path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+      "bytes": 1435238656,
+      "sha256": "1885b3a9195f8cc09da9a7a7a75afdc1e8d5cbf9fc4a499c3961dddea37098ac"
+    }
+  ],
+  "recorded_at": "2026-09-12T13:52:14+0800"
+}

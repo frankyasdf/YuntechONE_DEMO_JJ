@@ -1,0 +1,5 @@
+{
+  "source_sha256": "edf8518922d114caa7f3ba7399e89895d0b437a7df4013941f19b82257dd8218",
+  "projector_device": "cpu",
+  "note": "One warmup and three measured runs per audio. Encoder includes to_cpu transfer; projector includes feature slicing and numpy conversion. Qwen includes prefill, generation and cleanup. No classification or answer generation."
+}

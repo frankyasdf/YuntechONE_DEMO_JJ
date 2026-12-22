@@ -1,0 +1,30 @@
+{
+  "n": 15,
+  "before_command_correct": 15,
+  "after_command_correct": 15,
+  "corrected_ids": [],
+  "regressed_ids": [],
+  "supported_n": 10,
+  "supported_skill_correct": 10,
+  "unsupported_skill_emission_ids": [],
+  "reference_characters": 70,
+  "before_exact_correct": 15,
+  "before_cer": 0.0,
+  "after_exact_correct": 9,
+  "after_cer": 0.17142857142857143,
+  "whisper_seconds": {
+    "mean": 2.4956865730074544,
+    "median": 2.367214843048714,
+    "min": 2.2626105519011617,
+    "max": 4.358820430003107,
+    "first": 4.358820430003107
+  },
+  "qwen_seconds": {
+    "mean": 3.723449738804872,
+    "median": 3.6584392450749874,
+    "min": 3.305771256913431,
+    "max": 4.220108167966828,
+    "first": 4.220108167966828
+  },
+  "command_accuracy_percentage_point_change": 0.0
+}

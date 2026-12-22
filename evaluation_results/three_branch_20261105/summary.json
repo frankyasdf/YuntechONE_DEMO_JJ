@@ -1,0 +1,50 @@
+[
+  {
+    "branch": "control",
+    "backend": "wtl",
+    "asr_s": 1.3840654759745423,
+    "classify_s": 4.1729086436486496,
+    "branch_s": 0.001527536039551099,
+    "total_s": 5.5585016556627425
+  },
+  {
+    "branch": "control",
+    "backend": "whisper",
+    "asr_s": 2.35623835430791,
+    "classify_s": 4.273397978007172,
+    "branch_s": 0.0012724363865951698,
+    "total_s": 6.630908768701677
+  },
+  {
+    "branch": "repair",
+    "backend": "wtl",
+    "asr_s": 1.5325027389917523,
+    "classify_s": 3.8566673330108947,
+    "branch_s": 2.4199688429944217,
+    "total_s": 7.809138914997068
+  },
+  {
+    "branch": "repair",
+    "backend": "whisper",
+    "asr_s": 2.421962917976392,
+    "classify_s": 4.181652633007616,
+    "branch_s": 0.04783016536384821,
+    "total_s": 6.6514457163478555
+  },
+  {
+    "branch": "conversation",
+    "backend": "wtl",
+    "asr_s": 1.5109992082774018,
+    "classify_s": 4.52106515399646,
+    "branch_s": 1.7056871860598524,
+    "total_s": 7.737751548333715
+  },
+  {
+    "branch": "conversation",
+    "backend": "whisper",
+    "asr_s": 2.3610894276450076,
+    "classify_s": 3.9607051056809723,
+    "branch_s": 1.606413347646594,
+    "total_s": 7.9282078809725745
+  }
+]

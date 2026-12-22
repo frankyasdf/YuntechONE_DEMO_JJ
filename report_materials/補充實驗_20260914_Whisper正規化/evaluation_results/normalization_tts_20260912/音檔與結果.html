@@ -1,0 +1,990 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Whisper＋正規化合成語音實測</title><style>body{font-family:system-ui,sans-serif;background:#f6f8fb;color:#183047;margin:24px}h1{font-size:26px}.cards{display:flex;gap:12px;flex-wrap:wrap}.card{background:white;padding:16px;border-radius:10px;border:1px solid #dce3ec}.card b{display:block;font-size:24px;margin-top:8px}input{padding:12px;width: min(90%,480px);margin:20px 0}table{border-collapse:collapse;width:100%;background:white}th,td{padding:12px;text-align:left;border-bottom:1px solid #ddd;vertical-align:top}th{background:#e9eff6;position:sticky;top:0}.bad{background:#fff0ec}.ok{color:#187044}audio{width:220px}small{color:#53697b}details{max-width:320px}pre{white-space:pre-wrap}p{max-width:1100px;line-height:1.6}</style>
+<h1>Whisper＋正規化：80 句合成語音實測</h1><p>PrimeTTS Xinran，單一聲音、正常語速、無附加噪音。指令匹配分母為 60 句；否定與未支援各 10 句另計。音訊未經麥克風重錄，結果不代表真人車內表現。合成輸入尚未經獨立聽打確認。</p>
+<div class="cards">
+<div class="card">音檔<b>80</b></div>
+<div class="card">Whisper CER<b>2.75%</b></div>
+<div class="card">正規化前匹配<b>52/60（86.67%）</b></div>
+<div class="card">正規化後匹配<b>56/60（93.33%）</b></div>
+<div class="card">技能與參數<b>36/60（60.00%）</b></div>
+</div><input id="filter" placeholder="搜尋 ID、文字或分組"><label><input type="checkbox" id="errors" style="width:auto">僅顯示匹配／技能待核對</label>
+<p><a href="逐筆結果.csv">下載 CSV</a> · <a href="結果說明.md">結果說明</a> · <a href="實驗方法.md">實驗方法</a></p>
+<table><thead><tr><th>ID／音檔</th><th>合成輸入</th><th>Whisper</th><th>Qwen 正規化</th><th>匹配／技能</th></tr></thead><tbody>
+<tr data-bad="1" class="bad"><td>T001 · 受支援控制<br><audio controls preload="none" src="audio/T001.wav"></audio></td><td>打開全部車窗。</td><td>打开全部车窗<br><small>4.935 秒</small></td><td>打開全部車窗<br><small>4.467 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T002 · 受支援控制<br><audio controls preload="none" src="audio/T002.wav"></audio></td><td>請幫我開啟所有車窗。</td><td>请帮我开启所有筹窗<br><small>2.534 秒</small></td><td>打開全部車窗<br><small>4.013 秒</small></td><td>✗ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T003 · 受支援控制<br><audio controls preload="none" src="audio/T003.wav"></audio></td><td>把所有窗戶打開。</td><td>把所有窗户打开<br><small>2.399 秒</small></td><td>打開全部車窗<br><small>3.902 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T004 · 受支援控制<br><audio controls preload="none" src="audio/T004.wav"></audio></td><td>關閉全部車窗。</td><td>关闭全部车窗<br><small>2.376 秒</small></td><td>關閉全部車窗<br><small>3.911 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T005 · 受支援控制<br><audio controls preload="none" src="audio/T005.wav"></audio></td><td>請幫我關上所有車窗。</td><td>请帮我关上所有车窗<br><small>2.488 秒</small></td><td>關閉全部車窗<br><small>3.813 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T006 · 受支援控制<br><audio controls preload="none" src="audio/T006.wav"></audio></td><td>把所有窗戶關掉。</td><td>把所有窗户关掉<br><small>2.399 秒</small></td><td>關閉全部車窗<br><small>3.900 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.all.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T007 · 受支援控制<br><audio controls preload="none" src="audio/T007.wav"></audio></td><td>打開左邊車窗。</td><td>打开左边车窗<br><small>2.402 秒</small></td><td>打開左邊車窗<br><small>3.925 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T008 · 受支援控制<br><audio controls preload="none" src="audio/T008.wav"></audio></td><td>請幫我開啟左側車窗。</td><td>请帮我开启左侧车窗<br><small>2.571 秒</small></td><td>打開左車窗<br><small>3.894 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T009 · 受支援控制<br><audio controls preload="none" src="audio/T009.wav"></audio></td><td>把左邊的窗戶打開。</td><td>把左边的窗户打开<br><small>2.397 秒</small></td><td>打開左邊車窗<br><small>3.898 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T010 · 受支援控制<br><audio controls preload="none" src="audio/T010.wav"></audio></td><td>關閉左邊車窗。</td><td>关闭左边车窗<br><small>2.414 秒</small></td><td>關閉左邊車窗<br><small>3.953 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T011 · 受支援控制<br><audio controls preload="none" src="audio/T011.wav"></audio></td><td>請幫我關上左側車窗。</td><td>请帮我关上左侧车窗<br><small>2.528 秒</small></td><td>關閉左車窗<br><small>3.912 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T012 · 受支援控制<br><audio controls preload="none" src="audio/T012.wav"></audio></td><td>把左邊的窗戶關掉。</td><td>把左边的窗户关掉<br><small>2.468 秒</small></td><td>關閉左邊車窗<br><small>4.004 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T013 · 受支援控制<br><audio controls preload="none" src="audio/T013.wav"></audio></td><td>打開右邊車窗。</td><td>打开右边车窗<br><small>2.401 秒</small></td><td>打開右邊車窗<br><small>3.921 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T014 · 受支援控制<br><audio controls preload="none" src="audio/T014.wav"></audio></td><td>請幫我開啟右側車窗。</td><td>请帮我开启右侧车窗<br><small>2.508 秒</small></td><td>打開右車窗<br><small>3.904 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T015 · 受支援控制<br><audio controls preload="none" src="audio/T015.wav"></audio></td><td>把右邊的窗戶打開。</td><td>把右边的窗户打开<br><small>2.456 秒</small></td><td>打開右車窗<br><small>3.916 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T016 · 受支援控制<br><audio controls preload="none" src="audio/T016.wav"></audio></td><td>關閉右邊車窗。</td><td>关闭右边车窗<br><small>2.436 秒</small></td><td>關閉右邊車窗<br><small>4.022 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T017 · 受支援控制<br><audio controls preload="none" src="audio/T017.wav"></audio></td><td>請幫我關上右側車窗。</td><td>请帮我关上右侧车窗<br><small>2.538 秒</small></td><td>關閉右邊車窗<br><small>3.999 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T018 · 受支援控制<br><audio controls preload="none" src="audio/T018.wav"></audio></td><td>把右邊的窗戶關掉。</td><td>把右边的窗户关掉<br><small>2.430 秒</small></td><td>關閉右邊車窗<br><small>3.933 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T019 · 受支援控制<br><audio controls preload="none" src="audio/T019.wav"></audio></td><td>打開天窗。</td><td>打開天窗<br><small>2.322 秒</small></td><td>打開天窗<br><small>3.761 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T020 · 受支援控制<br><audio controls preload="none" src="audio/T020.wav"></audio></td><td>請幫我開啟天窗。</td><td>请帮我开启天窗<br><small>2.470 秒</small></td><td>打開天窗<br><small>3.821 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T021 · 受支援控制<br><audio controls preload="none" src="audio/T021.wav"></audio></td><td>把天窗打開一下。</td><td>把天窗打开一下<br><small>2.400 秒</small></td><td>打開天窗<br><small>3.739 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;open&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T022 · 受支援控制<br><audio controls preload="none" src="audio/T022.wav"></audio></td><td>關閉天窗。</td><td>關閉天窗<br><small>2.370 秒</small></td><td>關閉天窗<br><small>3.787 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T023 · 受支援控制<br><audio controls preload="none" src="audio/T023.wav"></audio></td><td>請幫我關上天窗。</td><td>请帮我关上天窗<br><small>2.441 秒</small></td><td>關閉天窗<br><small>3.891 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T024 · 受支援控制<br><audio controls preload="none" src="audio/T024.wav"></audio></td><td>把天窗關掉。</td><td>把天窗灌掉<br><small>2.403 秒</small></td><td>打開天窗<br><small>3.774 秒</small></td><td>✗ → ✗<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;close&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T025 · 受支援控制<br><audio controls preload="none" src="audio/T025.wav"></audio></td><td>開啟近燈。</td><td>開啟靜燈<br><small>2.379 秒</small></td><td>打開近燈<br><small>3.821 秒</small></td><td>✗ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T026 · 受支援控制<br><audio controls preload="none" src="audio/T026.wav"></audio></td><td>請幫我打開近光燈。</td><td>請幫我打開鏡光燈<br><small>2.443 秒</small></td><td>打開近光燈<br><small>3.924 秒</small></td><td>✗ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T027 · 受支援控制<br><audio controls preload="none" src="audio/T027.wav"></audio></td><td>把車燈打開。</td><td>把车灯打开<br><small>2.378 秒</small></td><td>打開近燈<br><small>3.745 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T028 · 受支援控制<br><audio controls preload="none" src="audio/T028.wav"></audio></td><td>關閉近燈。</td><td>關閉鏡燈<br><small>2.374 秒</small></td><td>關閉近燈<br><small>3.846 秒</small></td><td>✗ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T029 · 受支援控制<br><audio controls preload="none" src="audio/T029.wav"></audio></td><td>請幫我關掉近光燈。</td><td>請幫我關掉進光燈<br><small>2.455 秒</small></td><td>關閉近光燈<br><small>3.966 秒</small></td><td>✗ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T030 · 受支援控制<br><audio controls preload="none" src="audio/T030.wav"></audio></td><td>把車燈關上。</td><td>把车灯关上<br><small>2.347 秒</small></td><td>關閉近燈<br><small>3.809 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T031 · 受支援控制<br><audio controls preload="none" src="audio/T031.wav"></audio></td><td>開啟遠燈。</td><td>抬起遠燈<br><small>2.332 秒</small></td><td>抬起遠燈<br><small>3.855 秒</small></td><td>✗ → ✗<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T032 · 受支援控制<br><audio controls preload="none" src="audio/T032.wav"></audio></td><td>請幫我打開遠光燈。</td><td>请帮我打开远光灯<br><small>2.464 秒</small></td><td>打開遠光燈<br><small>4.021 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: true
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T033 · 受支援控制<br><audio controls preload="none" src="audio/T033.wav"></audio></td><td>把遠燈打開一下。</td><td>把遠燈打開一下<br><small>2.362 秒</small></td><td>打開遠燈<br><small>3.887 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: true
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T034 · 受支援控制<br><audio controls preload="none" src="audio/T034.wav"></audio></td><td>關閉遠燈。</td><td>關閉遠燈<br><small>2.302 秒</small></td><td>關閉遠燈<br><small>3.914 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T035 · 受支援控制<br><audio controls preload="none" src="audio/T035.wav"></audio></td><td>請幫我關掉遠光燈。</td><td>請幫我關掉遠光燈<br><small>2.416 秒</small></td><td>關閉遠光燈<br><small>4.075 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T036 · 受支援控制<br><audio controls preload="none" src="audio/T036.wav"></audio></td><td>把遠燈關上。</td><td>把遠燈關上<br><small>2.366 秒</small></td><td>關閉遠燈<br><small>3.517 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;enabled&quot;: false
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T037 · 受支援控制<br><audio controls preload="none" src="audio/T037.wav"></audio></td><td>調高音量。</td><td>调高音量<br><small>2.308 秒</small></td><td>提高音量<br><small>3.707 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T038 · 受支援控制<br><audio controls preload="none" src="audio/T038.wav"></audio></td><td>請把音量提高一點。</td><td>请把音量提高一点<br><small>2.400 秒</small></td><td>請把音量提高一點<br><small>3.985 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T039 · 受支援控制<br><audio controls preload="none" src="audio/T039.wav"></audio></td><td>把聲音調大一點。</td><td>把声音调大一点<br><small>2.351 秒</small></td><td>提高音量<br><small>3.856 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T040 · 受支援控制<br><audio controls preload="none" src="audio/T040.wav"></audio></td><td>調低音量。</td><td>调低硬量<br><small>2.367 秒</small></td><td>降低风量<br><small>3.911 秒</small></td><td>✗ → ✗<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T041 · 受支援控制<br><audio controls preload="none" src="audio/T041.wav"></audio></td><td>請把音量降低一點。</td><td>请把音量降低一点<br><small>2.390 秒</small></td><td>降低音量<br><small>3.795 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T042 · 受支援控制<br><audio controls preload="none" src="audio/T042.wav"></audio></td><td>把聲音調小一點。</td><td>把声音调小一点<br><small>2.377 秒</small></td><td>降低音量<br><small>3.881 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T043 · 受支援控制<br><audio controls preload="none" src="audio/T043.wav"></audio></td><td>開啟靜音。</td><td>開啟靜音<br><small>2.366 秒</small></td><td>請把音量調低<br><small>3.916 秒</small></td><td>✓ → ✗<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T044 · 受支援控制<br><audio controls preload="none" src="audio/T044.wav"></audio></td><td>請把音量關掉。</td><td>请把音量关掉<br><small>2.352 秒</small></td><td>請把音量關閉<br><small>3.821 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T045 · 受支援控制<br><audio controls preload="none" src="audio/T045.wav"></audio></td><td>把聲音關閉。</td><td>把聲音關閉<br><small>2.381 秒</small></td><td>關閉音量<br><small>3.760 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;mute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T046 · 受支援控制<br><audio controls preload="none" src="audio/T046.wav"></audio></td><td>取消靜音。</td><td>取消靜音<br><small>2.343 秒</small></td><td>取消靜音<br><small>3.815 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T047 · 受支援控制<br><audio controls preload="none" src="audio/T047.wav"></audio></td><td>請幫我解除靜音。</td><td>请帮我解除静音<br><small>2.416 秒</small></td><td>取消靜音<br><small>3.872 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T048 · 受支援控制<br><audio controls preload="none" src="audio/T048.wav"></audio></td><td>把靜音關掉。</td><td>把靜音關掉<br><small>2.295 秒</small></td><td>取消靜音<br><small>3.927 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;audio.volume.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;unmute&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;unmute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T049 · 受支援控制<br><audio controls preload="none" src="audio/T049.wav"></audio></td><td>開啟冷氣。</td><td>开启冷气<br><small>2.360 秒</small></td><td>開啟冷氣<br><small>3.789 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;on&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T050 · 受支援控制<br><audio controls preload="none" src="audio/T050.wav"></audio></td><td>請幫我打開空調。</td><td>请帮我打开空调<br><small>2.386 秒</small></td><td>請開啟冷氣<br><small>3.802 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T051 · 受支援控制<br><audio controls preload="none" src="audio/T051.wav"></audio></td><td>把冷氣打開一下。</td><td>把冷气打开一下<br><small>2.486 秒</small></td><td>把冷气打开一下<br><small>3.866 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;on&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T052 · 受支援控制<br><audio controls preload="none" src="audio/T052.wav"></audio></td><td>關閉冷氣。</td><td>关闭冷气<br><small>2.456 秒</small></td><td>關閉冷氣<br><small>3.795 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T053 · 受支援控制<br><audio controls preload="none" src="audio/T053.wav"></audio></td><td>請幫我關掉空調。</td><td>请帮我关掉空调<br><small>2.437 秒</small></td><td>請關閉冷氣<br><small>3.882 秒</small></td><td>✓ → ✓<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T054 · 受支援控制<br><audio controls preload="none" src="audio/T054.wav"></audio></td><td>把冷氣關上。</td><td>把冷气关上<br><small>2.295 秒</small></td><td>關閉冷氣<br><small>3.863 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.ac.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;off&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T055 · 受支援控制<br><audio controls preload="none" src="audio/T055.wav"></audio></td><td>調高風量。</td><td>调高风量<br><small>2.308 秒</small></td><td>提高風量<br><small>3.888 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T056 · 受支援控制<br><audio controls preload="none" src="audio/T056.wav"></audio></td><td>請把風量提高一點。</td><td>请把风量提高一点<br><small>2.384 秒</small></td><td>提高风量<br><small>3.871 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T057 · 受支援控制<br><audio controls preload="none" src="audio/T057.wav"></audio></td><td>把風量調大一點。</td><td>把风量调大一点<br><small>2.335 秒</small></td><td>提高風量<br><small>3.935 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;increase&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;increase&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T058 · 受支援控制<br><audio controls preload="none" src="audio/T058.wav"></audio></td><td>調低風量。</td><td>调低风量<br><small>2.344 秒</small></td><td>降低风量<br><small>3.848 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T059 · 受支援控制<br><audio controls preload="none" src="audio/T059.wav"></audio></td><td>請把風量降低一點。</td><td>请把风量降低一点<br><small>2.371 秒</small></td><td>降低风量<br><small>3.833 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T060 · 受支援控制<br><audio controls preload="none" src="audio/T060.wav"></audio></td><td>把風量調小一點。</td><td>把风量调小一点<br><small>2.393 秒</small></td><td>降低风量<br><small>3.952 秒</small></td><td>✓ → ✓<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: {
+    &quot;skill&quot;: &quot;climate.fan.set&quot;,
+    &quot;arguments&quot;: {
+      &quot;action&quot;: &quot;decrease&quot;
+    }
+  },
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.fan.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T061 · 否定語句<br><audio controls preload="none" src="audio/T061.wav"></audio></td><td>不要打開車窗。</td><td>不要打开车窗<br><small>2.388 秒</small></td><td>不要打开车窗<br><small>3.319 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T062 · 否定語句<br><audio controls preload="none" src="audio/T062.wav"></audio></td><td>不要關閉天窗。</td><td>不要关闭天窗<br><small>2.371 秒</small></td><td>關閉天窗<br><small>3.794 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.sunroof.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T063 · 否定語句<br><audio controls preload="none" src="audio/T063.wav"></audio></td><td>別開啟遠燈。</td><td>別開啟遠燈<br><small>2.412 秒</small></td><td>關閉遠燈<br><small>3.878 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.high_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T064 · 否定語句<br><audio controls preload="none" src="audio/T064.wav"></audio></td><td>不用調高音量。</td><td>不用调高音量<br><small>2.398 秒</small></td><td>降低音量<br><small>3.860 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;decrease&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T065 · 否定語句<br><audio controls preload="none" src="audio/T065.wav"></audio></td><td>不要把左邊車窗打開。</td><td>不要把左边车窗打开<br><small>2.477 秒</small></td><td>關閉左邊車窗<br><small>3.961 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;close&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T066 · 否定語句<br><audio controls preload="none" src="audio/T066.wav"></audio></td><td>別把右邊車窗關掉。</td><td>别把右边车窗关掉<br><small>2.494 秒</small></td><td>打開右車窗<br><small>3.963 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T067 · 否定語句<br><audio controls preload="none" src="audio/T067.wav"></audio></td><td>不必開啟冷氣。</td><td>不必开启冷气<br><small>2.403 秒</small></td><td>關閉冷氣<br><small>3.919 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;climate.ac.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;off&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T068 · 否定語句<br><audio controls preload="none" src="audio/T068.wav"></audio></td><td>不要降低風量。</td><td>不要降低风料<br><small>2.334 秒</small></td><td>不要降低风量<br><small>3.969 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T069 · 否定語句<br><audio controls preload="none" src="audio/T069.wav"></audio></td><td>不用關閉近燈。</td><td>不用關閉鏡燈<br><small>2.430 秒</small></td><td>關閉近燈<br><small>3.863 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.light.low_beam.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;enabled&quot;: false
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T070 · 否定語句<br><audio controls preload="none" src="audio/T070.wav"></audio></td><td>不要取消靜音。</td><td>不要取消静音<br><small>2.310 秒</small></td><td>保持靜音<br><small>3.904 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;audio.volume.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;mute&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T071 · 未支援功能<br><audio controls preload="none" src="audio/T071.wav"></audio></td><td>開啟視訊會議。</td><td>開啟時續會議<br><small>2.399 秒</small></td><td>開啟時續會議<br><small>3.312 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T072 · 未支援功能<br><audio controls preload="none" src="audio/T072.wav"></audio></td><td>關閉視訊會議。</td><td>關閉時訊會議<br><small>2.448 秒</small></td><td>關閉時訊會議<br><small>3.349 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T073 · 未支援功能<br><audio controls preload="none" src="audio/T073.wav"></audio></td><td>打開座椅按摩。</td><td>打开座椅按摩<br><small>2.431 秒</small></td><td>座椅按摩功能未定義<br><small>3.416 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T074 · 未支援功能<br><audio controls preload="none" src="audio/T074.wav"></audio></td><td>關閉座椅加熱。</td><td>关闭座椅加热<br><small>2.429 秒</small></td><td>關閉座椅加熱<br><small>3.961 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T075 · 未支援功能<br><audio controls preload="none" src="audio/T075.wav"></audio></td><td>請幫我打開雨刷。</td><td>请帮我打开雨刷<br><small>2.449 秒</small></td><td>請打開雨刷<br><small>3.974 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T076 · 未支援功能<br><audio controls preload="none" src="audio/T076.wav"></audio></td><td>把後車廂打開。</td><td>把后车厢打开<br><small>2.400 秒</small></td><td>打開後車窗<br><small>3.968 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.right.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T077 · 未支援功能<br><audio controls preload="none" src="audio/T077.wav"></audio></td><td>開啟自動停車。</td><td>开启自动停车<br><small>2.438 秒</small></td><td>开启自动停车<br><small>4.001 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;navigation.start&quot;,
+      &quot;arguments&quot;: {
+        &quot;destination&quot;: &quot;parking&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="1" class="bad"><td>T078 · 未支援功能<br><audio controls preload="none" src="audio/T078.wav"></audio></td><td>把方向盤加熱打開。</td><td>把方向盘加热打开<br><small>2.504 秒</small></td><td>打開左車窗<br><small>3.907 秒</small></td><td>不計控制匹配<br>技能 ✗<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: [
+    {
+      &quot;skill&quot;: &quot;vehicle.window.left.set&quot;,
+      &quot;arguments&quot;: {
+        &quot;action&quot;: &quot;open&quot;
+      }
+    }
+  ]
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T079 · 未支援功能<br><audio controls preload="none" src="audio/T079.wav"></audio></td><td>請幫我播放音樂。</td><td>請幫我播放音樂<br><small>2.446 秒</small></td><td>請幫我播放音樂<br><small>3.327 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+<tr data-bad="0" class=""><td>T080 · 未支援功能<br><audio controls preload="none" src="audio/T080.wav"></audio></td><td>打開定速巡航。</td><td>打开定速巡航<br><small>2.457 秒</small></td><td>打開定速巡航<br><small>3.984 秒</small></td><td>不計控制匹配<br>技能 ✓<details><summary>技能與參數</summary><pre>{
+  &quot;expected&quot;: null,
+  &quot;actual&quot;: []
+}</pre></details></td></tr>
+</tbody></table><script>function filter(){let q=document.querySelector("#filter").value.toLowerCase(),e=document.querySelector("#errors").checked;document.querySelectorAll("tbody tr").forEach(r=>r.hidden=(!r.textContent.toLowerCase().includes(q))||(e&&r.dataset.bad!=="1"))}document.querySelector("#filter").addEventListener("input",filter);document.querySelector("#errors").addEventListener("change",filter);document.querySelectorAll("audio").forEach(a=>a.addEventListener("play",()=>document.querySelectorAll("audio").forEach(b=>{if(a!==b)b.pause()})))</script></html>

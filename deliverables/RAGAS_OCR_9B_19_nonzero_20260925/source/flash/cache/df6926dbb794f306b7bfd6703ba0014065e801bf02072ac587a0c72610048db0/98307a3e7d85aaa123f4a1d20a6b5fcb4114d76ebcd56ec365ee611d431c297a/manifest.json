@@ -1,0 +1,77 @@
+{
+  "completed_at": "2026-09-24T14:24:03+00:00",
+  "created_at": "2026-08-12T08:09:46+00:00",
+  "document_id": "df6926dbb794f306b7bfd6703ba0014065e801bf02072ac587a0c72610048db0",
+  "file_size": 3769596,
+  "manifest_version": 1,
+  "ocr_config": {
+    "base_size": 1024,
+    "cache_format_version": 1,
+    "crop_mode": true,
+    "dpi": 200,
+    "image_size": 640,
+    "inference_mode": "single_page_gundam",
+    "max_length": 8192,
+    "model": "baidu/Unlimited-OCR",
+    "ngram_window": 128,
+    "no_repeat_ngram_size": 35,
+    "prompt": "<image>document parsing.",
+    "revision": "main",
+    "torch_dtype": "bfloat16"
+  },
+  "ocr_config_hash": "98307a3e7d85aaa123f4a1d20a6b5fcb4114d76ebcd56ec365ee611d431c297a",
+  "page_count": 4,
+  "pages": {
+    "1": {
+      "attempts": 2,
+      "characters": 1190,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:03:59+00:00"
+    },
+    "2": {
+      "attempts": 2,
+      "characters": 997,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:05:33+00:00"
+    },
+    "3": {
+      "attempts": 2,
+      "characters": 862,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:07:04+00:00"
+    },
+    "4": {
+      "attempts": 2,
+      "characters": 570,
+      "extraction_method": "unlimited_ocr",
+      "last_error": null,
+      "status": "done",
+      "updated_at": "2026-09-23T11:07:34+00:00"
+    }
+  },
+  "pdf_metadata": {
+    "format": "PDF 1.7"
+  },
+  "pdf_sha256": "df6926dbb794f306b7bfd6703ba0014065e801bf02072ac587a0c72610048db0",
+  "rag": {
+    "chunk_count": 4,
+    "chunk_overlap": 180,
+    "chunk_size": 1200,
+    "chunks_jsonl": "chunks.jsonl",
+    "document_markdown": "document.md",
+    "document_text": "document.txt",
+    "format_version": 1,
+    "updated_at": "2026-09-24T14:24:03+00:00"
+  },
+  "source_files": [
+    "/home/nvidia/Unlimited-OCR/input/PCB異常處理SOP_v1.pdf"
+  ],
+  "status": "complete",
+  "updated_at": "2026-09-24T14:24:03+00:00"
+}

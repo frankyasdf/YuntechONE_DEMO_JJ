@@ -1,0 +1,40 @@
+
+[1/4] Loading faster-whisper: ./Whisper_Models/faster-whisper-medium
+[1/4] Decoding audio: /home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav
+[1/4] Whisper feature: (180, 1024), 1430.5 ms
+
+[2/4] Loading projector: /home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors
+[2/4] Projected speech: (45, 2048), 27.1 ms
+
+[3/4] Loading GGUF: /home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf
+[3/4] GGUF loaded in 2.10s
+
+[4/4] RESULT
+============================================================================
+DIRECT-ANSWER (single continuous sequence, no intermediate transcript)
+============================================================================
+Audio: /home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav
+Audio duration: 3.584 sec
+
+Answer:
+您好！您提到「溫度過高怎麼辦」，但您沒有提供具體的溫度數值或相關情境（例如：是車內溫度過高、設備溫度過高，還是其他情況？）。
+
+請告訴我更多細節，例如：
+- 您指的是車內溫度過高嗎？
+
+Generated tokens: 64
+Prompt tokens (prefix+speech+suffix): 82
+
+Timing:
+Whisper Encoder + feature : 1430.5 ms
+Projector                 : 27.1 ms
+GGUF model load           : 2.102 sec
+Text prefix decode        : 280.9 ms
+GGUF speech prefill       : 180.4 ms
+Text suffix decode        : 35.6 ms
+Answer generation         : 2382.0 ms
+Warm single-pass total    : 4336.5 ms
+One-shot total            : 10.286 sec
+============================================================================
+
+NOTE: compare 'Warm single-pass total' against test_WTL.py's 'Warm full pipeline total' (Stage1 transcript + Stage2 answer) for the same audio file.

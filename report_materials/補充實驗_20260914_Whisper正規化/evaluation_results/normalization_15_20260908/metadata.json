@@ -1,0 +1,18 @@
+{
+  "asr_load_seconds": 6.3931310650659725,
+  "whisper_model": "faster-whisper-medium",
+  "device": "cuda",
+  "compute_type": "int8_float16",
+  "language": "auto with production fallback",
+  "input": "original WAV, no additional denoising",
+  "reference": "existing JSON, not independently audio-verified",
+  "source_sha256": {
+    "main": "a62a5f8c759cda04febd234a008c46b4c002c8531e0f86e40a152d538d4fe111",
+    "classifier": "c296bc365427e171ff01ee2e2af93e743ac92deef27bc4e93c51f95c27a611d5",
+    "registry": "5e3b2dafb9ce72b2832feb385670adb94f476fca45e02f164f7a2c7fc521ddc3"
+  },
+  "evaluation_script_sha256": "be979604f0cef9721c3dab2529d647f757071ce29530966cf928aab07e7efefa",
+  "qwen_load_seconds": 4.43083020998165,
+  "qwen_n_ctx": 8192,
+  "qwen_model": "Qwen3.5-2B-Q5_K_M.gguf"
+}

@@ -1,0 +1,16 @@
+NvRmMemInitNvmap failed with No such file or directory
+356: Memory Manager Not supported
+
+
+
+****NvRmMemMgrInit failed**** error type: 196626
+
+
+Traceback (most recent call last):
+  File "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/normalization_tts_20260912/evaluate.py", line 313, in <module>
+    globals()[stage]()
+  File "/home/nvidia/YuntechONE_DEMO_JJ/evaluation_results/normalization_tts_20260912/evaluate.py", line 212, in asr
+    model = WhisperModel(str(BASE/'Whisper_Models/faster-whisper-medium'), device='cuda', compute_type='int8_float16', num_workers=1, local_files_only=True)
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/faster_whisper/transcribe.py", line 689, in __init__
+    self.model = ctranslate2.models.Whisper(
+RuntimeError: CUDA failed with error unknown error

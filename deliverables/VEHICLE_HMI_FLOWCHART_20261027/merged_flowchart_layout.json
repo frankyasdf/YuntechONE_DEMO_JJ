@@ -1,0 +1,1106 @@
+{
+  "width": 3400,
+  "height": 1870,
+  "nodes": [
+    {
+      "id": "start",
+      "x": 1580,
+      "y": 140,
+      "w": 320,
+      "h": 70,
+      "title": "開始／系統待命",
+      "lines": [],
+      "shape": "round",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "wake",
+      "x": 110,
+      "y": 350,
+      "w": 330,
+      "h": 80,
+      "title": "喚醒詞偵測",
+      "lines": [
+        "OpenWakeWord"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "manual",
+      "x": 670,
+      "y": 350,
+      "w": 330,
+      "h": 80,
+      "title": "HMI 語音按鍵",
+      "lines": [
+        "手動觸發收音"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "record",
+      "x": 390,
+      "y": 500,
+      "w": 350,
+      "h": 85,
+      "title": "使用者語音輸入",
+      "lines": [
+        "指令錄音 · 16 kHz"
+      ],
+      "shape": "input",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "encoder",
+      "x": 390,
+      "y": 650,
+      "w": 350,
+      "h": 90,
+      "title": "Whisper Medium Encoder",
+      "lines": [
+        "抽取語音特徵 · 1024 維"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "full_decoder",
+      "x": 110,
+      "y": 850,
+      "w": 330,
+      "h": 100,
+      "title": "Whisper Decoder",
+      "lines": [
+        "完整 ASR 解碼為文字"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": true
+    },
+    {
+      "id": "full_text",
+      "x": 110,
+      "y": 1070,
+      "w": 330,
+      "h": 100,
+      "title": "Whisper 轉錄文字",
+      "lines": [
+        "舊版 HMI／對照測試"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": true
+    },
+    {
+      "id": "wtl",
+      "x": 670,
+      "y": 850,
+      "w": 330,
+      "h": 100,
+      "title": "WTL Projector",
+      "lines": [
+        "語音特徵轉接 · 1024 → 2048"
+      ],
+      "shape": "rect",
+      "accent": true,
+      "historical": false
+    },
+    {
+      "id": "decode",
+      "x": 670,
+      "y": 1070,
+      "w": 330,
+      "h": 100,
+      "title": "Qwen 語音解碼成文字",
+      "lines": [
+        "目前 HMI 的辨識路徑"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "clean",
+      "x": 390,
+      "y": 1290,
+      "w": 350,
+      "h": 90,
+      "title": "轉錄文字清理",
+      "lines": [
+        "移除重複文字與異常標點"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "router",
+      "x": 1650,
+      "y": 405,
+      "w": 380,
+      "h": 95,
+      "title": "LLM Router（Qwen）",
+      "lines": [
+        "意圖判斷／工具選擇"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "intent",
+      "x": 1690,
+      "y": 640,
+      "w": 300,
+      "h": 150,
+      "title": "處理類型",
+      "lines": [],
+      "shape": "diamond",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "parse",
+      "x": 1280,
+      "y": 850,
+      "w": 340,
+      "h": 100,
+      "title": "工具呼叫解析與驗證",
+      "lines": [
+        "Skill Router · 參數／規則"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "execute",
+      "x": 1280,
+      "y": 1060,
+      "w": 340,
+      "h": 110,
+      "title": "後端工具執行",
+      "lines": [
+        "CAN 車控／導航／音樂等"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "chat",
+      "x": 1670,
+      "y": 1060,
+      "w": 340,
+      "h": 110,
+      "title": "Qwen 一般對話",
+      "lines": [
+        "生成對話回覆"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "rag",
+      "x": 2140,
+      "y": 850,
+      "w": 340,
+      "h": 110,
+      "title": "RAG 維修手冊檢索",
+      "lines": [
+        "故障名稱／章節比對",
+        "E5＋FAISS＋重排序"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "repair",
+      "x": 2140,
+      "y": 1060,
+      "w": 340,
+      "h": 130,
+      "title": "維修回覆／建議",
+      "lines": [
+        "故障名命中：回覆手冊原文",
+        "症狀問題：Qwen 依據檢索回答",
+        "CAN：來源驗證／回退原文"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "reply",
+      "x": 1650,
+      "y": 1370,
+      "w": 380,
+      "h": 100,
+      "title": "回覆整合／HMI 顯示",
+      "lines": [
+        "語音：回答或工具結果",
+        "CAN：異常名稱＋數值＋建議"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "tts",
+      "x": 1650,
+      "y": 1550,
+      "w": 380,
+      "h": 90,
+      "title": "語音播報（TTS）",
+      "lines": [
+        "PrimeTTS（中）／Piper（英）"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "can_rx",
+      "x": 2850,
+      "y": 350,
+      "w": 350,
+      "h": 85,
+      "title": "接收／解析 CAN 訊框",
+      "lines": [
+        "SocketCAN · 預設 can0"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "can_hmi",
+      "x": 2850,
+      "y": 510,
+      "w": 350,
+      "h": 85,
+      "title": "更新 HMI 即時車況",
+      "lines": [
+        "電池／車速／車門等"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "monitor",
+      "x": 2850,
+      "y": 670,
+      "w": 350,
+      "h": 90,
+      "title": "車況異常監控",
+      "lines": [
+        "門檻／持續時間／遲滯"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "abnormal",
+      "x": 2870,
+      "y": 830,
+      "w": 310,
+      "h": 140,
+      "title": "觸發異常？",
+      "lines": [],
+      "shape": "diamond",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "need_manual",
+      "x": 2870,
+      "y": 1050,
+      "w": 310,
+      "h": 140,
+      "title": "需要查手冊？",
+      "lines": [],
+      "shape": "diamond",
+      "accent": false,
+      "historical": false
+    },
+    {
+      "id": "fixed",
+      "x": 2850,
+      "y": 1300,
+      "w": 350,
+      "h": 100,
+      "title": "即時安全警告",
+      "lines": [
+        "超速／行駛中車門開啟",
+        "使用內建安全訊息"
+      ],
+      "shape": "rect",
+      "accent": false,
+      "historical": false
+    }
+  ],
+  "edges": [
+    {
+      "source": "start",
+      "target": "wake",
+      "points": [
+        [
+          1740,
+          210
+        ],
+        [
+          1740,
+          240
+        ],
+        [
+          275,
+          240
+        ],
+        [
+          275,
+          350
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "start",
+      "target": "manual",
+      "points": [
+        [
+          1740,
+          210
+        ],
+        [
+          1740,
+          240
+        ],
+        [
+          835,
+          240
+        ],
+        [
+          835,
+          350
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "start",
+      "target": "can_rx",
+      "points": [
+        [
+          1740,
+          210
+        ],
+        [
+          1740,
+          240
+        ],
+        [
+          3360,
+          240
+        ],
+        [
+          3360,
+          392.5
+        ],
+        [
+          3200,
+          392.5
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "wake",
+      "target": "record",
+      "points": [
+        [
+          275,
+          430
+        ],
+        [
+          275,
+          470
+        ],
+        [
+          565,
+          470
+        ],
+        [
+          565,
+          500
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "manual",
+      "target": "record",
+      "points": [
+        [
+          835,
+          430
+        ],
+        [
+          835,
+          470
+        ],
+        [
+          565,
+          470
+        ],
+        [
+          565,
+          500
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "record",
+      "target": "encoder",
+      "points": [
+        [
+          565,
+          585
+        ],
+        [
+          565,
+          650
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "encoder",
+      "target": "full_decoder",
+      "points": [
+        [
+          565,
+          740
+        ],
+        [
+          565,
+          790
+        ],
+        [
+          275,
+          790
+        ],
+        [
+          275,
+          850
+        ]
+      ],
+      "label": "完整 Whisper：舊版／對照",
+      "label_at": [
+        275,
+        817
+      ],
+      "dashed": true,
+      "ink": "7A828C"
+    },
+    {
+      "source": "encoder",
+      "target": "wtl",
+      "points": [
+        [
+          565,
+          740
+        ],
+        [
+          565,
+          790
+        ],
+        [
+          835,
+          790
+        ],
+        [
+          835,
+          850
+        ]
+      ],
+      "label": "WTL：目前 HMI",
+      "label_at": [
+        835,
+        817
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "full_decoder",
+      "target": "full_text",
+      "points": [
+        [
+          275,
+          950
+        ],
+        [
+          275,
+          1070
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": true,
+      "ink": "7A828C"
+    },
+    {
+      "source": "full_text",
+      "target": "clean",
+      "points": [
+        [
+          275,
+          1170
+        ],
+        [
+          275,
+          1335
+        ],
+        [
+          390,
+          1335
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": true,
+      "ink": "7A828C"
+    },
+    {
+      "source": "wtl",
+      "target": "decode",
+      "points": [
+        [
+          835,
+          950
+        ],
+        [
+          835,
+          1070
+        ]
+      ],
+      "label": "語音 embeddings",
+      "label_at": [
+        945,
+        1010
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "decode",
+      "target": "clean",
+      "points": [
+        [
+          835,
+          1170
+        ],
+        [
+          835,
+          1335
+        ],
+        [
+          740,
+          1335
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "clean",
+      "target": "router",
+      "points": [
+        [
+          740,
+          1335
+        ],
+        [
+          1130,
+          1335
+        ],
+        [
+          1130,
+          452.5
+        ],
+        [
+          1650,
+          452.5
+        ]
+      ],
+      "label": "清理後文字",
+      "label_at": [
+        1380,
+        430
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "router",
+      "target": "intent",
+      "points": [
+        [
+          1840,
+          500
+        ],
+        [
+          1840,
+          640
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "intent",
+      "target": "parse",
+      "points": [
+        [
+          1690,
+          715
+        ],
+        [
+          1450,
+          715
+        ],
+        [
+          1450,
+          850
+        ]
+      ],
+      "label": "車控／工具",
+      "label_at": [
+        1450,
+        790
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "parse",
+      "target": "execute",
+      "points": [
+        [
+          1450,
+          950
+        ],
+        [
+          1450,
+          1060
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "execute",
+      "target": "reply",
+      "points": [
+        [
+          1450,
+          1170
+        ],
+        [
+          1450,
+          1420
+        ],
+        [
+          1650,
+          1420
+        ]
+      ],
+      "label": "執行結果",
+      "label_at": [
+        1450,
+        1280
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "intent",
+      "target": "chat",
+      "points": [
+        [
+          1840,
+          790
+        ],
+        [
+          1840,
+          1060
+        ]
+      ],
+      "label": "一般對話",
+      "label_at": [
+        1840,
+        960
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "chat",
+      "target": "reply",
+      "points": [
+        [
+          1840,
+          1170
+        ],
+        [
+          1840,
+          1370
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "intent",
+      "target": "rag",
+      "points": [
+        [
+          1990,
+          715
+        ],
+        [
+          2310,
+          715
+        ],
+        [
+          2310,
+          850
+        ]
+      ],
+      "label": "維修問題",
+      "label_at": [
+        2310,
+        790
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "rag",
+      "target": "repair",
+      "points": [
+        [
+          2310,
+          960
+        ],
+        [
+          2310,
+          1060
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "repair",
+      "target": "reply",
+      "points": [
+        [
+          2310,
+          1190
+        ],
+        [
+          2310,
+          1270
+        ],
+        [
+          2080,
+          1270
+        ],
+        [
+          2080,
+          1420
+        ],
+        [
+          2030,
+          1420
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "reply",
+      "target": "tts",
+      "points": [
+        [
+          1840,
+          1470
+        ],
+        [
+          1840,
+          1550
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "tts",
+      "target": "start",
+      "points": [
+        [
+          1840,
+          1640
+        ],
+        [
+          1840,
+          1690
+        ],
+        [
+          40,
+          1690
+        ],
+        [
+          40,
+          175
+        ],
+        [
+          1580,
+          175
+        ]
+      ],
+      "label": "回到待命（CAN 持續接收）",
+      "label_at": [
+        1120,
+        1668
+      ],
+      "dashed": false,
+      "ink": "30343B"
+    },
+    {
+      "source": "can_rx",
+      "target": "can_hmi",
+      "points": [
+        [
+          3025,
+          435
+        ],
+        [
+          3025,
+          510
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "can_hmi",
+      "target": "monitor",
+      "points": [
+        [
+          3025,
+          595
+        ],
+        [
+          3025,
+          670
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "monitor",
+      "target": "abnormal",
+      "points": [
+        [
+          3025,
+          760
+        ],
+        [
+          3025,
+          830
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "abnormal",
+      "target": "can_rx",
+      "points": [
+        [
+          3180,
+          900
+        ],
+        [
+          3290,
+          900
+        ],
+        [
+          3290,
+          392.5
+        ],
+        [
+          3200,
+          392.5
+        ]
+      ],
+      "label": "否／持續監控",
+      "label_at": [
+        3240,
+        635
+      ],
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "abnormal",
+      "target": "need_manual",
+      "points": [
+        [
+          3025,
+          970
+        ],
+        [
+          3025,
+          1050
+        ]
+      ],
+      "label": "是",
+      "label_at": [
+        3070,
+        1010
+      ],
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "need_manual",
+      "target": "rag",
+      "points": [
+        [
+          2870,
+          1120
+        ],
+        [
+          2680,
+          1120
+        ],
+        [
+          2680,
+          905
+        ],
+        [
+          2480,
+          905
+        ]
+      ],
+      "label": "是／查手冊",
+      "label_at": [
+        2600,
+        878
+      ],
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "need_manual",
+      "target": "fixed",
+      "points": [
+        [
+          3025,
+          1190
+        ],
+        [
+          3025,
+          1300
+        ]
+      ],
+      "label": "否／即時警告",
+      "label_at": [
+        3145,
+        1245
+      ],
+      "dashed": false,
+      "ink": "35736B"
+    },
+    {
+      "source": "fixed",
+      "target": "reply",
+      "points": [
+        [
+          2850,
+          1350
+        ],
+        [
+          2680,
+          1350
+        ],
+        [
+          2680,
+          1420
+        ],
+        [
+          2030,
+          1420
+        ]
+      ],
+      "label": "",
+      "label_at": null,
+      "dashed": false,
+      "ink": "35736B"
+    }
+  ]
+}

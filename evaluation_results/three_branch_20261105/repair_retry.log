@@ -1,0 +1,28 @@
+[0;93m2026-11-05 11:28:31.600674357 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+[RAG/WARMUP] ready, seconds=0.786
+RESULT {"run": 0, "branch": "repair", "backend": "wtl", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "電動車無法充電要怎麼檢查", "actual": "repair", "asr_s": 2.6165179669624195, "classify_s": 4.250798447057605, "branch_s": 0.05629858491010964, "total_s": 6.923614998930134, "mode": "named_fault_original"}
+RESULT {"run": 0, "branch": "repair", "backend": "whisper", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "电动车无法充电,要怎么检查", "actual": "repair", "asr_s": 2.8429676019586623, "classify_s": 4.262177316006273, "branch_s": 0.06345450296066701, "total_s": 7.168599420925602, "mode": "named_fault_original"}
+RESULT {"run": 1, "branch": "repair", "backend": "whisper", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "电动车无法充电,要怎么检查", "actual": "repair", "asr_s": 2.5175258310046047, "classify_s": 4.241927895927802, "branch_s": 0.050972600001841784, "total_s": 6.810426326934248, "mode": "named_fault_original"}
+RESULT {"run": 1, "branch": "repair", "backend": "wtl", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "電動車無法充電要怎麼檢查", "actual": "repair", "asr_s": 1.4974492159672081, "classify_s": 4.186861277092248, "branch_s": 0.053281391970813274, "total_s": 5.73759188503027, "mode": "named_fault_original"}
+RESULT {"run": 2, "branch": "repair", "backend": "wtl", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "電動車無法充電要怎麼檢查", "actual": "repair", "asr_s": 1.5504236249253154, "classify_s": 4.2046602700138465, "branch_s": 0.0600124989869073, "total_s": 5.815096393926069, "mode": "named_fault_original"}
+RESULT {"run": 2, "branch": "repair", "backend": "whisper", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "电动车无法充电,要怎么检查", "actual": "repair", "asr_s": 2.4668814970646054, "classify_s": 4.226241113967262, "branch_s": 0.05597096204292029, "total_s": 6.749093573074788, "mode": "named_fault_original"}
+RESULT {"run": 3, "branch": "repair", "backend": "whisper", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "电动车无法充电,要怎么检查", "actual": "repair", "asr_s": 2.4696368919685483, "classify_s": 4.2212984029902145, "branch_s": 0.02799120801500976, "total_s": 6.718926502973773, "mode": "named_fault_original"}
+RESULT {"run": 3, "branch": "repair", "backend": "wtl", "prompt": "電動車無法充電，要怎麼檢查", "transcript": "電動車無法充電要怎麼檢查", "actual": "repair", "asr_s": 1.4996915110386908, "classify_s": 4.234341920004226, "branch_s": 0.04978844290599227, "total_s": 5.783821873948909, "mode": "named_fault_original"}
+[{'branch': 'repair', 'backend': 'wtl', 'asr_s': 1.5158547839770715, 'classify_s': 4.20862115570344, 'branch_s': 0.05436077795457095, 'total_s': 5.778836717635083}, {'branch': 'repair', 'backend': 'whisper', 'asr_s': 2.4846814066792526, 'classify_s': 4.22982247096176, 'branch_s': 0.04497825668659061, 'total_s': 6.759482134327603}]
+Exception ignored in: <function Llama.__del__ at 0xffff00b0b400>
+Traceback (most recent call last):
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2285, in __del__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2282, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 340, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 86, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 449, in _exit_wrapper
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 75, in free_model
+TypeError: 'NoneType' object is not callable

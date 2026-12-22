@@ -1,0 +1,6 @@
+{
+  "frozen_at": "2026-09-12T13:51:18+0800",
+  "sha256": "038c967d88abf143bfb266c4154fc447273fec2c228a6fd9ec2b9d2574217110",
+  "reason": "Symmetric traditional/simplified canonicalization: s2t alone maps 启 to 啓 but preserves original 啟. Identified after first ASR outputs and before any Qwen outputs. Keep original scores for audit. Target/action rules unchanged.",
+  "paired_exists_at_freeze": false
+}

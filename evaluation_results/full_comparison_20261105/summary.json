@@ -1,0 +1,158 @@
+[
+  {
+    "branch": "control",
+    "backend": "wtl",
+    "asr_s": 1.177017445714834,
+    "classify_s": 4.177894426354517,
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.0013021019597848256,
+    "branch_s": 0.0013118196123590071,
+    "total_s": 5.35622369168171,
+    "classify_tokens_per_second": 6.982966258249393,
+    "classify_mean_output_tokens": 29,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {
+      "preprocess_s": 0.2159165363603582,
+      "encoder_s": 0.7805977033373589,
+      "projector_s": 0.014375765342265368,
+      "qwen_prefill_s": 0.05613758566323668,
+      "qwen_generate_s": 0.10617968963924795,
+      "output_tokens": 3,
+      "qwen_s": 0.16568589330806086
+    },
+    "transcripts": [
+      "請打開天窗"
+    ],
+    "modes": [
+      "dry_run_ready"
+    ]
+  },
+  {
+    "branch": "control",
+    "backend": "whisper",
+    "asr_s": 2.1350968493303903,
+    "classify_s": 4.260441368678585,
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.0013171110379820068,
+    "branch_s": 0.0013276816268141072,
+    "total_s": 6.396865899635789,
+    "classify_tokens_per_second": 7.549162080384986,
+    "classify_mean_output_tokens": 32,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {},
+    "transcripts": [
+      "请开启填窗"
+    ],
+    "modes": [
+      "dry_run_ready"
+    ]
+  },
+  {
+    "branch": "repair",
+    "backend": "wtl",
+    "asr_s": 1.3029197703969355,
+    "classify_s": 4.263004334953924,
+    "retrieval_s": 0.06473585932205121,
+    "answer_s": 2.368004061281681e-06,
+    "router_s": 0.0,
+    "branch_s": 0.06474870233796537,
+    "total_s": 5.630672807688825,
+    "classify_tokens_per_second": 7.313013716833272,
+    "classify_mean_output_tokens": 31,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {
+      "preprocess_s": 0.19702135697783282,
+      "encoder_s": 0.7764929863624275,
+      "projector_s": 0.013276483630761504,
+      "qwen_prefill_s": 0.0656483843146513,
+      "qwen_generate_s": 0.24654261430259794,
+      "output_tokens": 7,
+      "qwen_s": 0.315673091642869
+    },
+    "transcripts": [
+      "電動車無法充電要怎麼檢查"
+    ],
+    "modes": [
+      "named_fault_original"
+    ]
+  },
+  {
+    "branch": "repair",
+    "backend": "whisper",
+    "asr_s": 2.2501871703425422,
+    "classify_s": 4.27670691065335,
+    "retrieval_s": 0.06357453934227426,
+    "answer_s": 2.8803090875347457e-06,
+    "router_s": 0.0,
+    "branch_s": 0.0635905290255323,
+    "total_s": 6.5904846100214245,
+    "classify_tokens_per_second": 7.285054453607186,
+    "classify_mean_output_tokens": 31,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {},
+    "transcripts": [
+      "电动车无法充电,要怎么检查"
+    ],
+    "modes": [
+      "named_fault_original"
+    ]
+  },
+  {
+    "branch": "conversation",
+    "backend": "wtl",
+    "asr_s": 1.2559920566854998,
+    "classify_s": 4.528049642646995,
+    "retrieval_s": 0.0,
+    "answer_s": 1.7479303922737017,
+    "router_s": 0.0,
+    "branch_s": 1.7479514273582026,
+    "total_s": 7.531993126690698,
+    "classify_tokens_per_second": 8.661762946251384,
+    "classify_mean_output_tokens": 39,
+    "answer_tokens_per_second": 26.34674936041387,
+    "answer_mean_output_tokens": 46,
+    "wtl_stages": {
+      "preprocess_s": 0.19876185494164625,
+      "encoder_s": 0.7748530796961859,
+      "projector_s": 0.009637234654898444,
+      "qwen_prefill_s": 0.06511223036795855,
+      "qwen_generate_s": 0.2036953449714929,
+      "output_tokens": 6,
+      "qwen_s": 0.272307994038177
+    },
+    "transcripts": [
+      "你好，請介紹一下你自己"
+    ],
+    "modes": [
+      ""
+    ]
+  },
+  {
+    "branch": "conversation",
+    "backend": "whisper",
+    "asr_s": 2.1141529143011817,
+    "classify_s": 3.966613440347525,
+    "retrieval_s": 0.0,
+    "answer_s": 1.6006317270221189,
+    "router_s": 0.0,
+    "branch_s": 1.6006505112939824,
+    "total_s": 7.68141686594269,
+    "classify_tokens_per_second": 5.829568307805746,
+    "classify_mean_output_tokens": 23,
+    "answer_tokens_per_second": 26.893840339576858,
+    "answer_mean_output_tokens": 43,
+    "wtl_stages": {},
+    "transcripts": [
+      "你好,请介绍一下你自己"
+    ],
+    "modes": [
+      ""
+    ]
+  }
+]

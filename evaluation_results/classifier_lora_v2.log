@@ -1,0 +1,363 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+1/260 P01_clean ok=True 1.39s
+2/260 P01_near_sound ok=True 1.36s
+3/260 P02_near_sound ok=True 1.35s
+4/260 P02_clean ok=True 1.36s
+5/260 P03_clean ok=True 1.32s
+6/260 P03_near_sound ok=True 1.34s
+7/260 P04_near_sound ok=True 1.34s
+8/260 P04_clean ok=True 1.32s
+9/260 P05_clean ok=True 1.34s
+10/260 P05_near_sound ok=True 1.34s
+11/260 P06_near_sound ok=True 1.33s
+12/260 P06_clean ok=True 1.34s
+13/260 P07_clean ok=True 1.36s
+14/260 P07_near_sound ok=True 1.32s
+15/260 P08_near_sound ok=True 1.34s
+16/260 P08_clean ok=True 1.36s
+17/260 P09_clean ok=True 1.30s
+18/260 P09_near_sound ok=True 1.31s
+19/260 P10_near_sound ok=True 1.32s
+20/260 P10_clean ok=True 1.29s
+21/260 P11_clean ok=True 1.33s
+22/260 P11_near_sound ok=False 1.12s
+23/260 P12_near_sound ok=True 1.34s
+24/260 P12_clean ok=True 1.32s
+25/260 P13_clean ok=True 1.32s
+26/260 P13_near_sound ok=True 1.31s
+27/260 P14_near_sound ok=True 1.29s
+28/260 P14_clean ok=True 1.30s
+29/260 P15_clean ok=True 1.31s
+30/260 P15_near_sound ok=True 1.30s
+31/260 P16_near_sound ok=True 1.30s
+32/260 P16_clean ok=True 1.31s
+33/260 P17_clean ok=True 1.30s
+34/260 P17_near_sound ok=True 1.32s
+35/260 P18_near_sound ok=True 1.30s
+36/260 P18_clean ok=True 1.33s
+37/260 P19_clean ok=True 1.31s
+38/260 P19_near_sound ok=True 1.32s
+39/260 P20_near_sound ok=True 1.33s
+40/260 P20_clean ok=True 1.28s
+41/260 P21_clean ok=True 1.31s
+42/260 P21_near_sound ok=True 1.31s
+43/260 P22_near_sound ok=True 1.29s
+44/260 P22_clean ok=True 1.34s
+45/260 P23_clean ok=True 1.31s
+46/260 P23_near_sound ok=True 1.30s
+47/260 P24_near_sound ok=True 1.31s
+48/260 P24_clean ok=True 1.32s
+49/260 P25_clean ok=True 1.30s
+50/260 P25_near_sound ok=True 1.31s
+51/260 P26_near_sound ok=True 1.31s
+52/260 P26_clean ok=False 1.35s
+53/260 P27_clean ok=True 1.30s
+54/260 P27_near_sound ok=True 1.32s
+55/260 P28_near_sound ok=True 1.31s
+56/260 P28_clean ok=False 1.32s
+57/260 P29_clean ok=True 1.31s
+58/260 P29_near_sound ok=True 1.30s
+59/260 P30_near_sound ok=True 1.31s
+60/260 P30_clean ok=True 1.33s
+61/260 P31_clean ok=True 1.23s
+62/260 P31_near_sound ok=True 1.24s
+63/260 P32_near_sound ok=True 1.21s
+64/260 P32_clean ok=True 1.24s
+65/260 P33_clean ok=True 1.24s
+66/260 P33_near_sound ok=True 1.24s
+67/260 P34_near_sound ok=True 1.22s
+68/260 P34_clean ok=True 1.24s
+69/260 P35_clean ok=True 1.21s
+70/260 P35_near_sound ok=True 1.23s
+71/260 P36_near_sound ok=True 1.25s
+72/260 P36_clean ok=True 1.25s
+73/260 P37_clean ok=True 1.23s
+74/260 P37_near_sound ok=True 1.22s
+75/260 P38_near_sound ok=True 1.23s
+76/260 P38_clean ok=True 1.21s
+77/260 P39_clean ok=True 1.25s
+78/260 P39_near_sound ok=True 1.24s
+79/260 P40_near_sound ok=True 1.23s
+80/260 P40_clean ok=True 1.23s
+81/260 P41_clean ok=True 1.28s
+82/260 P41_near_sound ok=True 1.26s
+83/260 P42_near_sound ok=True 1.26s
+84/260 P42_clean ok=True 1.27s
+85/260 P43_clean ok=True 1.28s
+86/260 P43_near_sound ok=True 1.26s
+87/260 P44_near_sound ok=True 1.26s
+88/260 P44_clean ok=True 1.28s
+89/260 P45_clean ok=True 1.26s
+90/260 P45_near_sound ok=True 1.28s
+91/260 P46_near_sound ok=True 1.28s
+92/260 P46_clean ok=True 1.25s
+93/260 P47_clean ok=True 1.25s
+94/260 P47_near_sound ok=True 1.27s
+95/260 P48_near_sound ok=True 1.26s
+96/260 P48_clean ok=True 1.27s
+97/260 P49_clean ok=True 1.28s
+98/260 P49_near_sound ok=True 1.27s
+99/260 P50_near_sound ok=True 1.28s
+100/260 P50_clean ok=True 1.29s
+101/260 P51_clean ok=True 1.28s
+102/260 P51_near_sound ok=True 1.27s
+103/260 P52_near_sound ok=True 1.28s
+104/260 P52_clean ok=True 1.27s
+105/260 P53_clean ok=True 1.25s
+106/260 P53_near_sound ok=True 1.27s
+107/260 P54_near_sound ok=True 1.28s
+108/260 P54_clean ok=True 1.26s
+109/260 P55_clean ok=True 1.26s
+110/260 P55_near_sound ok=True 1.28s
+111/260 P56_near_sound ok=True 1.27s
+112/260 P56_clean ok=True 1.28s
+113/260 P57_clean ok=True 1.28s
+114/260 P57_near_sound ok=True 1.28s
+115/260 P58_near_sound ok=True 1.26s
+116/260 P58_clean ok=True 1.27s
+117/260 P59_clean ok=True 1.27s
+118/260 P59_near_sound ok=True 1.29s
+119/260 P60_near_sound ok=True 1.27s
+120/260 P60_clean ok=True 1.28s
+121/260 P61_clean ok=True 1.23s
+122/260 P61_near_sound ok=True 1.25s
+123/260 P62_near_sound ok=True 1.23s
+124/260 P62_clean ok=True 1.24s
+125/260 P63_clean ok=True 1.22s
+126/260 P63_near_sound ok=True 1.24s
+127/260 P64_near_sound ok=False 1.32s
+128/260 P64_clean ok=True 1.22s
+129/260 P65_clean ok=True 1.20s
+130/260 P65_near_sound ok=True 1.21s
+131/260 P66_near_sound ok=True 1.25s
+132/260 P66_clean ok=True 1.28s
+133/260 P67_clean ok=False 1.34s
+134/260 P67_near_sound ok=True 1.28s
+135/260 P68_near_sound ok=True 1.28s
+136/260 P68_clean ok=True 1.26s
+137/260 P69_clean ok=True 1.27s
+138/260 P69_near_sound ok=True 1.25s
+139/260 P70_near_sound ok=True 1.27s
+140/260 P70_clean ok=True 1.27s
+141/260 P71_clean ok=True 1.27s
+142/260 P71_near_sound ok=True 1.26s
+143/260 P72_near_sound ok=True 1.28s
+144/260 P72_clean ok=True 1.24s
+145/260 P73_clean ok=True 1.26s
+146/260 P73_near_sound ok=True 1.25s
+147/260 P74_near_sound ok=True 1.26s
+148/260 P74_clean ok=True 1.27s
+149/260 P75_clean ok=True 1.26s
+150/260 P75_near_sound ok=True 1.25s
+151/260 P76_near_sound ok=True 1.31s
+152/260 P76_clean ok=True 1.31s
+153/260 P77_clean ok=True 1.29s
+154/260 P77_near_sound ok=True 1.31s
+155/260 P78_near_sound ok=True 1.27s
+156/260 P78_clean ok=True 1.33s
+157/260 P79_clean ok=True 1.30s
+158/260 P79_near_sound ok=True 1.29s
+159/260 P80_near_sound ok=True 1.34s
+160/260 P80_clean ok=True 1.32s
+161/260 P81_clean ok=True 1.25s
+162/260 P81_near_sound ok=True 1.26s
+163/260 P82_near_sound ok=True 1.28s
+164/260 P82_clean ok=True 1.26s
+165/260 P83_clean ok=True 1.26s
+166/260 P83_near_sound ok=True 1.28s
+167/260 P84_near_sound ok=True 1.27s
+168/260 P84_clean ok=True 1.27s
+169/260 P85_clean ok=True 1.24s
+170/260 P85_near_sound ok=True 1.26s
+171/260 P86_near_sound ok=True 1.27s
+172/260 P86_clean ok=True 1.28s
+173/260 P87_clean ok=True 1.27s
+174/260 P87_near_sound ok=False 1.30s
+175/260 P88_near_sound ok=True 1.28s
+176/260 P88_clean ok=True 1.26s
+177/260 P89_clean ok=True 1.26s
+178/260 P89_near_sound ok=True 1.23s
+179/260 P90_near_sound ok=True 1.24s
+180/260 P90_clean ok=True 1.24s
+181/260 P91_clean ok=True 1.29s
+182/260 P91_near_sound ok=False 1.22s
+183/260 P92_near_sound ok=True 1.29s
+184/260 P92_clean ok=True 1.30s
+185/260 P93_clean ok=True 1.30s
+186/260 P93_near_sound ok=True 1.30s
+187/260 P94_near_sound ok=True 1.30s
+188/260 P94_clean ok=True 1.29s
+189/260 P95_clean ok=True 1.27s
+190/260 P95_near_sound ok=True 1.32s
+191/260 P96_near_sound ok=True 1.35s
+192/260 P96_clean ok=True 1.33s
+193/260 P97_clean ok=True 1.33s
+194/260 P97_near_sound ok=True 1.33s
+195/260 P98_near_sound ok=True 1.33s
+196/260 P98_clean ok=True 1.32s
+197/260 P99_clean ok=True 1.30s
+198/260 P99_near_sound ok=True 1.33s
+199/260 P100_near_sound ok=True 1.31s
+200/260 P100_clean ok=True 1.31s
+201/260 R01 ok=True 1.21s
+202/260 R02 ok=True 1.19s
+203/260 R03 ok=True 1.22s
+204/260 R04 ok=True 1.30s
+205/260 R05 ok=True 1.29s
+206/260 R06 ok=True 1.36s
+207/260 R07 ok=True 1.38s
+208/260 R08 ok=True 1.21s
+209/260 R09 ok=True 1.21s
+210/260 R10 ok=True 1.22s
+211/260 R11 ok=True 1.25s
+212/260 R12 ok=True 1.27s
+213/260 R13 ok=True 1.20s
+214/260 R14 ok=True 1.22s
+215/260 R15 ok=True 1.26s
+216/260 R16 ok=True 1.24s
+217/260 R17 ok=True 1.15s
+218/260 R18 ok=True 1.17s
+219/260 R19 ok=True 1.13s
+220/260 R20 ok=True 1.12s
+221/260 R21 ok=False 1.11s
+222/260 R22 ok=False 1.05s
+223/260 R23 ok=True 1.03s
+224/260 R24 ok=False 1.05s
+225/260 R25 ok=True 1.05s
+226/260 R26 ok=True 1.08s
+227/260 R27 ok=True 1.08s
+228/260 R28 ok=True 1.09s
+229/260 R29 ok=False 1.07s
+230/260 R30 ok=True 1.20s
+231/260 R31 ok=False 1.28s
+232/260 R32 ok=True 1.21s
+233/260 R33 ok=True 1.16s
+234/260 R34 ok=True 1.25s
+235/260 R35 ok=True 1.12s
+236/260 R36 ok=True 1.08s
+237/260 O01 ok=True 0.91s
+238/260 O02 ok=True 1.03s
+239/260 O03 ok=True 1.03s
+240/260 O04 ok=True 1.04s
+241/260 O05 ok=True 0.95s
+242/260 O06 ok=True 1.03s
+243/260 O07 ok=True 1.11s
+244/260 O08 ok=True 1.03s
+245/260 O09 ok=True 0.97s
+246/260 O10 ok=True 1.02s
+247/260 O11 ok=True 1.01s
+248/260 O12 ok=True 1.11s
+249/260 O13 ok=True 0.99s
+250/260 O14 ok=True 0.94s
+251/260 O15 ok=True 0.82s
+252/260 O16 ok=True 1.07s
+253/260 O17 ok=True 0.90s
+254/260 O18 ok=True 1.10s
+255/260 O19 ok=True 1.03s
+256/260 O20 ok=True 1.10s
+257/260 O21 ok=True 0.95s
+258/260 O22 ok=True 1.26s
+259/260 O23 ok=True 1.01s
+260/260 O24 ok=True 1.04s
+{
+ "adapter": "/home/nvidia/YuntechONE_DEMO_JJ/finetune/adapters/qwen35_2b_intent_lora_v2_f16.gguf",
+ "sets": {
+  "control_clean": {
+   "n": 100,
+   "baseline_final_ok": 99,
+   "lora_final_ok": 97,
+   "lora_raw_k_ok": 100,
+   "fixed": [
+    "P37_clean"
+   ],
+   "broken": [
+    "P26_clean",
+    "P28_clean",
+    "P67_clean"
+   ]
+  },
+  "control_near_sound": {
+   "n": 100,
+   "baseline_final_ok": 82,
+   "lora_final_ok": 96,
+   "lora_raw_k_ok": 99,
+   "fixed": [
+    "P32_near_sound",
+    "P41_near_sound",
+    "P46_near_sound",
+    "P51_near_sound",
+    "P52_near_sound",
+    "P53_near_sound",
+    "P55_near_sound",
+    "P56_near_sound",
+    "P57_near_sound",
+    "P58_near_sound",
+    "P59_near_sound",
+    "P60_near_sound",
+    "P95_near_sound",
+    "P97_near_sound",
+    "P98_near_sound",
+    "P99_near_sound",
+    "P100_near_sound"
+   ],
+   "broken": [
+    "P11_near_sound",
+    "P87_near_sound",
+    "P91_near_sound"
+   ]
+  },
+  "repair": {
+   "n": 36,
+   "baseline_final_ok": 32,
+   "lora_final_ok": 31,
+   "lora_raw_k_ok": 35,
+   "fixed": [],
+   "broken": [
+    "R31"
+   ],
+   "lora_raw_f_ok": 33
+  },
+  "other": {
+   "n": 24,
+   "baseline_final_ok": 18,
+   "lora_final_ok": 24,
+   "lora_raw_k_ok": 24,
+   "fixed": [
+    "O04",
+    "O05",
+    "O08",
+    "O11",
+    "O18",
+    "O23"
+   ],
+   "broken": []
+  }
+ },
+ "total": {
+  "baseline": 231,
+  "lora": 248,
+  "n": 260
+ },
+ "latency_lora": {
+  "n": 260,
+  "mean": 1.245,
+  "median": 1.27,
+  "p95": 1.342,
+  "max": 1.389
+ },
+ "latency_baseline_A": {
+  "n": 260,
+  "mean": 1.887,
+  "median": 1.902,
+  "p95": 2.186,
+  "max": 4.761
+ },
+ "prompt_tokens": 44,
+ "base_model_unchanged": true,
+ "base_probe": [
+  "雲林是台灣著名的「農業大縣」，以豐富的農產品、獨特的風土人情以及蓬勃的創意產業聞名。",
+  "雲林是台灣著名的「農業大縣」，以豐富的農產品、獨特的風土人情以及蓬勃的創意產業聞名。"
+ ],
+ "errors": []
+}

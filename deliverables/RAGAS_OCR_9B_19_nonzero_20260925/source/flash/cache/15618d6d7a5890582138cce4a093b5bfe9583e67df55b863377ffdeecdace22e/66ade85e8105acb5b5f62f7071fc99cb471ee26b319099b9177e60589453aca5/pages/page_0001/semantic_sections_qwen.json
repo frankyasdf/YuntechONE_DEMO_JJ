@@ -1,0 +1,6 @@
+{
+  "detector_version": 1,
+  "page_sha256": "93f5620e147753419eae5f079574d711820c8ab7aa5ad1f90bed4555da890361",
+  "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "headings": []
+}

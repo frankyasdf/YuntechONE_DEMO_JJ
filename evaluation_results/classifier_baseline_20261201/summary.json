@@ -1,0 +1,64 @@
+{
+ "sets": {
+  "control_clean": {
+   "n": 100,
+   "raw_k_ok": 100,
+   "final_k_ok": 100,
+   "final_ok": 99,
+   "guard_overrides": 18
+  },
+  "control_near_sound": {
+   "n": 100,
+   "raw_k_ok": 100,
+   "final_k_ok": 100,
+   "final_ok": 82,
+   "guard_overrides": 18
+  },
+  "repair": {
+   "n": 36,
+   "raw_k_ok": 36,
+   "final_k_ok": 36,
+   "final_ok": 32,
+   "guard_overrides": 7,
+   "raw_f_ok": 33
+  },
+  "other": {
+   "n": 24,
+   "raw_k_ok": 18,
+   "final_k_ok": 18,
+   "final_ok": 18,
+   "guard_overrides": 0
+  }
+ },
+ "latency_A_cache_on": {
+  "n": 260,
+  "mean": 1.887,
+  "median": 1.902,
+  "p95": 2.186,
+  "max": 4.761
+ },
+ "latency_A_same_subset": {
+  "n": 20,
+  "mean": 2.112,
+  "median": 2.061,
+  "p95": 3.089,
+  "max": 3.089
+ },
+ "latency_B_cache_off": {
+  "n": 20,
+  "mean": 4.976,
+  "median": 4.92,
+  "p95": 5.479,
+  "max": 5.479
+ },
+ "latency_C_short_prompt": {
+  "n": 20,
+  "mean": 1.178,
+  "median": 1.074,
+  "p95": 2.245,
+  "max": 2.245
+ },
+ "prompt_tokens_full": 3290,
+ "prompt_tokens_short": 62,
+ "errors": []
+}

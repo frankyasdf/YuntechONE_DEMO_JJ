@@ -1,0 +1,68 @@
+[
+  {
+    "branch": "control",
+    "backend": "whisper",
+    "asr_s": 1.052997394038054,
+    "classify_s": 4.211287198976303,
+    "retrieval_s": 0.0,
+    "answer_s": 0.0,
+    "router_s": 0.001283231656998396,
+    "branch_s": 0.0012930557131767273,
+    "total_s": 5.265577648727533,
+    "classify_tokens_per_second": 7.1458296628161095,
+    "classify_mean_output_tokens": 30,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {},
+    "transcripts": [
+      "請開啟天窗。"
+    ],
+    "modes": [
+      "dry_run_ready"
+    ]
+  },
+  {
+    "branch": "repair",
+    "backend": "whisper",
+    "asr_s": 0.5441087959722305,
+    "classify_s": 4.367673107034837,
+    "retrieval_s": 0.05427302765504768,
+    "answer_s": 2.0799925550818443e-06,
+    "router_s": 0.0,
+    "branch_s": 0.05428456934168935,
+    "total_s": 4.966066472348757,
+    "classify_tokens_per_second": 7.8145251435587175,
+    "classify_mean_output_tokens": 34,
+    "answer_tokens_per_second": null,
+    "answer_mean_output_tokens": null,
+    "wtl_stages": {},
+    "transcripts": [
+      "電動車無法充電，要怎麼檢查？。"
+    ],
+    "modes": [
+      "named_fault_original"
+    ]
+  },
+  {
+    "branch": "conversation",
+    "backend": "whisper",
+    "asr_s": 0.5005625899648294,
+    "classify_s": 4.563187864376232,
+    "retrieval_s": 0.0,
+    "answer_s": 1.7158299616615598,
+    "router_s": 0.0,
+    "branch_s": 1.7158499722912286,
+    "total_s": 6.77960042663229,
+    "classify_tokens_per_second": 8.579707127626016,
+    "classify_mean_output_tokens": 39,
+    "answer_tokens_per_second": 26.8402761857147,
+    "answer_mean_output_tokens": 46,
+    "wtl_stages": {},
+    "transcripts": [
+      "你好請介紹一下你自己。"
+    ],
+    "modes": [
+      ""
+    ]
+  }
+]

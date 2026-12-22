@@ -1,0 +1,37 @@
+
+[1/4] Loading faster-whisper: ./Whisper_Models/faster-whisper-medium
+[1/4] Decoding audio: /home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav
+[1/4] Whisper feature: (180, 1024), 1321.0 ms
+
+[2/4] Loading projector: /home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors
+[2/4] Projected speech: (45, 2048), 22.1 ms
+
+[3/4] Loading GGUF: /home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf
+[3/4] GGUF loaded in 1.94s
+
+[4/4] RESULT
+============================================================================
+DIRECT-ANSWER (single continuous sequence, no intermediate transcript)
+============================================================================
+Audio: /home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav
+Audio duration: 3.584 sec
+
+Answer:
+您好！請問您想詢問什麼呢？我隨時為您提供協助。
+
+Generated tokens: 15
+Prompt tokens (prefix+speech+suffix): 82
+
+Timing:
+Whisper Encoder + feature : 1321.0 ms
+Projector                 : 22.1 ms
+GGUF model load           : 1.936 sec
+Text prefix decode        : 290.2 ms
+GGUF speech prefill       : 211.9 ms
+Text suffix decode        : 36.7 ms
+Answer generation         : 712.1 ms
+Warm single-pass total    : 2594.0 ms
+One-shot total            : 7.615 sec
+============================================================================
+
+NOTE: compare 'Warm single-pass total' against test_WTL.py's 'Warm full pipeline total' (Stage1 transcript + Stage2 answer) for the same audio file.

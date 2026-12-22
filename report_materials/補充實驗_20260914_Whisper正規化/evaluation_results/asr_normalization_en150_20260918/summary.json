@@ -1,0 +1,107 @@
+{
+  "n": 406,
+  "correct": 404,
+  "accuracy": 99.51,
+  "by_language": {
+    "zh": {
+      "n": 256,
+      "correct": 256,
+      "accuracy": 100.0
+    },
+    "en": {
+      "n": 150,
+      "correct": 148,
+      "accuracy": 98.67
+    }
+  },
+  "by_skill": {
+    "audio.volume.set": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 100.0
+    },
+    "climate.ac.set": {
+      "n": 32,
+      "correct": 31,
+      "accuracy": 96.88
+    },
+    "climate.fan.set": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 100.0
+    },
+    "navigation.start": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    },
+    "vehicle.engine.set": {
+      "n": 32,
+      "correct": 32,
+      "accuracy": 100.0
+    },
+    "vehicle.light.brake.set": {
+      "n": 24,
+      "correct": 24,
+      "accuracy": 100.0
+    },
+    "vehicle.light.driving.set": {
+      "n": 24,
+      "correct": 24,
+      "accuracy": 100.0
+    },
+    "vehicle.light.high_beam.set": {
+      "n": 34,
+      "correct": 34,
+      "accuracy": 100.0
+    },
+    "vehicle.light.low_beam.set": {
+      "n": 28,
+      "correct": 27,
+      "accuracy": 96.43
+    },
+    "vehicle.sunroof.set": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    },
+    "vehicle.turn_signal.set": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    },
+    "vehicle.window.all.set": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    },
+    "vehicle.window.left.set": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    },
+    "vehicle.window.right.set": {
+      "n": 28,
+      "correct": 28,
+      "accuracy": 100.0
+    }
+  },
+  "failures": [
+    {
+      "language": "en",
+      "input": "Dim lights on",
+      "expected": "vehicle.light.low_beam.set",
+      "predicted": "audio.volume.set",
+      "normalized": "Dim lights on",
+      "pass": false
+    },
+    {
+      "language": "en",
+      "input": "Turn on the ay see",
+      "expected": "climate.ac.set",
+      "predicted": "vehicle.light.low_beam.set",
+      "normalized": "Turn on the headlights",
+      "pass": false
+    }
+  ]
+}

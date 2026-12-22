@@ -1,0 +1,135 @@
+[
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0000_other13_record.wav",
+    "sha256": "0ddcabd6e9009fd8d0c6ce607ead7a52489c7f1e245c98c02c1cc1abf57a5654",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.56
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery10_record.wav",
+    "sha256": "5b61f03a16c7c3dcf298397bdc68772d9269670cdd96e1569b533f82323f5604",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.56
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery11_record.wav",
+    "sha256": "f47e5b12ab2012ddbbca97ff3f5a9cb8745237e6f17f75cb3a67849b21f3508f",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 5.504
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav",
+    "sha256": "d050aed561a4993ce6ca66826941e40e2b0f0914c2563ab782a20a17fd3794bc",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.584
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery13_record.wav",
+    "sha256": "db19279522e1e2ab3510ac07f37447ad752720b9f82eecb91bf27d9e9d0878fb",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.136
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery14_record.wav",
+    "sha256": "6ffc9cd3e68d4f5e9e6400843bc13750e816c10180c62e2d383dd325d341c568",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.072
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery15_record.wav",
+    "sha256": "58091ec49cd6f5bfcbb29a1dd0d004a5599b11c21b8088a3f7c5c5fecfa3050e",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.008
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery16_record.wav",
+    "sha256": "7aa9947a1d4d2fd803f207affc255cb9ba785bc3cfada4dbae344b6f791278b2",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.84
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery17_record.wav",
+    "sha256": "bfeb584bbaec13fb14050736c21ac87542612beccfa1505fcb40d40cbe5d2699",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.52
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery18_record.wav",
+    "sha256": "072ab6d81b41b529c9a04e5da4ffbd59abf18d9ed464befcd068b22c38e8eb16",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.304
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery1_record.wav",
+    "sha256": "7a1f97c44085d8edd8610acef145d59b3883cdceaad1bfd78fb2adc608135468",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.752
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery2_record.wav",
+    "sha256": "e3f1a1aca0293395996e61ab44445c3a7e6b6e951288930b24ae48d37662d123",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.944
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery3_record.wav",
+    "sha256": "e4d886cf9a9843cc08454307b4b08fb3bf016979deb105c34e51d1404f3357f8",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 1.92
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery4_record.wav",
+    "sha256": "3b4f5ca392aee974d46fed1dc56a8c63731121543e1343ef1889617e28a21ffe",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.752
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery5_record.wav",
+    "sha256": "426ff7e7d63e219bf165e9840c658a11e647f2bc21f1608754953565dd944bcd",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.24
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery6_record.wav",
+    "sha256": "eed4711565cb34ad48b8c6613b617ea4b93a98c778cb88a075765eb78561f9b4",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.496
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery7_record.wav",
+    "sha256": "06cf9d7ee0ceecea47a4c3c4c6aecbe8a4bc2f8bbfa4abbbfa48a87e78c69179",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.456
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery8_record.wav",
+    "sha256": "2eb7f0a70f0e781d1d1d95d1228f42c976c078081494fd220c75d22aa759e482",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 3.136
+  },
+  {
+    "path": "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery9_record.wav",
+    "sha256": "3e65dd473d831d90337e7dcdf1fb837e2e8c4d00849b0fbc8dcd7dd612a9b521",
+    "sample_rate": 16000,
+    "channels": 1,
+    "duration_seconds": 2.112
+  }
+]

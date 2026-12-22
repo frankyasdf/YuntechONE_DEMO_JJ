@@ -1,0 +1,172 @@
+{
+  "timestamp_utc": "2026-10-01T11:14:58.569449+00:00",
+  "purpose": "audio file to transcript ready for LLM; production SpeechQwenDecoder versus full Whisper ASR",
+  "comparison_note": "Whisper baseline uses the settings retained in demov4.2_orin.py transcribe_fast; current main loop uses SpeechQwenDecoder",
+  "whisper_model": "/home/nvidia/YuntechONE_DEMO_JJ/Whisper_Models/faster-whisper-medium",
+  "qwen_model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "projector": "/home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors",
+  "runs_per_audio": 6,
+  "warmup_runs_per_audio": 1,
+  "measured_runs": 95,
+  "by_audio": {
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0000_other13_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2197.2438200056786,
+      "projector_mean_ms": 1252.4381972005358,
+      "saved_mean_ms": 944.8056228051428,
+      "reduction_pct": 42.99958039261665,
+      "speedup_x": 1.7543730500371062
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery10_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2119.7837283980334,
+      "projector_mean_ms": 1188.7250989995664,
+      "saved_mean_ms": 931.058629398467,
+      "reduction_pct": 43.92234061076071,
+      "speedup_x": 1.7832413315593723
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery11_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2241.7631590011297,
+      "projector_mean_ms": 1384.2608231963823,
+      "saved_mean_ms": 857.5023358047474,
+      "reduction_pct": 38.25124578221848,
+      "speedup_x": 1.619465870474249
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery12_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2159.773533997941,
+      "projector_mean_ms": 1276.0235496010864,
+      "saved_mean_ms": 883.7499843968544,
+      "reduction_pct": 40.91864125962093,
+      "speedup_x": 1.6925812495177965
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery13_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2163.165052604745,
+      "projector_mean_ms": 1304.0416806034045,
+      "saved_mean_ms": 859.1233720013406,
+      "reduction_pct": 39.71603419567264,
+      "speedup_x": 1.658815883556581
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery14_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2113.733407203108,
+      "projector_mean_ms": 1220.4247741989093,
+      "saved_mean_ms": 893.3086330041988,
+      "reduction_pct": 42.26212397268323,
+      "speedup_x": 1.7319653385359777
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery15_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2210.5044928001007,
+      "projector_mean_ms": 1410.0915376009652,
+      "saved_mean_ms": 800.4129551991355,
+      "reduction_pct": 36.20951496846915,
+      "speedup_x": 1.56763191172745
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery16_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2159.9821533978684,
+      "projector_mean_ms": 1294.858089601621,
+      "saved_mean_ms": 865.1240637962474,
+      "reduction_pct": 40.05237091590412,
+      "speedup_x": 1.6681226852144186
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery17_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2107.028853200609,
+      "projector_mean_ms": 1225.5676497967215,
+      "saved_mean_ms": 881.4612034038873,
+      "reduction_pct": 41.83432049660518,
+      "speedup_x": 1.7192268852315828
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery18_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2092.4445986020146,
+      "projector_mean_ms": 1205.164236202836,
+      "saved_mean_ms": 887.2803623991786,
+      "reduction_pct": 42.40400739842672,
+      "speedup_x": 1.7362319057813829
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery1_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2111.5291411988437,
+      "projector_mean_ms": 1193.3887367980788,
+      "saved_mean_ms": 918.140404400765,
+      "reduction_pct": 43.48225115564736,
+      "speedup_x": 1.7693556810869366
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery2_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2114.0661441953853,
+      "projector_mean_ms": 1197.218892199453,
+      "saved_mean_ms": 916.8472519959323,
+      "reduction_pct": 43.36890094538101,
+      "speedup_x": 1.7658142199139206
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery3_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2163.959324400639,
+      "projector_mean_ms": 1178.3197276032297,
+      "saved_mean_ms": 985.6395967974095,
+      "reduction_pct": 45.547972444925975,
+      "speedup_x": 1.8364789061134172
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery4_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2132.370952202473,
+      "projector_mean_ms": 1268.5461966029834,
+      "saved_mean_ms": 863.8247555994894,
+      "reduction_pct": 40.51006016130854,
+      "speedup_x": 1.6809564822414114
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery5_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2113.741445800406,
+      "projector_mean_ms": 1192.9099407978356,
+      "saved_mean_ms": 920.8315050025703,
+      "reduction_pct": 43.564055898704346,
+      "speedup_x": 1.7719203885472736
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery6_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2219.938356403145,
+      "projector_mean_ms": 1402.8288141998928,
+      "saved_mean_ms": 817.1095422032522,
+      "reduction_pct": 36.80775819051002,
+      "speedup_x": 1.5824727393194393
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery7_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2170.246352200047,
+      "projector_mean_ms": 1291.3350722024916,
+      "saved_mean_ms": 878.9112799975555,
+      "reduction_pct": 40.498226346818896,
+      "speedup_x": 1.6806221707418594
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery8_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2315.0358345970744,
+      "projector_mean_ms": 1388.13854099717,
+      "saved_mean_ms": 926.8972935999045,
+      "reduction_pct": 40.0381402200294,
+      "speedup_x": 1.6677267911126994
+    },
+    "/home/nvidia/Downloads/Dataset_Maker_0702/Dataset_Maker/dataset/audio/record_wake_EN/0200_remain_battery/0200_remain_battery9_record.wav": {
+      "n": 5,
+      "original_mean_ms": 2168.048579400056,
+      "projector_mean_ms": 1240.4459821991622,
+      "saved_mean_ms": 927.6025972008938,
+      "reduction_pct": 42.785138950049756,
+      "speedup_x": 1.74779765544999
+    }
+  },
+  "pooled": {
+    "original_mean_ms": 2161.808364716279,
+    "projector_mean_ms": 1269.1961863474908,
+    "saved_mean_ms": 892.6121783687881,
+    "reduction_pct": 41.290069598094874,
+    "speedup_x": 1.7032893637488458
+  }
+}

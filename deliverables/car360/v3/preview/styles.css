@@ -1,0 +1,450 @@
+:root{--bg:#080b0e;--panel:#12181d;--raised:#182027;--text:#f2f5f7;--muted:#8e9aa4;--line:#2a343c;--accent:#45d6d0;--accent-soft:rgba(69,214,208,.14);--warning:#f8a51b}
+*{box-sizing:border-box}html,body{width:100%;height:100%;margin:0;overflow:hidden;background:var(--bg);color:var(--text);font-family:"Noto Sans TC","Microsoft JhengHei",sans-serif;user-select:none}button,input{font:inherit}button{color:inherit;cursor:pointer;touch-action:manipulation}button:focus,input:focus{outline:2px solid var(--accent);outline-offset:2px}
+.cockpit{width:100%;height:100vh;min-height:540px;padding:12px 18px;display:grid;grid-template-rows:42px minmax(0,1fr) 86px;gap:10px;background:radial-gradient(circle at 50% 35%,rgba(55,112,108,.08),transparent 32%),linear-gradient(rgba(255,255,255,.012) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.012) 1px,transparent 1px);background-size:auto,48px 48px,48px 48px}
+.topbar{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}.topbar small,.panel header small,.voice-copy>small{display:block;margin-bottom:2px;color:var(--muted);font-size:9px;font-weight:700;letter-spacing:.18em}.topbar h1{margin:0;font-size:22px;line-height:1}.mode{padding:7px 12px;display:flex;align-items:center;gap:8px;border:1px solid rgba(142,154,164,.26);border-radius:999px;color:#aeb8bf;font-size:11px}.mode i,.voice-tip i{width:7px;height:7px;border-radius:50%;background:#7e8b95}.mode.connected{border-color:rgba(69,214,208,.32);color:#bde9e6}.mode.connected i{background:var(--accent);box-shadow:0 0 10px rgba(69,214,208,.8)}.system{justify-self:end;display:flex;align-items:center;gap:11px;font-size:12px}.system b{padding-left:11px;border-left:1px solid var(--line);font-weight:500}.battery{width:28px;height:14px;padding:2px;display:block;border:1px solid #cfd5da;border-radius:3px}.battery i{display:block;width:76%;height:100%;background:#dfe4e7}
+.controls{min-height:0;display:grid;grid-template-columns:minmax(220px,.9fr) minmax(230px,1.08fr) minmax(285px,1fr);gap:12px}.left-stack{min-height:0;display:grid;grid-template-rows:minmax(180px,.72fr) minmax(0,1.28fr);gap:8px}.right-stack{min-height:0;display:grid;grid-template-rows:minmax(0,1fr) auto;gap:8px}.panel{min-width:0;padding:12px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,rgba(255,255,255,.025),transparent 38%),rgba(18,24,29,.95)}.panel header{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.panel h2{margin:0;font-size:18px;line-height:1.15}.speaker{width:32px;height:32px;display:grid;place-items:center;border-radius:50%;background:var(--accent-soft);color:#91e7e3;font-size:10px}.volume-number{margin-top:4px;font-size:42px;font-weight:600;line-height:1}.volume-number small{margin-left:5px;font-size:20px}.volume-row{margin-top:7px;display:grid;grid-template-columns:42px minmax(60px,1fr) 42px;align-items:center;gap:8px}.volume-row button{width:42px;height:42px;border:1px solid var(--line);border-radius:12px;background:var(--raised);font-size:22px}.volume-row input{width:100%;accent-color:var(--accent)}
+.pill{padding:4px 7px;border:1px solid #34414a;border-radius:999px;color:var(--muted);font-size:9px;white-space:nowrap}.segmented{margin-top:7px;padding:4px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;border:1px solid var(--line);border-radius:13px;background:#0e1317}.segmented button{min-height:38px;padding:3px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-size:10px}.segmented button.selected{background:#1b262d;color:#e9fbfa;box-shadow:inset 0 0 0 1px rgba(69,214,208,.24)}.signal-title{margin-top:7px;display:flex;align-items:center;justify-content:space-between}.signal-title b{font-size:12px}.signal-title small{color:var(--muted);font-size:9px}.signal-buttons{margin-top:5px;display:grid;grid-template-columns:repeat(3,1fr);gap:5px}.signal-buttons button{min-height:43px;display:grid;place-items:center;gap:1px;border:1px solid var(--line);border-radius:10px;background:#151c21}.signal-buttons button b{color:var(--muted);font-size:16px}.signal-buttons button span{font-size:10px}.signal-buttons button.selected{border-color:rgba(248,165,27,.56);background:rgba(248,165,27,.1);color:#ffd89c}.signal-buttons button.selected b{color:var(--warning)}
+.car-column{min-height:0;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;overflow:hidden}.car-meta,.car-summary{display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:9px}.car-meta{padding:0 8px 4px}.ready{display:flex;align-items:center;gap:6px;color:#bce9d5}.ready i{width:6px;height:6px;border-radius:50%;background:#65d89d;box-shadow:0 0 10px rgba(101,216,157,.75)}.car-stage{min-height:0;position:relative;display:grid;place-items:center;isolation:isolate}.car-stage img{width:min(100%,340px);height:100%;object-fit:contain;z-index:1;filter:drop-shadow(0 15px 22px rgba(0,0,0,.42))}.car-halo{width:72%;height:86%;position:absolute;z-index:-2;border-radius:48%;background:radial-gradient(ellipse,rgba(69,214,208,.1),transparent 67%);filter:blur(10px)}.car-summary{min-height:22px;padding-top:3px;justify-content:center;gap:14px}.headlight,.indicator{position:absolute;z-index:3;opacity:0}.headlight{top:6%;width:8%;height:3%;border-radius:50%;background:#e9feff;box-shadow:0 0 10px #fff,0 -25px 48px rgba(217,253,255,.9)}.headlight.left{left:29%;transform:rotate(-18deg)}.headlight.right{right:29%;transform:rotate(18deg)}.lights-low .headlight{opacity:.7}.lights-high .headlight{opacity:1}.lights-driving .headlight{opacity:.52}.indicator{width:7px;height:12px;border-radius:99px;background:var(--warning);box-shadow:0 0 14px rgba(248,165,27,.95)}.indicator.front-left{top:8%;left:30%}.indicator.front-right{top:8%;right:30%}.indicator.rear-left{bottom:7%;left:30%}.indicator.rear-right{bottom:7%;right:30%}.lights-brake .indicator.rear-left,.lights-brake .indicator.rear-right{opacity:1;background:#ff514a;box-shadow:0 0 16px rgba(255,67,59,.95)}.signal-left .front-left,.signal-left .rear-left,.signal-right .front-right,.signal-right .rear-right,.signal-hazard .indicator{animation:blink 1s step-end infinite}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+.vehicle-telemetry{display:flex;justify-content:center;gap:28px;margin-bottom:2px}.vehicle-telemetry div{display:flex;align-items:baseline;gap:4px}.vehicle-telemetry strong{font-size:25px;color:#e9fbfa}.vehicle-telemetry small{font-size:9px;color:var(--muted)}#can-status.online{color:var(--accent)}.door-warning{color:var(--warning)!important}.door-badge{position:absolute;z-index:4;padding:3px 5px;border:1px solid #37434b;border-radius:6px;background:rgba(8,11,14,.9);color:#697780;font-size:8px;opacity:.55}.door-badge.open{border-color:var(--warning);color:#ffd18b;opacity:1;box-shadow:0 0 9px rgba(248,165,27,.35)}.door-badge.front-left{top:27%;left:12%}.door-badge.front-right{top:27%;right:12%}.door-badge.rear-left{bottom:25%;left:12%}.door-badge.rear-right{bottom:25%;right:12%}
+.windows-panel{min-height:0;display:flex;flex-direction:column;overflow:hidden}.window-list{margin-top:7px;display:grid;gap:4px}.window-row{min-height:36px;padding-left:10px;display:grid;grid-template-columns:minmax(80px,1fr) minmax(118px,.92fr);align-items:center;border:1px solid var(--line);border-radius:11px;background:rgba(10,14,17,.42)}.window-row>div:first-child{display:grid;gap:1px}.window-row b{font-size:12px}.window-row small{color:var(--muted);font-size:8px}.window-row small.open{color:#91e7e3}.toggle{margin-right:5px;padding:2px;display:grid;grid-template-columns:repeat(2,1fr);gap:3px;border:1px solid var(--line);border-radius:10px;background:#0e1317}.toggle button{min-height:27px;border:0;border-radius:7px;background:transparent;color:var(--muted);font-size:10px;font-weight:600}.toggle button.selected{background:#1b2b31;color:#9ff1ed;box-shadow:inset 0 0 0 1px rgba(69,214,208,.26)}.close-all{width:100%;min-height:30px;margin-top:auto;border:1px solid rgba(69,214,208,.2);border-radius:10px;background:rgba(69,214,208,.06);color:#a8dedb;font-size:9px}
+.chat-panel{min-height:0;display:flex;flex-direction:column;overflow:hidden}.chat-messages{min-height:0;margin-top:12px;padding-right:7px;display:flex;flex-direction:column;gap:10px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:#31434a transparent}.chat-messages::-webkit-scrollbar{width:6px}.chat-messages::-webkit-scrollbar-track{background:rgba(8,11,14,.42);border-radius:99px}.chat-messages::-webkit-scrollbar-thumb{background:#31434a;border-radius:99px}.chat-messages::-webkit-scrollbar-thumb:hover{background:#45606a}.chat-empty{margin:auto;padding:18px;text-align:center;color:#73818b;font-size:11px;line-height:1.7}.chat-message{max-width:88%;padding:9px 11px;border:1px solid var(--line);border-radius:12px;font-size:11px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}.chat-message.user{align-self:flex-end;border-color:rgba(69,214,208,.28);background:rgba(69,214,208,.09);color:#dff8f6}.chat-message.assistant{align-self:flex-start;background:#172027;color:#d9e0e4}.chat-message.alert{align-self:stretch;max-width:100%;border-color:rgba(248,165,27,.45);background:rgba(248,165,27,.09);color:#ffd9a1}.chat-message small{display:block;margin-bottom:3px;color:#82919b;font-size:8px;letter-spacing:.1em}.chat-footer{margin-top:10px;padding-top:8px;display:flex;align-items:center;gap:7px;border-top:1px solid var(--line);color:#74828b;font-size:9px}.chat-footer i{width:6px;height:6px;border-radius:50%;background:var(--warning)}.lights-panel{padding:12px}.lights-panel .segmented{margin-top:6px}.lights-panel .signal-buttons{margin-top:6px}.lights-panel .signal-buttons button{min-height:34px}.signal-status{display:block;min-height:12px;margin-top:3px;text-align:center;color:var(--muted);font-size:8px}
+.voice-panel{width:min(860px,88%);min-height:86px;justify-self:center;padding:9px 17px 9px 10px;display:grid;grid-template-columns:auto minmax(165px,.75fr) minmax(220px,1.35fr) auto;align-items:center;gap:16px;border:1px solid rgba(69,214,208,.34);border-radius:30px;background:linear-gradient(90deg,rgba(69,214,208,.04),transparent 38%),rgba(14,20,24,.97)}.mic-button{width:62px;height:62px;display:grid;place-items:center;border:2px solid var(--accent);border-radius:50%;background:#123239}.mic-button span{width:16px;height:24px;position:relative;border:3px solid #78e5e0;border-radius:99px}.mic-button span:after{content:"";width:25px;height:16px;position:absolute;left:-8px;top:10px;border:3px solid var(--accent);border-top:0;border-radius:0 0 14px 14px}.voice-copy h2{margin:0;font-size:18px}.voice-copy p{margin:2px 0 0;color:var(--muted);font-size:10px}.waveform{height:48px;display:flex;align-items:center;justify-content:center;gap:3px}.waveform i{width:3px;min-height:4px;border-radius:99px;background:#397b7a;opacity:.58}.voice-panel.listening .waveform i{background:var(--accent);opacity:.9}.voice-panel.listening .mic-button{box-shadow:0 0 24px rgba(69,214,208,.35)}.voice-tip{display:flex;align-items:center;gap:7px;color:#7e8b95;font-size:9px}.voice-tip i{flex:0 0 auto}
+@media(min-height:760px){.cockpit{padding:20px 30px;grid-template-rows:56px minmax(0,1fr) 116px;gap:18px}.controls{gap:22px}.panel{padding:20px}.right-stack,.left-stack{gap:10px}.window-list{margin-top:10px;gap:6px}.window-row{min-height:48px}.window-row b{font-size:13px}.window-row small{font-size:9px}.toggle{padding:3px}.toggle button{min-height:34px;font-size:11px}.close-all{min-height:36px;font-size:10px}.lights-panel{padding:14px 20px}.voice-panel{min-height:108px}.mic-button{width:82px;height:82px}}
+@media(max-width:900px){.voice-tip{display:none}.voice-panel{grid-template-columns:auto minmax(150px,.75fr) minmax(190px,1.35fr)}.controls{grid-template-columns:minmax(200px,.9fr) minmax(210px,1fr) minmax(260px,1fr)}}
+.voice-panel.vehicle-alert{border-color:var(--warning);box-shadow:0 0 24px rgba(248,165,27,.3)}.voice-panel.vehicle-alert .voice-copy h2{color:#ffd18b}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.001ms!important;animation-iteration-count:1!important}}
+
+/* 車體互動：方向燈只呈現車上效果，閃爍燈改為遠燈快閃五次。 */
+.signal-buttons button{display:flex;align-items:center;justify-content:center;gap:5px}
+.signal-buttons button b{font-size:22px;line-height:1}
+.signal-buttons button span{font-size:9px}
+.car-stage{perspective:900px}
+.vehicle-shell{width:min(100%,340px);height:100%;position:relative;display:grid;place-items:center;transform-style:preserve-3d;transition:transform .85s cubic-bezier(.2,.8,.2,1)}
+.vehicle-shell img{width:100%;height:100%;object-fit:contain;z-index:1;filter:drop-shadow(0 15px 22px rgba(0,0,0,.42))}
+.car-stage.detail-view .vehicle-shell{transform:rotateX(54deg) rotateZ(-78deg) scale(.88)}
+.car-stage.detail-view.view-left .vehicle-shell{transform:rotateX(54deg) rotateZ(-72deg) rotateY(-9deg) scale(.88)}
+.car-stage.detail-view.view-right .vehicle-shell{transform:rotateX(54deg) rotateZ(-108deg) rotateY(9deg) scale(.88)}
+.car-stage.detail-view.view-both .vehicle-shell{transform:rotateX(54deg) rotateZ(-90deg) scale(.86)}
+.car-stage.detail-view .car-halo{transform:scaleX(1.25) scaleY(.55)}
+.signal-left .front-left,.signal-left .rear-left,.signal-right .front-right,.signal-right .rear-right{animation:blink 1s step-end infinite}
+.headlight-flash .headlight{animation:highBeamFlash 1s step-end 1}
+@keyframes highBeamFlash{0%,20%,40%,60%,80%{opacity:1;box-shadow:0 0 16px #fff,0 -35px 65px #d9fdff}10%,30%,50%,70%,90%,100%{opacity:0}}
+.window-glass,.door-leaf{position:absolute;z-index:4;pointer-events:none;opacity:0;transition:transform .75s cubic-bezier(.2,.8,.2,1),opacity .35s,background .5s}
+.window-glass{width:16%;height:17%;border:1px solid rgba(133,238,245,.78);border-radius:30% 30% 14% 14%;background:linear-gradient(145deg,rgba(142,242,247,.72),rgba(23,72,84,.8));box-shadow:inset 0 0 12px rgba(201,252,255,.5)}
+.window-glass.front-left{top:32%;left:26%}.window-glass.front-right{top:32%;right:26%}.window-glass.rear-left{bottom:31%;left:26%}.window-glass.rear-right{bottom:31%;right:26%}.window-glass.sunroof{width:25%;height:22%;top:39%;left:37.5%}
+.window-glass.open{opacity:.82;transform:translateZ(18px) scaleY(.12)}.window-glass.sunroof.open{transform:translateY(38%) translateZ(18px) scaleY(.2)}
+.door-leaf{width:19%;height:23%;border:2px solid rgba(248,165,27,.82);border-radius:8px;background:linear-gradient(135deg,rgba(78,157,138,.88),rgba(24,73,68,.92));box-shadow:0 0 18px rgba(248,165,27,.25);transform-origin:right center}
+.door-leaf.front-left{top:27%;left:22%}.door-leaf.front-right{top:27%;right:22%;transform-origin:left center}.door-leaf.rear-left{bottom:26%;left:22%}.door-leaf.rear-right{bottom:26%;right:22%;transform-origin:left center}
+.door-leaf.open{opacity:1;transform:translateZ(20px) rotateY(-68deg)}.door-leaf.front-right.open,.door-leaf.rear-right.open{transform:translateZ(20px) rotateY(68deg)}
+
+/* 真實側視資產取代舊的 3D 假門片；俯視與側視以淡入淡出切換。 */
+.vehicle-shell{width:100%;height:100%;transform:none!important;transition:none}
+.car-view{position:absolute;inset:0;width:100%!important;height:100%!important;object-fit:contain;transition:opacity .65s ease,transform .85s cubic-bezier(.2,.8,.2,1);backface-visibility:hidden}
+.car-top{opacity:1;transform:scale(1)}
+.car-side{opacity:0;transform:translateY(8%) scale(.88)}
+.side-open{pointer-events:none}
+.car-stage.detail-view .car-top{opacity:0;transform:scale(.86)}
+.car-stage.detail-view .side-closed{opacity:1;transform:translateY(0) scale(1)}
+.car-stage.detail-view .side-open{opacity:0;transform:translateY(0) scale(.97)}
+.car-stage.detail-view.doors-open .side-closed{opacity:0;transform:translateY(0) scale(.97)}
+.car-stage.detail-view.doors-open .side-open{opacity:1;transform:translateY(0) scale(1)}
+.side-window{position:absolute;z-index:5;top:27.5%;height:19%;border-radius:14% 14% 5% 5%;background:linear-gradient(180deg,rgba(15,21,25,.94),rgba(32,45,49,.92));opacity:0;transform-origin:center bottom;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .45s}
+.side-window.front{left:32%;width:21%}.side-window.rear{left:54%;width:23%}
+.car-stage.detail-view:not(.doors-open) .side-window{opacity:.72}
+.car-stage.detail-view:not(.doors-open) .side-window.open{transform:translateY(68%) scaleY(.08);opacity:.25}
+.car-stage.detail-view .headlight.right{display:none}.car-stage.detail-view .headlight.left{top:49%;left:7%;width:5%;height:3%;transform:none}
+.car-stage.detail-view .indicator.front-left,.car-stage.detail-view .indicator.front-right{top:51%;left:8%;right:auto;bottom:auto}
+.car-stage.detail-view .indicator.rear-left,.car-stage.detail-view .indicator.rear-right{top:50%;right:7%;left:auto;bottom:auto}
+
+/* 門窗動作只暫時切到側視，完成後由 JS 自動回到俯視圖。 */
+.side-windows-down{opacity:0;transform:translateY(0) scale(.97)}
+.car-stage.detail-view.window-opening .side-closed{animation:sideFadeOut .9s .45s ease forwards}
+.car-stage.detail-view.window-opening .side-windows-down{animation:sideFadeIn .9s .45s ease forwards}
+.car-stage.detail-view.window-closing .side-closed{opacity:0;animation:sideFadeIn .9s .45s ease forwards}
+.car-stage.detail-view.window-closing .side-windows-down{opacity:1;animation:sideFadeOut .9s .45s ease forwards}
+.car-stage.detail-view.door-opening .side-closed{animation:sideFadeOut .9s .45s ease forwards}
+.car-stage.detail-view.door-opening .side-open{animation:sideFadeIn .9s .45s ease forwards}
+.car-stage.detail-view.door-closing .side-closed{opacity:0;animation:sideFadeIn .9s .45s ease forwards}
+.car-stage.detail-view.door-closing .side-open{opacity:1;animation:sideFadeOut .9s .45s ease forwards}
+@keyframes sideFadeIn{from{opacity:0;transform:translateY(0) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes sideFadeOut{from{opacity:1;transform:translateY(0) scale(1)}to{opacity:0;transform:translateY(0) scale(.97)}}
+
+/* 真實車燈光束：從車頭燈位置向前展開，不再顯示圓形光點。 */
+.headlight{top:-43%;width:40%;height:52%;border-radius:48% 48% 18% 18%;background:radial-gradient(ellipse at 50% 100%,rgba(238,254,255,.9) 0,rgba(211,248,255,.42) 18%,rgba(178,231,243,.14) 48%,transparent 73%);box-shadow:none;clip-path:none;filter:blur(5px);transform:none!important}
+.headlight.left{left:8%}.headlight.right{right:8%}
+.lights-low .headlight{opacity:.48;height:40%;top:-31%;filter:blur(7px)}
+.lights-high .headlight{opacity:.82;filter:blur(5px) drop-shadow(0 0 10px rgba(218,250,255,.5))}
+.headlight-flash .headlight{animation:realBeamFlash 1s step-end 1}
+@keyframes realBeamFlash{0%,20%,40%,60%,80%{opacity:1;filter:blur(1px) drop-shadow(0 0 13px #d9fdff)}10%,30%,50%,70%,90%,100%{opacity:0}}
+.car-stage.detail-view .headlight{display:none}
+
+/* 四窗獨立慢速動畫：前窗、後窗、全部窗各使用對應的真實內裝狀態。 */
+.side-front-down,.side-rear-down{opacity:0;transform:translateY(0) scale(.97)}
+.car-stage.detail-view.view-right .vehicle-shell{transform:scaleX(-1)!important}
+.car-stage.detail-view.window-opening .side-front-down,
+.car-stage.detail-view.window-opening .side-rear-down,
+.car-stage.detail-view.window-opening .side-windows-down,
+.car-stage.detail-view.window-closing .side-front-down,
+.car-stage.detail-view.window-closing .side-rear-down,
+.car-stage.detail-view.window-closing .side-windows-down{animation:none;opacity:0}
+.car-stage.detail-view.window-opening.window-front .side-closed,
+.car-stage.detail-view.window-opening.window-rear .side-closed,
+.car-stage.detail-view.window-opening.window-both .side-closed{animation:slowWindowOut 2.25s .65s ease-in-out forwards}
+.car-stage.detail-view.window-opening.window-front .side-front-down,
+.car-stage.detail-view.window-opening.window-rear .side-rear-down,
+.car-stage.detail-view.window-opening.window-both .side-windows-down{animation:slowWindowIn 2.25s .65s ease-in-out forwards}
+.car-stage.detail-view.window-closing.window-front .side-closed,
+.car-stage.detail-view.window-closing.window-rear .side-closed,
+.car-stage.detail-view.window-closing.window-both .side-closed{opacity:0;animation:slowWindowIn 2.25s .65s ease-in-out forwards}
+.car-stage.detail-view.window-closing.window-front .side-front-down,
+.car-stage.detail-view.window-closing.window-rear .side-rear-down,
+.car-stage.detail-view.window-closing.window-both .side-windows-down{opacity:1;animation:slowWindowOut 2.25s .65s ease-in-out forwards}
+@keyframes slowWindowIn{0%{opacity:0;transform:translateY(0) scale(.99)}25%{opacity:.12}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes slowWindowOut{0%{opacity:1;transform:translateY(0) scale(1)}75%{opacity:.12}100%{opacity:0;transform:translateY(0) scale(.99)}}
+.glass-edge{display:none;position:absolute;z-index:7;top:28%;left:32.5%;width:20%;height:2px;border-radius:99px;background:linear-gradient(90deg,transparent,rgba(181,239,244,.85) 18%,rgba(181,239,244,.85) 82%,transparent);box-shadow:0 2px 5px rgba(114,218,226,.42)}
+.car-stage.detail-view.window-opening .glass-edge{display:block;animation:glassDescend 2.25s .65s ease-in-out forwards}
+.car-stage.detail-view.window-opening.window-rear .glass-edge{left:54%;width:22%}
+.car-stage.detail-view.window-opening.window-both .glass-edge{box-shadow:0 2px 5px rgba(114,218,226,.42),76px 0 0 rgba(181,239,244,.78)}
+@keyframes glassDescend{0%{top:28%;opacity:.9}75%{opacity:.75}100%{top:45%;opacity:0}}
+
+/* 近燈略微增亮，但仍保持低於遠燈。 */
+.lights-low .headlight{opacity:.62;background:radial-gradient(ellipse at 50% 100%,rgba(241,255,255,.92) 0,rgba(213,249,255,.5) 20%,rgba(178,231,243,.18) 50%,transparent 74%)}
+
+/* 物理式升降窗：固定側視比例，以可見內裝為底，玻璃本體上下移動。 */
+.car-stage.detail-view .vehicle-shell{width:100%;height:auto;aspect-ratio:2/1}
+.glass-edge{display:none!important}
+.moving-glass{display:none;position:absolute;z-index:8;top:26.5%;height:18%;overflow:hidden;border:1px solid rgba(188,225,230,.32);background:linear-gradient(145deg,rgba(62,75,81,.9),rgba(20,28,33,.78) 58%,rgba(79,96,101,.68));box-shadow:inset 0 0 10px rgba(210,242,245,.12);transform:translateY(0);transform-origin:center bottom;will-change:transform,opacity}
+.moving-glass.front-glass{left:34.5%;width:18.5%;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.moving-glass.rear-glass{left:54.2%;width:22.4%;clip-path:polygon(0 0,83% 0,100% 100%,0 100%)}
+.car-stage.detail-view.window-front .front-glass,
+.car-stage.detail-view.window-rear .rear-glass,
+.car-stage.detail-view.window-both .moving-glass{display:block}
+
+/* 開窗：先顯示有座椅的開窗圖，再讓玻璃下降進車門。 */
+.car-stage.detail-view.window-opening.window-front .side-closed,
+.car-stage.detail-view.window-opening.window-rear .side-closed,
+.car-stage.detail-view.window-opening.window-both .side-closed{animation:none;opacity:0}
+.car-stage.detail-view.window-opening.window-front .side-front-down,
+.car-stage.detail-view.window-opening.window-rear .side-rear-down,
+.car-stage.detail-view.window-opening.window-both .side-windows-down{animation:none;opacity:1;transform:translateY(0) scale(1)}
+.car-stage.detail-view.window-opening .moving-glass{animation:glassMoveDown 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards}
+
+/* 關窗：從車門內升起玻璃，抵達窗框後才換回完整關窗圖。 */
+.car-stage.detail-view.window-closing.window-front .side-front-down,
+.car-stage.detail-view.window-closing.window-rear .side-rear-down,
+.car-stage.detail-view.window-closing.window-both .side-windows-down{animation:none;opacity:1;transform:translateY(0) scale(1)}
+.car-stage.detail-view.window-closing .side-closed{animation:closedStateAfterRise 3s .55s linear forwards}
+.car-stage.detail-view.window-closing .moving-glass{animation:glassMoveUp 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards}
+@keyframes glassMoveDown{0%{transform:translateY(0);opacity:.88}88%{opacity:.82}100%{transform:translateY(108%);opacity:.12}}
+@keyframes glassMoveUp{0%{transform:translateY(108%);opacity:.12}12%{opacity:.82}100%{transform:translateY(0);opacity:.88}}
+@keyframes closedStateAfterRise{0%,88%{opacity:0}100%{opacity:1}}
+
+/* 側視底圖全程保留，避免大型狀態圖解碼或切換時車體短暫消失。 */
+.car-stage.detail-view.window-opening .side-closed{animation:none!important;opacity:1!important;transform:translateY(0) scale(1)!important}
+.car-stage.detail-view.window-opening.window-front .side-front-down,
+.car-stage.detail-view.window-opening.window-rear .side-rear-down,
+.car-stage.detail-view.window-opening.window-both .side-windows-down{z-index:2}
+.car-stage.detail-view.window-opening .moving-glass{z-index:3}
+
+/* Jetson Qt WebEngine 相容：不用 aspect-ratio，避免側視容器被算成 0 高度。 */
+.car-stage.detail-view .vehicle-shell{width:100%!important;height:0!important;min-height:0!important;padding-bottom:50%;aspect-ratio:auto!important;align-self:center;overflow:visible}
+.car-stage.detail-view .car-view{inset:0 0 auto 0;height:auto!important;aspect-ratio:auto!important}
+.car-stage.detail-view .headlight,.car-stage.detail-view .indicator{display:none!important}
+
+/* 真車窗框會遮住降入門板的玻璃：玻璃只允許在窗框開口內出現。 */
+.glass-aperture{display:none;position:absolute;z-index:8;top:26.5%;height:18%;overflow:hidden;pointer-events:none}
+.glass-aperture.front-aperture{left:34.5%;width:18.5%;clip-path:polygon(17% 0,100% 0,100% 100%,0 100%)}
+.glass-aperture.rear-aperture{left:54.2%;width:22.4%;clip-path:polygon(0 0,83% 0,100% 100%,0 100%)}
+.car-stage.detail-view.window-front .front-aperture,
+.car-stage.detail-view.window-rear .rear-aperture,
+.car-stage.detail-view.window-both .glass-aperture{display:block}
+.glass-aperture .moving-glass{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;clip-path:none!important;border:1px solid rgba(188,225,230,.3);border-radius:0;background:linear-gradient(145deg,rgba(73,87,92,.88),rgba(21,29,34,.8) 58%,rgba(89,104,108,.7));box-shadow:inset 0 0 10px rgba(210,242,245,.12)}
+.car-stage.detail-view.window-opening .glass-aperture .moving-glass{animation:glassInsideDoorDown 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards}
+.car-stage.detail-view.window-closing .glass-aperture .moving-glass{animation:glassInsideDoorUp 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards}
+@keyframes glassInsideDoorDown{0%{transform:translateY(0);opacity:.9}100%{transform:translateY(105%);opacity:.82}}
+@keyframes glassInsideDoorUp{0%{transform:translateY(105%);opacity:.82}100%{transform:translateY(0);opacity:.9}}
+
+/* 視角分段切換，避免俯視車與側視車重疊成殘影。 */
+.car-view{transition:opacity .22s ease,transform .32s ease!important}
+.car-top{transition-delay:.22s!important}
+.car-side{transition-delay:0s!important}
+.car-stage.detail-view .car-top{transition-delay:0s!important}
+.car-stage.detail-view .car-side{transition-delay:.22s!important}
+
+/* 依實車窗框重新校正裁切形狀，動態玻璃使用與靜態深色玻璃一致的色調。 */
+.glass-aperture{top:25.5%;height:15.5%}
+.glass-aperture.front-aperture{left:38.5%;width:15.2%;clip-path:polygon(16% 0,100% 0,96% 100%,0 100%)}
+.glass-aperture.rear-aperture{left:54.4%;width:19.3%;clip-path:polygon(0 0,84% 4%,100% 100%,0 100%)}
+.glass-aperture .moving-glass{border:0!important;background:linear-gradient(150deg,rgba(43,50,54,.98),rgba(14,19,22,.98) 62%,rgba(34,41,44,.98))!important;box-shadow:inset 0 1px 2px rgba(205,225,228,.08)!important}
+
+/* 動畫淡出期間仍保留右側方向，防止側視圖翻回左側閃一下。 */
+.car-stage.view-right .vehicle-shell{transform:scaleX(-1)!important}
+
+/* 掃描 1774x887 車圖所得窗框：前窗 x=704..960，後窗 x=992..1312，y=256..352。 */
+.glass-aperture{top:28.86%!important;height:10.82%!important}
+.glass-aperture.front-aperture{left:39.68%!important;width:14.43%!important;clip-path:polygon(14% 0,100% 0,96% 100%,0 100%)!important}
+.glass-aperture.rear-aperture{left:55.92%!important;width:18.04%!important;clip-path:polygon(0 0,86% 2%,100% 100%,0 100%)!important}
+.glass-aperture .moving-glass{inset:0!important;width:100%!important;height:100%!important;background:none!important;border:0!important;box-shadow:none!important;overflow:visible!important}
+.front-aperture .glass-texture{position:absolute!important;max-width:none!important;width:693.0%!important;height:auto!important;left:-275.0%!important;top:-266.7%!important;object-fit:fill!important;filter:none!important}
+.rear-aperture .glass-texture{position:absolute!important;max-width:none!important;width:554.3%!important;height:auto!important;left:-310.0%!important;top:-266.7%!important;object-fit:fill!important;filter:none!important}
+
+/* 動畫完全由 before/after 車窗狀態圖推導；未動作的窗保持原狀。 */
+.side-state-before,.side-state-after{opacity:0;transform:translateY(0) scale(1)}
+.car-stage.detail-view.window-opening .side-state-before{opacity:0!important}
+.car-stage.detail-view.window-opening .side-state-after{opacity:1!important;z-index:2;transform:translateY(0) scale(1)!important}
+.car-stage.detail-view.window-closing .side-state-before{opacity:1!important;z-index:2;transform:translateY(0) scale(1)!important}
+.car-stage.detail-view.window-closing .side-state-after{opacity:0!important;z-index:3;transform:translateY(0) scale(1)!important;animation:showFinalWindowState 2.7s .55s linear forwards!important}
+@keyframes showFinalWindowState{0%,91%{opacity:0}100%{opacity:1}}
+
+/* 真實玻璃像素只在原窗框內升降，進入門板後由 overflow 裁掉。 */
+.car-stage.detail-view.window-opening .glass-aperture .moving-glass{animation:exactGlassDown 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards!important}
+.car-stage.detail-view.window-closing .glass-aperture .moving-glass{animation:exactGlassUp 2.35s .55s cubic-bezier(.35,.05,.25,1) forwards!important}
+@keyframes exactGlassDown{from{transform:translateY(0)}to{transform:translateY(105%)}}
+@keyframes exactGlassUp{from{transform:translateY(105%)}to{transform:translateY(0)}}
+
+/* 車門動畫仍使用目前窗戶狀態作為關門底圖。 */
+.car-stage.detail-view.door-opening .side-state-before{opacity:1!important;z-index:1}
+.car-stage.detail-view.door-opening .side-open{animation:sideFadeIn .9s .45s ease forwards!important;z-index:2}
+.car-stage.detail-view.door-closing .side-open{opacity:1;animation:sideFadeOut .9s .45s ease forwards!important;z-index:2}
+.car-stage.detail-view.door-closing .side-state-after{opacity:1!important;z-index:1}
+
+/* 動態玻璃只保留黑色玻璃面：不含白色窗框，並可透視下方座椅。 */
+.glass-aperture.front-aperture{clip-path:polygon(18% 5%,97% 5%,93% 96%,3% 96%)!important}
+.glass-aperture.rear-aperture{clip-path:polygon(2% 5%,82% 7%,96% 96%,3% 96%)!important}
+.glass-aperture .glass-texture{display:none!important}
+.glass-aperture .moving-glass{background:linear-gradient(150deg,rgba(28,34,38,.72),rgba(8,12,15,.66) 58%,rgba(35,43,47,.7))!important;border:0!important;box-shadow:inset 0 1px 0 rgba(215,235,238,.08),inset 0 -1px 0 rgba(5,8,10,.45)!important;opacity:1!important;backdrop-filter:brightness(.82) saturate(.8)}
+.glass-aperture .moving-glass:after{content:"";position:absolute;inset:0;background:linear-gradient(118deg,transparent 12%,rgba(190,217,220,.09) 34%,transparent 51%);pointer-events:none}
+
+/* 玻璃只在黑色窗洞內移動；四周留出安全內縮，絕不覆蓋白色車框。 */
+.glass-aperture{top:29.35%!important;height:9.65%!important}
+.glass-aperture.front-aperture{left:40.20%!important;width:13.25%!important;clip-path:polygon(15% 4%,98% 4%,94% 96%,2% 96%)!important}
+.glass-aperture.rear-aperture{left:56.35%!important;width:16.75%!important;clip-path:polygon(1% 5%,84% 7%,97% 96%,2% 96%)!important}
+
+/* 獨立 SVG 車窗模型：固定窗洞負責裁切，玻璃在窗框內升降。 */
+.glass-aperture{display:none!important}
+.window-glass-model{display:none;position:absolute;inset:0 0 auto 0;width:100%;height:auto;z-index:8;overflow:visible;pointer-events:none}
+.window-glass-model .front-window-glass,.window-glass-model .rear-window-glass{display:none}
+.car-stage.detail-view.window-front .window-glass-model,
+.car-stage.detail-view.window-rear .window-glass-model,
+.car-stage.detail-view.window-both .window-glass-model{display:block}
+.car-stage.window-front .front-window-glass,
+.car-stage.window-rear .rear-window-glass,
+.car-stage.window-both .front-window-glass,
+.car-stage.window-both .rear-window-glass{display:block}
+.window-glass-model .moving-window-glass{transform-box:view-box;transform-origin:0 0;will-change:transform}
+.car-stage.detail-view.window-opening .moving-window-glass{animation:modeledGlassDown 2.35s .28s cubic-bezier(.35,.05,.25,1) forwards}
+.car-stage.detail-view.window-closing .moving-window-glass{animation:modeledGlassUp 2.35s .28s cubic-bezier(.35,.05,.25,1) forwards}
+@keyframes modeledGlassDown{from{transform:translateY(0)}to{transform:translateY(128px)}}
+@keyframes modeledGlassUp{from{transform:translateY(128px)}to{transform:translateY(0)}}
+.window-glass-model{display:block!important;opacity:0;transition:opacity .28s ease!important}
+.car-stage.detail-view.window-front .window-glass-model,
+.car-stage.detail-view.window-rear .window-glass-model,
+.car-stage.detail-view.window-both .window-glass-model{opacity:1}
+
+/* 俯視與側視分段切換，禁止交叉淡化造成車頂上方的懸浮殘影。 */
+.car-view{transition:opacity .16s linear,transform .22s ease!important}
+.car-top{transition-delay:.16s!important}
+.car-side{transition-delay:0s!important}
+.car-stage.detail-view .car-top{transition-delay:0s!important}
+.car-stage.detail-view .car-side{transition-delay:.16s!important}
+
+/* 固定式後三角窗由側視底圖呈現；動態 SVG 僅包含可升降玻璃。 */
+
+/* 長篇 RAG 回覆不得改變 HMI 網格尺寸；完整內容只在對話區內捲動。 */
+.chat-panel{min-height:0;max-height:100%;display:flex;flex-direction:column;overflow:hidden;contain:layout paint}
+.chat-panel>header,.chat-footer{flex:0 0 auto}
+.chat-messages{min-height:0;max-height:100%;flex:1 1 0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain}
+.chat-message{min-width:0;flex:0 0 auto;overflow-wrap:anywhere;word-break:break-word}
+.chat-message span.typing:after{content:"";width:2px;height:1.05em;margin-left:3px;display:inline-block;vertical-align:-.12em;border-radius:2px;background:var(--accent);animation:typingCursor .72s step-end infinite}
+@keyframes typingCursor{0%,48%{opacity:1}49%,100%{opacity:0}}
+
+/* 底部只顯示簡短狀態；完整 LLM 回覆保留在左側對話紀錄。 */
+.voice-copy{min-width:0;overflow:hidden}
+.voice-copy h2{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.voice-copy p{max-height:2.8em;display:-webkit-box;overflow:hidden;line-height:1.4;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow-wrap:anywhere}
+.voice-tip{min-width:0;overflow:hidden}
+.voice-tip span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* 關窗末端不切換大型底圖；玻璃升起後直接整體淡出。 */
+.car-stage.detail-view.window-closing .side-state-before{opacity:1!important;z-index:2!important}
+.car-stage.detail-view.window-closing .side-state-after{opacity:0!important;animation:none!important}
+
+/*
+ * 收尾全程維持側視座標：可動玻璃先在原窗框內淡出，再切回俯視。
+ * 固定三角窗由下方完整車圖接手，因此不會突然消失或跟著漂移。
+ */
+.car-stage.detail-view.action-ending .moving-window-glass{opacity:0!important;transition:opacity .16s linear!important}
+.car-stage.detail-view.action-ending.window-closing .side-state-before{opacity:0!important}
+.car-stage.detail-view.action-ending.window-closing .side-state-after{opacity:1!important;animation:none!important;z-index:2!important}
+
+/*
+ * 恢復升降動畫；SVG 路徑已依新側視車窗向內縮，clipPath 只允許玻璃
+ * 在窗洞內顯示，右側翻轉時沿用同一組局部座標。
+ */
+.window-glass-model{display:block!important;overflow:hidden!important}
+
+/*
+ * 車窗動作收尾：玻璃仍在完整終點時直接切換俯視。所有側視層在解除
+ * view-right 前即刻隱藏，避免關窗閃出無玻璃底圖或右側翻回左側。
+ */
+.car-stage.returning-overhead .vehicle-shell{transform:none!important}
+.car-stage.returning-overhead .car-side,
+.car-stage.returning-overhead .window-glass-model{opacity:0!important;animation:none!important;transition:none!important}
+.car-stage.returning-overhead .car-top{opacity:1!important;transform:scale(1)!important;transition:none!important;transition-delay:0s!important}
+
+/* 天窗 UI：不加邊框或光暈，只以透明度讓原車頂區域變淡。 */
+.sunroof-indicator{position:absolute;left:42%;top:39%;width:16%;height:28%;z-index:4;border:0;border-radius:28% 28% 18% 18%;background:rgba(190,210,214,.32);box-shadow:none;opacity:0;pointer-events:none;transition:opacity .28s ease}
+.car-stage.sunroof-open:not(.detail-view) .sunroof-indicator{opacity:.42}
+
+/* 右側控制區依內容收合，避免車窗卡片被撐出大片空白。 */
+.right-stack{grid-template-rows:auto auto auto!important;align-content:start;gap:12px!important}
+.right-stack>.panel{background:linear-gradient(145deg,rgba(69,214,208,.035),transparent 38%),rgba(18,24,29,.97);box-shadow:0 10px 28px rgba(0,0,0,.16)}
+.windows-panel{min-height:auto;height:auto;overflow:visible}
+.windows-panel header,.lights-panel header{padding-bottom:9px;border-bottom:1px solid rgba(142,154,164,.12)}
+.windows-panel .window-list{margin-top:9px;gap:6px}
+.windows-panel .window-row{background:linear-gradient(90deg,rgba(69,214,208,.025),transparent 58%),rgba(10,14,17,.48)}
+.lights-panel .segmented{margin-top:10px}
+
+/* 駕駛主要資訊：左上只保留大型車速，確保可快速掃讀。 */
+.left-stack{grid-template-rows:minmax(150px,.58fr) minmax(0,1.42fr)}
+.speed-panel{min-height:150px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;background:radial-gradient(circle at 72% 68%,rgba(69,214,208,.12),transparent 43%),rgba(18,24,29,.97)}
+.speed-icon{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(69,214,208,.24);border-radius:50%;background:var(--accent-soft);color:#91e7e3;font-size:20px}
+.speed-readout{display:flex;align-items:flex-end;gap:10px;margin:2px 0 3px}
+.speed-readout strong{font-size:clamp(62px,7.2vw,104px);font-weight:650;line-height:.88;letter-spacing:-.055em;color:#f2ffff;font-variant-numeric:tabular-nums;text-shadow:0 0 24px rgba(69,214,208,.18)}
+.speed-readout span{padding-bottom:7px;color:#a9b7be;font-size:14px;font-weight:600;letter-spacing:.06em}
+.speed-scale{height:5px;display:grid;grid-template-columns:repeat(7,1fr);gap:5px}
+.speed-scale i{border-radius:99px;background:#29363d}.speed-scale i:first-child,.speed-scale i:nth-child(2){background:var(--accent);box-shadow:0 0 8px rgba(69,214,208,.34)}
+.car-column{grid-template-rows:auto minmax(0,1fr) auto}
+
+/* 右下即時資訊：保留數值，移除行車資訊外框、標題與 LIVE。 */
+.info-panel{min-width:0;padding:0;border:0;background:transparent}
+.info-grid{margin-top:0;display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:7px}
+.info-grid>div{min-width:0;min-height:70px;padding:9px 10px;border:1px solid var(--line);border-radius:11px;background:rgba(10,14,17,.48)}
+.info-grid small{display:block;margin-bottom:5px;color:var(--muted);font-size:8px;letter-spacing:.08em}
+.info-time strong{font-size:25px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;color:#e9fbfa}
+.info-metric div{display:flex;align-items:baseline;gap:3px;white-space:nowrap}
+.info-metric strong{font-size:20px;line-height:1;font-weight:600;font-variant-numeric:tabular-nums;color:#e9fbfa}
+.info-metric span{color:var(--muted);font-size:9px}
+.info-battery{width:100%;height:4px;margin-top:7px;display:block;overflow:hidden;border-radius:99px;background:#263139}
+.info-battery i{display:block;width:0;height:100%;border-radius:inherit;background:var(--accent);box-shadow:0 0 7px rgba(69,214,208,.48);transition:width .3s ease}
+
+@media(max-width:1050px){.info-grid{grid-template-columns:1fr 1fr}.info-time{grid-column:1/-1}.info-grid>div{min-height:54px}.speed-readout strong{font-size:62px}}
+
+/* 音量只在收到變更時由右側滑入，顯示後自動收回。 */
+.volume-drawer{width:230px;min-height:92px;position:fixed;right:18px;top:50%;z-index:40;padding:14px;display:grid;grid-template-columns:48px 1fr;align-items:center;gap:12px;border:1px solid rgba(69,214,208,.38);border-radius:17px;background:linear-gradient(135deg,rgba(69,214,208,.09),transparent 56%),rgba(15,21,26,.98);box-shadow:0 18px 45px rgba(0,0,0,.46);opacity:0;transform:translate(calc(100% + 30px),-50%);transition:transform .34s cubic-bezier(.22,.82,.3,1),opacity .22s ease;pointer-events:none}
+.volume-drawer.visible{opacity:1;transform:translate(0,-50%)}
+.volume-drawer-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;background:var(--accent-soft);color:#9ff1ed;font-size:13px}
+.volume-drawer-copy{min-width:0}.volume-drawer-copy>small{display:block;color:var(--muted);font-size:9px;letter-spacing:.12em}.volume-drawer-copy>div:nth-child(2){display:flex;align-items:baseline;gap:3px;margin-top:2px}.volume-drawer-copy strong{font-size:30px;line-height:1;font-weight:650;font-variant-numeric:tabular-nums;color:#f1ffff}.volume-drawer-copy span{color:#9eabb3;font-size:12px}
+.volume-drawer-track{height:5px;margin-top:8px;overflow:hidden;border-radius:99px;background:#2a353c}.volume-drawer-track i{display:block;width:0;height:100%;border-radius:inherit;background:var(--accent);box-shadow:0 0 8px rgba(69,214,208,.48);transition:width .25s ease}
+
+/* 方向燈動畫只允許套用到獨立燈號，不影響同名的車門狀態標籤。 */
+.signal-left .door-badge,.signal-right .door-badge{animation:none!important}
+.signal-left .indicator.front-left,.signal-left .indicator.rear-left,
+.signal-right .indicator.front-right,.signal-right .indicator.rear-right{animation:blink 1s step-end infinite}
+
+/* 本機音樂播放器：只在操作時滑出，不使用持續動畫，避免增加 Jetson 負擔。 */
+.music-toggle{min-height:31px;padding:5px 11px;display:flex;align-items:center;gap:6px;border:1px solid rgba(69,214,208,.28);border-radius:999px;background:rgba(69,214,208,.07);color:#bde9e6;font-size:11px}
+.music-toggle span{color:var(--accent);font-size:14px}.music-toggle.selected{border-color:rgba(69,214,208,.55);background:var(--accent-soft);color:#efffff}
+.music-drawer{width:min(340px,calc(100vw - 28px));position:fixed;z-index:60;right:18px;top:58px;padding:17px;border:1px solid rgba(69,214,208,.35);border-radius:18px;background:linear-gradient(145deg,rgba(69,214,208,.08),transparent 42%),rgba(13,19,23,.985);box-shadow:0 24px 60px rgba(0,0,0,.58);opacity:0;transform:translateX(calc(100% + 34px));transition:transform .24s ease,opacity .18s ease;pointer-events:none}
+.music-drawer.visible{opacity:1;transform:translateX(0);pointer-events:auto}.music-drawer header{display:flex;align-items:flex-start;justify-content:space-between}.music-drawer header small{display:block;margin-bottom:2px;color:var(--muted);font-size:8px;font-weight:700;letter-spacing:.18em}.music-drawer h2{margin:0;font-size:18px}
+.music-close{width:31px;height:31px;border:1px solid var(--line);border-radius:9px;background:#172027;color:var(--muted);font-size:20px;line-height:1}.music-picker{width:100%;min-height:34px;margin-top:13px;border:1px dashed rgba(69,214,208,.38);border-radius:10px;background:rgba(69,214,208,.055);color:#bde9e6;font-size:10px}
+.music-now-playing{min-width:0;margin-top:13px;padding:11px;display:grid;grid-template-columns:42px minmax(0,1fr);align-items:center;gap:10px;border:1px solid var(--line);border-radius:12px;background:rgba(8,12,15,.62)}.music-note{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:21px}.music-drawer.playing .music-note{box-shadow:0 0 15px rgba(69,214,208,.22)}.music-now-playing div{min-width:0}.music-now-playing small{display:block;margin-bottom:3px;color:var(--muted);font-size:9px}.music-now-playing strong{display:block;overflow:hidden;color:#efffff;font-size:13px;white-space:nowrap;text-overflow:ellipsis}
+.music-progress-row{margin-top:12px;display:grid;grid-template-columns:31px minmax(0,1fr) 31px;align-items:center;gap:7px;color:var(--muted);font-size:8px;font-variant-numeric:tabular-nums}.music-progress-row input{width:100%;height:4px;accent-color:var(--accent);cursor:pointer}
+.music-controls{margin-top:10px;display:flex;align-items:center;justify-content:center;gap:14px}.music-controls button{width:39px;height:36px;border:1px solid var(--line);border-radius:11px;background:#172027;color:#bac5cb;font-size:12px}.music-controls .music-play{width:48px;height:48px;border-color:rgba(69,214,208,.44);border-radius:50%;background:var(--accent-soft);color:#dffffd;font-size:17px}
+.music-hint{display:block;min-height:13px;margin-top:10px;color:var(--muted);font-size:9px;text-align:center}
+@media(max-width:700px){.music-drawer{right:14px;top:54px}.music-toggle{padding:5px 8px}.music-toggle span{font-size:12px}}
+
+/* 右側控制欄下移並填滿至語音模組上緣。 */
+.right-stack{padding-top:24px;align-content:normal!important;grid-template-rows:minmax(0,1fr) auto auto!important}
+.window-row.disabled{opacity:.48}
+.window-row.disabled button{cursor:not-allowed}
+
+/* 全部車窗使用兩個獨立按鈕。 */
+.all-window-actions{margin-top:8px;display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+.all-window-actions button{min-height:38px;border:1px solid rgba(69,214,208,.25);border-radius:10px;background:rgba(69,214,208,.07);color:#bde9e6;font-size:10px;font-weight:650}
+.all-window-actions button[data-all-windows="open"]{background:rgba(69,214,208,.13);color:#dffffd}
+.all-window-actions button:active{transform:translateY(1px);background:rgba(69,214,208,.22)}
+
+/* 頂列音樂按鈕放大；點擊後使用原本完整的浮動播放器。 */
+.music-toggle{min-height:42px!important;padding:8px 16px!important;border-radius:14px!important;font-size:13px!important}
+.music-toggle span{font-size:18px!important}
+
+/* 車頭燈、車尾燈各自成區；四個右欄模組填滿可用高度。 */
+.right-stack{padding-top:0!important;grid-template-rows:minmax(0,1fr) auto auto auto!important;align-content:stretch!important;gap:8px!important}
+.windows-panel{min-height:0;height:100%;overflow:hidden}
+.headlight-panel,.taillight-panel{padding:7px 10px!important;border-radius:15px}
+.headlight-panel header,.taillight-panel header{padding-bottom:5px;border-bottom:1px solid rgba(142,154,164,.12)}
+.headlight-panel header small,.taillight-panel header small{font-size:7px;letter-spacing:.15em}
+.headlight-panel h2,.taillight-panel h2{font-size:14px}
+.headlight-panel .pill,.taillight-panel .pill{padding:3px 6px;font-size:8px}
+.lamp-actions{margin-top:6px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.lamp-actions button{min-width:0;min-height:38px;padding:4px 3px;display:flex;align-items:center;justify-content:center;gap:5px;border:1px solid var(--line);border-radius:10px;background:linear-gradient(145deg,rgba(255,255,255,.025),transparent),#151c21;color:#99a6ae}
+.lamp-actions button b{font-size:18px;line-height:1;font-weight:600}
+.lamp-actions button span{overflow:hidden;font-size:9px;font-weight:650;white-space:nowrap;text-overflow:ellipsis}
+.headlight-actions button.selected{border-color:rgba(69,214,208,.58);background:rgba(69,214,208,.13);color:#dffffd;box-shadow:inset 0 0 0 1px rgba(69,214,208,.13)}
+.headlight-actions button.selected b{color:var(--accent);text-shadow:0 0 10px rgba(69,214,208,.65)}
+.taillight-actions button.selected{border-color:rgba(248,165,27,.6);background:rgba(248,165,27,.12);color:#ffe0ae}
+.taillight-actions button.selected b{color:var(--warning);text-shadow:0 0 10px rgba(248,165,27,.7)}
+.right-stack .info-grid{grid-template-columns:1.15fr 1fr 1fr}
+.right-stack .info-time{grid-column:auto}
+
+/* 行車燈屬於車尾燈，車模上只點亮後方燈具。 */
+.lights-driving .headlight{opacity:0}
+.lights-driving .indicator.rear-left,.lights-driving .indicator.rear-right{opacity:.65;background:#ff6b55;box-shadow:0 0 13px rgba(255,87,73,.72)}
+
+/* 煞車燈獨立放在語音助理右側，採用警示燈三角圖示。 */
+.voice-panel{width:min(1040px,94%);padding-right:10px;grid-template-columns:auto minmax(165px,.72fr) minmax(200px,1.2fr) minmax(110px,.5fr) 82px;gap:13px}
+.brake-light-button{width:82px;height:66px;padding:5px 7px;display:grid;place-items:center;border:1px solid rgba(248,165,27,.38);border-radius:20px;background:linear-gradient(145deg,rgba(248,165,27,.08),transparent 58%),#151c21;color:#d8a54f}
+.brake-light-button svg{width:31px;height:28px;overflow:visible;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px rgba(248,165,27,.25))}
+.brake-light-button span{font-size:9px;font-weight:700;letter-spacing:.06em}
+.brake-light-button.selected{border-color:rgba(255,81,74,.78);background:rgba(255,81,74,.14);color:#ff7771;box-shadow:0 0 18px rgba(255,81,74,.22),inset 0 0 0 1px rgba(255,81,74,.15)}
+.brake-light-button:active{transform:translateY(1px)}
+
+@media(max-width:900px){
+  .voice-panel{width:96%;grid-template-columns:auto minmax(145px,.8fr) minmax(150px,1fr) 74px;gap:9px}
+  .brake-light-button{width:74px;height:62px}
+}
+
+/* 右欄固定播放器：只顯示目前歌曲、進度與播放控制。 */
+.right-stack{grid-template-rows:repeat(5,auto)!important;align-content:start!important;overflow-x:hidden;overflow-y:auto;scrollbar-width:none;overscroll-behavior:contain}
+.right-stack::-webkit-scrollbar{display:none}
+.windows-panel{height:auto;min-height:272px;padding:10px 12px!important;overflow:hidden}
+.windows-panel header{padding-bottom:6px}
+.windows-panel .all-window-actions{margin-top:6px}
+.windows-panel .all-window-actions button{min-height:32px}
+.windows-panel .window-list{margin-top:6px;gap:4px}
+.windows-panel .window-row{min-height:32px}
+.music-panel{min-width:0;padding:9px 10px!important;position:relative;z-index:20;border-color:rgba(69,214,208,.3);border-radius:16px;background:linear-gradient(145deg,rgba(69,214,208,.055),transparent 48%),rgba(13,19,23,.97)!important;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.music-panel .music-now-playing{width:100%;min-width:0;min-height:54px;margin:0;padding:8px 10px;display:grid;grid-template-columns:40px minmax(0,1fr);align-items:center;gap:9px;border:1px solid var(--line);border-radius:12px;background:rgba(8,12,15,.68);color:inherit;text-align:left}
+.music-panel .music-note{width:40px;height:40px;font-size:20px}
+.music-panel.playing .music-note{box-shadow:0 0 15px rgba(69,214,208,.24)}
+.music-track-copy{min-width:0;display:block}
+.music-track-copy small{display:block;margin-bottom:3px;color:var(--muted);font-size:8px}
+.music-track-copy strong{display:block;overflow:hidden;color:#efffff;font-size:12px;white-space:nowrap;text-overflow:ellipsis}
+.music-panel .music-progress-row{margin-top:6px}
+.music-panel .music-controls{width:min(190px,100%);margin:4px auto 0;justify-content:space-between;gap:28px}
+.music-panel .music-controls button{width:35px;height:31px;border-radius:9px}
+.music-panel .music-controls .music-play{width:41px;height:41px}
+.music-panel .music-hint{min-height:10px;margin-top:3px;font-size:8px}
+.music-track-list{max-height:190px;position:absolute;z-index:80;left:10px;right:10px;top:68px;padding:5px;display:grid;gap:4px;overflow-y:auto;border:1px solid rgba(69,214,208,.38);border-radius:12px;background:rgba(10,15,19,.99);box-shadow:0 18px 38px rgba(0,0,0,.55)}
+.music-track-list[hidden]{display:none!important}
+.music-track-list button{min-width:0;min-height:38px;padding:6px 8px;display:grid;grid-template-columns:25px minmax(0,1fr);align-items:center;gap:7px;border:1px solid transparent;border-radius:8px;background:#151d22;color:#b5c0c6;text-align:left}
+.music-track-list button small{color:#65747d;font-size:8px;font-variant-numeric:tabular-nums}
+.music-track-list button span{overflow:hidden;font-size:10px;white-space:nowrap;text-overflow:ellipsis}
+.music-track-list button.selected{border-color:rgba(69,214,208,.42);background:rgba(69,214,208,.11);color:#eaffff}
+
+@media(max-height:760px){
+  .music-panel{padding:7px 9px!important}
+  .music-panel .music-now-playing{min-height:48px;padding:5px 8px}
+  .music-panel .music-note{width:36px;height:36px}
+  .music-panel .music-controls .music-play{width:37px;height:37px}
+  .music-panel .music-hint{display:none}
+  .right-stack{grid-template-rows:repeat(5,auto)!important;align-content:start!important}
+}
+
+/* 側窗操作後鎖住車輛指令 UI 十秒；外觀與原有狀態動畫保持不變。 */
+button.window-command-locked{cursor:not-allowed!important}
+@media(max-width:900px){
+ .voice-panel .voice-tip{display:flex;grid-column:3;grid-row:1;justify-self:end;z-index:5}
+ .voice-panel .voice-tip i{display:none}
+}

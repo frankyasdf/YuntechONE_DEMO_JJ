@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-09-25T08:24:09.435007+00:00",
+  "purpose": "audio file to transcript ready for LLM; production SpeechQwenDecoder versus full Whisper ASR",
+  "comparison_note": "Whisper baseline uses the settings retained in demov4.2_orin.py transcribe_fast; current main loop uses SpeechQwenDecoder",
+  "whisper_model": "/home/nvidia/YuntechONE_DEMO_JJ/Whisper_Models/faster-whisper-medium",
+  "qwen_model": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "projector": "/home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors",
+  "runs_per_audio": 5,
+  "warmup_runs_per_audio": 1,
+  "measured_runs": 12,
+  "by_audio": {
+    "/home/nvidia/YuntechONE_DEMO_JJ/audio/tts_examples/01_單一指令_開啟天窗.wav": {
+      "n": 4,
+      "original_mean_ms": 2128.4969675034517,
+      "projector_mean_ms": 1110.5523782607634,
+      "saved_mean_ms": 1017.9445892426884,
+      "reduction_pct": 47.82457315110258,
+      "speedup_x": 1.9166110569560815
+    },
+    "/home/nvidia/YuntechONE_DEMO_JJ/audio/tts_examples/03_三指令_開啟天窗_提高音量_降低溫度.wav": {
+      "n": 4,
+      "original_mean_ms": 2310.960058508499,
+      "projector_mean_ms": 1676.8021332536591,
+      "saved_mean_ms": 634.1579252548399,
+      "reduction_pct": 27.441319157377713,
+      "speedup_x": 1.3781948464153746
+    },
+    "/home/nvidia/YuntechONE_DEMO_JJ/audio/test.wav": {
+      "n": 4,
+      "original_mean_ms": 3149.1468697568052,
+      "projector_mean_ms": 2415.4359612512053,
+      "saved_mean_ms": 733.7109085056,
+      "reduction_pct": 23.298719902583052,
+      "speedup_x": 1.3037592054916392
+    }
+  },
+  "pooled": {
+    "original_mean_ms": 2529.534631922919,
+    "projector_mean_ms": 1734.263490921876,
+    "saved_mean_ms": 795.2711410010429,
+    "reduction_pct": 31.439424903089318,
+    "speedup_x": 1.458564194635905
+  }
+}

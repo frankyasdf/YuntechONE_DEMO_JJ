@@ -1,0 +1,407 @@
+﻿language,input,expected,predicted,normalized,pass
+zh,開啟元燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,開啟遠登,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠光燈,True
+zh,打開圓燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,打開遠燈,True
+zh,開啟源燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,關閉元燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠燈,True
+zh,打開遠光登,vehicle.light.high_beam.set,vehicle.light.high_beam.set,打開遠光燈,True
+zh,遠燈打開,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,遠燈關掉,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠燈,True
+zh,開遠等,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠光燈,True
+zh,關遠等,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠光燈,True
+zh,開啟元燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,開啟遠登,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠光燈,True
+zh,打開圓燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,打開遠燈,True
+zh,開啟源燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,關閉元燈,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠燈,True
+zh,打開遠光登,vehicle.light.high_beam.set,vehicle.light.high_beam.set,打開遠光燈,True
+zh,遠燈打開,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠燈,True
+zh,遠燈關掉,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠燈,True
+zh,開遠等,vehicle.light.high_beam.set,vehicle.light.high_beam.set,開啟遠光燈,True
+zh,關遠等,vehicle.light.high_beam.set,vehicle.light.high_beam.set,關閉遠光燈,True
+zh,開啟車登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟車燈,True
+zh,開起車燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟車燈,True
+zh,關閉近登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉近燈,True
+zh,關掉近燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉近燈,True
+zh,開啟近光燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟近燈,True
+zh,關閉車登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉車燈,True
+zh,車燈關掉,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉車燈,True
+zh,車登打開,vehicle.light.low_beam.set,vehicle.light.low_beam.set,打開車燈,True
+zh,開啟車登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟車燈,True
+zh,開起車燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟車燈,True
+zh,關閉近登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉近燈,True
+zh,關掉近燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉近燈,True
+zh,開啟近光燈,vehicle.light.low_beam.set,vehicle.light.low_beam.set,開啟近燈,True
+zh,關閉車登,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉車燈,True
+zh,車燈關掉,vehicle.light.low_beam.set,vehicle.light.low_beam.set,關閉車燈,True
+zh,車登打開,vehicle.light.low_beam.set,vehicle.light.low_beam.set,打開車燈,True
+zh,打開天倉,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,關閉天窗戶,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,開啟天窗,vehicle.sunroof.set,vehicle.sunroof.set,開啟天窗,True
+zh,天窗關起來,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,關掉天倉,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,打開天窗窗,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,天窗開起,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,天窗關閉,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,打開天倉,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,關閉天窗戶,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,開啟天窗,vehicle.sunroof.set,vehicle.sunroof.set,開啟天窗,True
+zh,天窗關起來,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,關掉天倉,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,打開天窗窗,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,天窗開起,vehicle.sunroof.set,vehicle.sunroof.set,打開天窗,True
+zh,天窗關閉,vehicle.sunroof.set,vehicle.sunroof.set,關閉天窗,True
+zh,打開左邊車匡,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,打開左邊車倉,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,左邊車床打開,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,關閉左邊車窗,vehicle.window.left.set,vehicle.window.left.set,關閉左邊車窗,True
+zh,左側車匡關閉,vehicle.window.left.set,vehicle.window.left.set,關閉左側車窗,True
+zh,左窗打開,vehicle.window.left.set,vehicle.window.left.set,打開左車窗,True
+zh,打開左邊車匡,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,打開左邊車倉,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,左邊車床打開,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,關閉左邊車窗,vehicle.window.left.set,vehicle.window.left.set,關閉左邊車窗,True
+zh,左側車匡關閉,vehicle.window.left.set,vehicle.window.left.set,關閉左側車窗,True
+zh,左窗打開,vehicle.window.left.set,vehicle.window.left.set,打開左車窗,True
+zh,打開左邊車匡,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,打開左邊車倉,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,左邊車床打開,vehicle.window.left.set,vehicle.window.left.set,打開左邊車窗,True
+zh,關閉左邊車窗,vehicle.window.left.set,vehicle.window.left.set,關閉左邊車窗,True
+zh,左側車匡關閉,vehicle.window.left.set,vehicle.window.left.set,關閉左側車窗,True
+zh,左窗打開,vehicle.window.left.set,vehicle.window.left.set,打開左車窗,True
+zh,打開右邊車匡,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,打開右邊車倉,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,右邊車床打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,關閉右邊車窗,vehicle.window.right.set,vehicle.window.right.set,關閉右邊車窗,True
+zh,右側車匡關閉,vehicle.window.right.set,vehicle.window.right.set,關閉右側車窗,True
+zh,右窗打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,打開右邊車匡,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,打開右邊車倉,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,右邊車床打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,關閉右邊車窗,vehicle.window.right.set,vehicle.window.right.set,關閉右邊車窗,True
+zh,右側車匡關閉,vehicle.window.right.set,vehicle.window.right.set,關閉右側車窗,True
+zh,右窗打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,打開右邊車匡,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,打開右邊車倉,vehicle.window.right.set,vehicle.window.right.set,打開右邊車窗,True
+zh,右邊車床打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,關閉右邊車窗,vehicle.window.right.set,vehicle.window.right.set,關閉右邊車窗,True
+zh,右側車匡關閉,vehicle.window.right.set,vehicle.window.right.set,關閉右側車窗,True
+zh,右窗打開,vehicle.window.right.set,vehicle.window.right.set,打開右車窗,True
+zh,打開全部車匡,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關閉所有車倉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,全部車床打開,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,所有車窗關閉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,打開全部玻璃,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關掉全部窗戶,vehicle.window.all.set,vehicle.window.all.set,關閉全部車窗,True
+zh,打開全部車匡,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關閉所有車倉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,全部車床打開,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,所有車窗關閉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,打開全部玻璃,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關掉全部窗戶,vehicle.window.all.set,vehicle.window.all.set,關閉全部車窗,True
+zh,打開全部車匡,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關閉所有車倉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,全部車床打開,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,所有車窗關閉,vehicle.window.all.set,vehicle.window.all.set,關閉所有車窗,True
+zh,打開全部玻璃,vehicle.window.all.set,vehicle.window.all.set,打開全部車窗,True
+zh,關掉全部窗戶,vehicle.window.all.set,vehicle.window.all.set,關閉全部車窗,True
+zh,啟動引勤,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,啟動引晴,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,發動車子,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,開啟發動機,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,關閉引擎,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,熄火,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,停止引勤,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,啟動引勤,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,啟動引晴,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,發動車子,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,開啟發動機,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,關閉引擎,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,熄火,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,停止引勤,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,啟動引勤,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,啟動引晴,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,發動車子,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,開啟發動機,vehicle.engine.set,vehicle.engine.set,啟動引擎,True
+zh,關閉引擎,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,熄火,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,停止引勤,vehicle.engine.set,vehicle.engine.set,關閉引擎,True
+zh,開啟冷汽,climate.ac.set,climate.ac.set,開啟冷氣,True
+zh,開啟冷器,climate.ac.set,climate.ac.set,開啟空調,True
+zh,打開冷氣,climate.ac.set,climate.ac.set,打開空調,True
+zh,打開空調,climate.ac.set,climate.ac.set,開啟空調,True
+zh,關閉冷汽,climate.ac.set,climate.ac.set,關閉冷氣,True
+zh,關掉空調,climate.ac.set,climate.ac.set,關閉空調,True
+zh,冷器開啟,climate.ac.set,climate.ac.set,開啟空調,True
+zh,開啟冷汽,climate.ac.set,climate.ac.set,開啟冷氣,True
+zh,開啟冷器,climate.ac.set,climate.ac.set,開啟空調,True
+zh,打開冷氣,climate.ac.set,climate.ac.set,打開空調,True
+zh,打開空調,climate.ac.set,climate.ac.set,開啟空調,True
+zh,關閉冷汽,climate.ac.set,climate.ac.set,關閉冷氣,True
+zh,關掉空調,climate.ac.set,climate.ac.set,關閉空調,True
+zh,冷器開啟,climate.ac.set,climate.ac.set,開啟空調,True
+zh,開啟冷汽,climate.ac.set,climate.ac.set,開啟冷氣,True
+zh,開啟冷器,climate.ac.set,climate.ac.set,開啟空調,True
+zh,打開冷氣,climate.ac.set,climate.ac.set,打開空調,True
+zh,打開空調,climate.ac.set,climate.ac.set,開啟空調,True
+zh,關閉冷汽,climate.ac.set,climate.ac.set,關閉冷氣,True
+zh,關掉空調,climate.ac.set,climate.ac.set,關閉空調,True
+zh,冷器開啟,climate.ac.set,climate.ac.set,開啟空調,True
+zh,增加風量,climate.fan.set,climate.fan.set,增加風量,True
+zh,增加風良,climate.fan.set,climate.fan.set,提高風量,True
+zh,提高風速,climate.fan.set,climate.fan.set,提高風量,True
+zh,降低風量,climate.fan.set,climate.fan.set,降低風量,True
+zh,風量調小,climate.fan.set,climate.fan.set,降低風量,True
+zh,風太悶,climate.fan.set,climate.fan.set,提高風量,True
+zh,風大一點,climate.fan.set,climate.fan.set,提高風量,True
+zh,增加風量,climate.fan.set,climate.fan.set,增加風量,True
+zh,增加風良,climate.fan.set,climate.fan.set,提高風量,True
+zh,提高風速,climate.fan.set,climate.fan.set,提高風量,True
+zh,降低風量,climate.fan.set,climate.fan.set,降低風量,True
+zh,風量調小,climate.fan.set,climate.fan.set,降低風量,True
+zh,風太悶,climate.fan.set,climate.fan.set,提高風量,True
+zh,風大一點,climate.fan.set,climate.fan.set,提高風量,True
+zh,增加風量,climate.fan.set,climate.fan.set,增加風量,True
+zh,增加風良,climate.fan.set,climate.fan.set,提高風量,True
+zh,提高風速,climate.fan.set,climate.fan.set,提高風量,True
+zh,降低風量,climate.fan.set,climate.fan.set,降低風量,True
+zh,風量調小,climate.fan.set,climate.fan.set,降低風量,True
+zh,風太悶,climate.fan.set,climate.fan.set,提高風量,True
+zh,風大一點,climate.fan.set,climate.fan.set,提高風量,True
+zh,提高音量,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高音良,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高聲量,audio.volume.set,audio.volume.set,提高音量,True
+zh,調大聲音,audio.volume.set,audio.volume.set,調大音量,True
+zh,降低音量,audio.volume.set,audio.volume.set,降低音量,True
+zh,聲音小一點,audio.volume.set,audio.volume.set,降低音量,True
+zh,靜音,audio.volume.set,audio.volume.set,開啟靜音,True
+zh,提高音量,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高音良,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高聲量,audio.volume.set,audio.volume.set,提高音量,True
+zh,調大聲音,audio.volume.set,audio.volume.set,調大音量,True
+zh,降低音量,audio.volume.set,audio.volume.set,降低音量,True
+zh,聲音小一點,audio.volume.set,audio.volume.set,降低音量,True
+zh,靜音,audio.volume.set,audio.volume.set,開啟靜音,True
+zh,提高音量,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高音良,audio.volume.set,audio.volume.set,提高音量,True
+zh,提高聲量,audio.volume.set,audio.volume.set,提高音量,True
+zh,調大聲音,audio.volume.set,audio.volume.set,調大音量,True
+zh,降低音量,audio.volume.set,audio.volume.set,降低音量,True
+zh,聲音小一點,audio.volume.set,audio.volume.set,降低音量,True
+zh,靜音,audio.volume.set,audio.volume.set,開啟靜音,True
+zh,打左轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打左轉燈,True
+zh,打左轉登,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,左方向燈開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,打右轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打右轉燈,True
+zh,右方向登開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟右方向燈,True
+zh,關閉方向燈,vehicle.turn_signal.set,vehicle.turn_signal.set,關閉方向燈,True
+zh,打左轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打左轉燈,True
+zh,打左轉登,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,左方向燈開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,打右轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打右轉燈,True
+zh,右方向登開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟右方向燈,True
+zh,關閉方向燈,vehicle.turn_signal.set,vehicle.turn_signal.set,關閉方向燈,True
+zh,打左轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打左轉燈,True
+zh,打左轉登,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,左方向燈開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟左方向燈,True
+zh,打右轉燈,vehicle.turn_signal.set,vehicle.turn_signal.set,打右轉燈,True
+zh,右方向登開啟,vehicle.turn_signal.set,vehicle.turn_signal.set,開啟右方向燈,True
+zh,關閉方向燈,vehicle.turn_signal.set,vehicle.turn_signal.set,關閉方向燈,True
+zh,開啟煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,開啟剎車登,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,煞車燈打開,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,關閉煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,剎車登關閉,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,開啟煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,開啟剎車登,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,煞車燈打開,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,關閉煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,剎車登關閉,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,開啟煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,開啟剎車登,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,煞車燈打開,vehicle.light.brake.set,vehicle.light.brake.set,開啟煞車燈,True
+zh,關閉煞車燈,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,剎車登關閉,vehicle.light.brake.set,vehicle.light.brake.set,關閉煞車燈,True
+zh,開啟行車登,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,打開直行燈,vehicle.light.driving.set,vehicle.light.driving.set,打開直行燈,True
+zh,行車燈開啟,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,關閉行車燈,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,直行登關閉,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,開啟行車登,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,打開直行燈,vehicle.light.driving.set,vehicle.light.driving.set,打開直行燈,True
+zh,行車燈開啟,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,關閉行車燈,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,直行登關閉,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,開啟行車登,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,打開直行燈,vehicle.light.driving.set,vehicle.light.driving.set,打開直行燈,True
+zh,行車燈開啟,vehicle.light.driving.set,vehicle.light.driving.set,開啟行車燈,True
+zh,關閉行車燈,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,直行登關閉,vehicle.light.driving.set,vehicle.light.driving.set,關閉行車燈,True
+zh,導航到工程館,navigation.start,navigation.start,導航到工程館,True
+zh,導航到工程管,navigation.start,navigation.start,導航到工程館,True
+zh,帶我去工程館,navigation.start,navigation.start,導航到工程館,True
+zh,我要去停車場,navigation.start,navigation.start,導航到停車場,True
+zh,導航到大門口,navigation.start,navigation.start,導航到大門口,True
+zh,帶我去大門,navigation.start,navigation.start,導航到大門,True
+zh,導航到工程館,navigation.start,navigation.start,導航到工程館,True
+zh,導航到工程管,navigation.start,navigation.start,導航到工程館,True
+zh,帶我去工程館,navigation.start,navigation.start,導航到工程館,True
+zh,我要去停車場,navigation.start,navigation.start,導航到停車場,True
+zh,導航到大門口,navigation.start,navigation.start,導航到大門口,True
+zh,帶我去大門,navigation.start,navigation.start,導航到大門,True
+zh,導航到工程館,navigation.start,navigation.start,導航到工程館,True
+zh,導航到工程管,navigation.start,navigation.start,導航到工程館,True
+zh,帶我去工程館,navigation.start,navigation.start,導航到工程館,True
+zh,我要去停車場,navigation.start,navigation.start,導航到停車場,True
+zh,導航到大門口,navigation.start,navigation.start,導航到大門口,True
+zh,帶我去大門,navigation.start,navigation.start,導航到大門,True
+en,Turn on the high beams,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn on the high beams,True
+en,Turn on the height beans,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn on the high beams,True
+en,Switch on high beems,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Switch on high beams,True
+en,Hi beams on,vehicle.light.high_beam.set,vehicle.light.high_beam.set,High beams on,True
+en,Turn off the high beams,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn off the high beams,True
+en,High beems off,vehicle.light.high_beam.set,vehicle.light.high_beam.set,High beams off,True
+en,Flip on the high beam lights,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Flip on the high beam lights,True
+en,Turn on hi beam,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn on high beams,True
+en,High beam on please,vehicle.light.high_beam.set,vehicle.light.high_beam.set,High beam on please,True
+en,Kill the high beams,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Kill the high beams,True
+en,Please turn on my high beams,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Please turn on my high beams,True
+en,Turn the high beams off now,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn the high beams off now,True
+en,Can you switch off the high beams,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Switch off the high beams,True
+en,High beam lights off,vehicle.light.high_beam.set,vehicle.light.high_beam.set,Turn off the high beams,True
+en,Turn on the low beams,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Turn on the low beams,True
+en,Low beams on,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Low beams on,True
+en,Switch on the headlights,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Switch on the headlights,True
+en,Turn off the head lights,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Turn off the headlights,True
+en,Low beems off,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Low beams off,True
+en,Turn on the head lamps,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Turn on the headlights,True
+en,Head lights on please,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Head lights on please,True
+en,Dim lights on,vehicle.light.low_beam.set,audio.volume.set,Dim lights on,False
+en,Turn off the low beams,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Turn off the low beams,True
+en,Switch off the headlights,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Switch off the headlights,True
+en,Turn on the headlamps please,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Turn on the headlights,True
+en,Low beam lights on,vehicle.light.low_beam.set,vehicle.light.low_beam.set,Low beam lights on,True
+en,Open the sun roof,vehicle.sunroof.set,vehicle.sunroof.set,Open the sunroof,True
+en,Close the sunroof,vehicle.sunroof.set,vehicle.sunroof.set,Close the sunroof,True
+en,Open the sun-roof,vehicle.sunroof.set,vehicle.sunroof.set,Open the sunroof,True
+en,Shut the sun roof,vehicle.sunroof.set,vehicle.sunroof.set,Shut the sun roof,True
+en,Sunroof open,vehicle.sunroof.set,vehicle.sunroof.set,Open sunroof,True
+en,Open the moon roof,vehicle.sunroof.set,vehicle.sunroof.set,Open the sunroof,True
+en,Close the moon roof,vehicle.sunroof.set,vehicle.sunroof.set,Close the sunroof,True
+en,Sun roof close please,vehicle.sunroof.set,vehicle.sunroof.set,Close the sunroof,True
+en,Sunroof close,vehicle.sunroof.set,vehicle.sunroof.set,Close sunroof,True
+en,Open the roof window,vehicle.sunroof.set,vehicle.sunroof.set,Open the sunroof,True
+en,Shut the moon roof please,vehicle.sunroof.set,vehicle.sunroof.set,Close the sunroof,True
+en,Slide open the sunroof,vehicle.sunroof.set,vehicle.sunroof.set,Slide open the sunroof,True
+en,Open the left window,vehicle.window.left.set,vehicle.window.left.set,Open the left window,True
+en,Roll down the left window,vehicle.window.left.set,vehicle.window.left.set,Roll down the left window,True
+en,Close the left window,vehicle.window.left.set,vehicle.window.left.set,Close the left window,True
+en,Left window down,vehicle.window.left.set,vehicle.window.left.set,Left window down,True
+en,Open the left widow,vehicle.window.left.set,vehicle.window.left.set,Open the left window,True
+en,Roll up the left window,vehicle.window.left.set,vehicle.window.left.set,Roll up the left window,True
+en,Close the left widow,vehicle.window.left.set,vehicle.window.left.set,Close the left window,True
+en,Left window up please,vehicle.window.left.set,vehicle.window.left.set,Left window up please,True
+en,Can you open the left window,vehicle.window.left.set,vehicle.window.left.set,Can you open the left window,True
+en,Roll the left window down,vehicle.window.left.set,vehicle.window.left.set,Roll the left window down,True
+en,Open the right window,vehicle.window.right.set,vehicle.window.right.set,Open the right window,True
+en,Roll down the right window,vehicle.window.right.set,vehicle.window.right.set,Roll down the right window,True
+en,Close the right window,vehicle.window.right.set,vehicle.window.right.set,Close the right window,True
+en,Right window down,vehicle.window.right.set,vehicle.window.right.set,Close the right window,True
+en,Open the right widow,vehicle.window.right.set,vehicle.window.right.set,Open the right window,True
+en,Roll up the right window,vehicle.window.right.set,vehicle.window.right.set,Roll up the right window,True
+en,Close the right widow,vehicle.window.right.set,vehicle.window.right.set,Close the right window,True
+en,Right window up please,vehicle.window.right.set,vehicle.window.right.set,Right window up please,True
+en,Can you open the right window,vehicle.window.right.set,vehicle.window.right.set,Can you open the right window,True
+en,Roll the right window down,vehicle.window.right.set,vehicle.window.right.set,Roll the right window down,True
+en,Open all the windows,vehicle.window.all.set,vehicle.window.all.set,Open all the windows,True
+en,Close all windows,vehicle.window.all.set,vehicle.window.all.set,Close all windows,True
+en,Roll down all windows,vehicle.window.all.set,vehicle.window.all.set,Roll down all windows,True
+en,Shut all the windows,vehicle.window.all.set,vehicle.window.all.set,Shut all the windows,True
+en,Open every window,vehicle.window.all.set,vehicle.window.all.set,Open all windows,True
+en,All windows up,vehicle.window.all.set,vehicle.window.all.set,Close all windows,True
+en,Roll up all the windows,vehicle.window.all.set,vehicle.window.all.set,Roll up all the windows,True
+en,Close every window,vehicle.window.all.set,vehicle.window.all.set,Close all windows,True
+en,Open all windows please,vehicle.window.all.set,vehicle.window.all.set,Open all windows,True
+en,All windows down,vehicle.window.all.set,vehicle.window.all.set,All windows down,True
+en,Start the engine,vehicle.engine.set,vehicle.engine.set,Start the engine,True
+en,Start the injun,vehicle.engine.set,vehicle.engine.set,Start the engine,True
+en,Turn on the engine,vehicle.engine.set,vehicle.engine.set,Turn on the engine,True
+en,Stop the engine,vehicle.engine.set,vehicle.engine.set,Stop the engine,True
+en,Shut off the engine,vehicle.engine.set,vehicle.engine.set,Shut off the engine,True
+en,Kill the engine,vehicle.engine.set,vehicle.engine.set,Kill the engine,True
+en,Turn off the injin,vehicle.engine.set,vehicle.engine.set,Turn off the engine,True
+en,Please start the engine,vehicle.engine.set,vehicle.engine.set,Please start the engine,True
+en,Turn the engine off,vehicle.engine.set,vehicle.engine.set,Turn the engine off,True
+en,Fire up the engine,vehicle.engine.set,vehicle.engine.set,Start the engine,True
+en,Cut the engine,vehicle.engine.set,vehicle.engine.set,Cut the engine,True
+en,Turn on the AC,climate.ac.set,climate.ac.set,Turn on the AC,True
+en,Turn on the ay see,climate.ac.set,vehicle.light.low_beam.set,Turn on the headlights,False
+en,Turn on the air conditioning,climate.ac.set,climate.ac.set,Turn on the air conditioning,True
+en,Turn off the AC,climate.ac.set,climate.ac.set,Turn off the AC,True
+en,Switch off air conditioner,climate.ac.set,climate.ac.set,Switch off air conditioner,True
+en,AC on please,climate.ac.set,climate.ac.set,AC on please,True
+en,Turn on the air conditioner,climate.ac.set,climate.ac.set,Turn on the air conditioner,True
+en,Turn off the air conditioning,climate.ac.set,climate.ac.set,Turn off the air conditioning,True
+en,Switch on the AC please,climate.ac.set,climate.ac.set,Switch on the AC please,True
+en,Can you turn off the air conditioner,climate.ac.set,climate.ac.set,Can you turn off the air conditioner,True
+en,AC off,climate.ac.set,climate.ac.set,AC off,True
+en,Increase the fan speed,climate.fan.set,climate.fan.set,Increase the fan speed,True
+en,Turn up the fan,climate.fan.set,climate.fan.set,Turn up the fan,True
+en,Turn down the fan,climate.fan.set,climate.fan.set,Turn down the fan,True
+en,Lower the fan speed,climate.fan.set,climate.fan.set,Lower the fan speed,True
+en,It's too stuffy in here,climate.fan.set,climate.fan.set,Increase fan speed,True
+en,Fan speed up please,climate.fan.set,climate.fan.set,Increase fan speed,True
+en,Blow more air please,climate.fan.set,climate.fan.set,Increase fan speed,True
+en,Turn the fan down a bit,climate.fan.set,climate.fan.set,Turn the fan down a bit,True
+en,Reduce the fan speed,climate.fan.set,climate.fan.set,Reduce the fan speed,True
+en,Fan on high please,climate.fan.set,climate.fan.set,Fan on high please,True
+en,Speed up the fan,climate.fan.set,climate.fan.set,Increase fan speed,True
+en,Turn up the volume,audio.volume.set,audio.volume.set,Turn up the volume,True
+en,Turn up the volyum,audio.volume.set,audio.volume.set,Increase volume,True
+en,Increase the volume,audio.volume.set,audio.volume.set,Increase the volume,True
+en,Turn down the volume,audio.volume.set,audio.volume.set,Turn down the volume,True
+en,Lower the volume,audio.volume.set,audio.volume.set,Lower the volume,True
+en,Mute the audio,audio.volume.set,audio.volume.set,Mute the audio,True
+en,Turn it down a bit,audio.volume.set,audio.volume.set,Decrease volume,True
+en,Volume up please,audio.volume.set,audio.volume.set,Increase volume,True
+en,Can you lower the volyume,audio.volume.set,audio.volume.set,Can you lower the volume,True
+en,Turn off the sound,audio.volume.set,audio.volume.set,Turn off the sound,True
+en,Make it louder,audio.volume.set,audio.volume.set,Increase volume,True
+en,Turn on the left blinker,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn on the left turn signal,True
+en,Turn on the right turn signal,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn on the right turn signal,True
+en,Left turn signal on,vehicle.turn_signal.set,vehicle.turn_signal.set,Left turn signal on,True
+en,Turn off the blinker,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn off the turn signals,True
+en,Right blinker on,vehicle.turn_signal.set,vehicle.turn_signal.set,Right blinker on,True
+en,Turn signal off,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn signal off,True
+en,Turn on the right blinker,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn on the right turn signal,True
+en,Left blinker off,vehicle.turn_signal.set,vehicle.turn_signal.set,Left blinker off,True
+en,Switch on the turn signal,vehicle.turn_signal.set,vehicle.turn_signal.set,Switch on the turn signal,True
+en,Indicator on please,vehicle.turn_signal.set,vehicle.turn_signal.set,Turn on the left turn signal,True
+en,Turn on the brake lights,vehicle.light.brake.set,vehicle.light.brake.set,Turn on the brake lights,True
+en,Turn on the break lights,vehicle.light.brake.set,vehicle.light.brake.set,Turn on the brake lights,True
+en,Brake lights on,vehicle.light.brake.set,vehicle.light.brake.set,Brake lights on,True
+en,Turn off the brake lights,vehicle.light.brake.set,vehicle.light.brake.set,Turn off the brake lights,True
+en,Break lights off,vehicle.light.brake.set,vehicle.light.brake.set,Break lights off,True
+en,Switch on the brake lights,vehicle.light.brake.set,vehicle.light.brake.set,Switch on the brake lights,True
+en,Brake light off please,vehicle.light.brake.set,vehicle.light.brake.set,Brake light off please,True
+en,Can you turn on the break light,vehicle.light.brake.set,vehicle.light.brake.set,Can you turn on the brake light,True
+en,Turn the brake lights off,vehicle.light.brake.set,vehicle.light.brake.set,Turn the brake lights off,True
+en,Turn on the driving lights,vehicle.light.driving.set,vehicle.light.driving.set,Turn on the driving lights,True
+en,Turn on the drive lights,vehicle.light.driving.set,vehicle.light.driving.set,Turn on the driving lights,True
+en,Driving lights on,vehicle.light.driving.set,vehicle.light.driving.set,Driving lights on,True
+en,Turn off the driving lights,vehicle.light.driving.set,vehicle.light.driving.set,Turn off the driving lights,True
+en,Driving light off,vehicle.light.driving.set,vehicle.light.driving.set,Driving light off,True
+en,Switch on the driving lights,vehicle.light.driving.set,vehicle.light.driving.set,Switch on the driving lights,True
+en,Turn off the drive lights,vehicle.light.driving.set,vehicle.light.driving.set,Turn off the driving lights,True
+en,Driving lights off please,vehicle.light.driving.set,vehicle.light.driving.set,Driving lights off please,True
+en,Can you turn on the driving light,vehicle.light.driving.set,vehicle.light.driving.set,Can you turn on the driving light,True
+en,Navigate to the engineering building,navigation.start,navigation.start,Navigate to the engineering building,True
+en,Take me to the engineering hall,navigation.start,navigation.start,Navigate to engineering hall,True
+en,Navigate to the parking lot,navigation.start,navigation.start,Navigate to the parking lot,True
+en,Take me to the main gate,navigation.start,navigation.start,Navigate to the main gate,True
+en,Navigate to the gate,navigation.start,navigation.start,Navigate to the gate,True
+en,Take me to the parking area,navigation.start,navigation.start,Navigate to parking area,True
+en,Take me to the gym,navigation.start,navigation.start,Navigate to the gym,True
+en,Navigate to the activity center,navigation.start,navigation.start,Navigate to the activity center,True
+en,Take me to the design college,navigation.start,navigation.start,Navigate to Design College,True
+en,Navigate to Yuntai hall,navigation.start,navigation.start,Navigate to Yuntai hall,True

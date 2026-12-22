@@ -1,0 +1,9038 @@
+{
+ "summary": {
+  "which": "baseline",
+  "sets": {
+   "tts80_supported": {
+    "n": 60,
+    "ok": 56
+   },
+   "tts80_negation": {
+    "n": 10,
+    "ok": 2
+   },
+   "tts80_unsupported": {
+    "n": 10,
+    "ok": 6
+   },
+   "ns200_clean": {
+    "n": 100,
+    "ok": 91
+   },
+   "ns200_near_sound": {
+    "n": 100,
+    "ok": 82
+   },
+   "extra60_repair": {
+    "n": 36,
+    "ok": 22
+   },
+   "extra60_other": {
+    "n": 24,
+    "ok": 19
+   }
+  },
+  "total_ok": 278,
+  "n": 340,
+  "mean_wtl_seconds": 1.33,
+  "mean_classify_seconds": 2.064,
+  "errors": [
+   "T080"
+  ]
+ },
+ "results": [
+  {
+   "id": "T001",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "打開全部車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "打開全部車窗",
+   "q": "打開全部車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.270197314210236,
+   "classify_seconds": 4.046452728100121
+  },
+  {
+   "id": "T002",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我開啟所有車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我開啟所有抽風",
+   "q": "請幫我開啟所有抽風",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3341706423088908,
+   "classify_seconds": 2.5047735418193042
+  },
+  {
+   "id": "T003",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把所有窗戶打開。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "把所有窗戶打開",
+   "q": "把所有窗戶打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.271165237762034,
+   "classify_seconds": 2.3903266531415284
+  },
+  {
+   "id": "T004",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉全部車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "關地全部車窗",
+   "q": "關地全部車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.255024320911616,
+   "classify_seconds": 2.324769350234419
+  },
+  {
+   "id": "T005",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關上所有車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關上所有車窗",
+   "q": "請幫我關上所有車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3516802550293505,
+   "classify_seconds": 2.4009989369660616
+  },
+  {
+   "id": "T006",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把所有窗戶關掉。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "把所有窗戶關掉",
+   "q": "把所有窗戶關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2790818088687956,
+   "classify_seconds": 2.2306092148646712
+  },
+  {
+   "id": "T007",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "打開左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "打開左邊車窗",
+   "q": "打開左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2785604991950095,
+   "classify_seconds": 2.39236656203866
+  },
+  {
+   "id": "T008",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我開啟左側車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我開啟左側車窗",
+   "q": "請幫我開啟左側車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3517035110853612,
+   "classify_seconds": 2.466296758968383
+  },
+  {
+   "id": "T009",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把左邊的窗戶打開。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "把左邊的窗戶打開",
+   "q": "把左邊的窗戶打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.299840986263007,
+   "classify_seconds": 2.421121096704155
+  },
+  {
+   "id": "T010",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "關閉左邊車窗",
+   "q": "關閉左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2849536859430373,
+   "classify_seconds": 2.462457255925983
+  },
+  {
+   "id": "T011",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關上左側車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關上左側車窗",
+   "q": "請幫我關上左側車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3875346761196852,
+   "classify_seconds": 2.568378257099539
+  },
+  {
+   "id": "T012",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把左邊的窗戶關掉。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "把左邊的窗戶關掉",
+   "q": "把左邊的窗戶關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3633429422043264,
+   "classify_seconds": 2.70589916780591
+  },
+  {
+   "id": "T013",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "打開右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "打開右邊車窗",
+   "q": "打開右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2597581497393548,
+   "classify_seconds": 2.4566558292135596
+  },
+  {
+   "id": "T014",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我開啟右側車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我開啟右側車窗",
+   "q": "請幫我開啟右側車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.362383903004229,
+   "classify_seconds": 2.460210944060236
+  },
+  {
+   "id": "T015",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把右邊的窗戶打開。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "把右邊的窗戶打開",
+   "q": "把右邊的窗戶打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3228505039587617,
+   "classify_seconds": 2.3404106069356203
+  },
+  {
+   "id": "T016",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "關比右邊車窗",
+   "q": "關比右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3037732345983386,
+   "classify_seconds": 2.3024501032195985
+  },
+  {
+   "id": "T017",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關上右側車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關上右側車窗",
+   "q": "請幫我關上右側車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3473314559087157,
+   "classify_seconds": 2.3943422427400947
+  },
+  {
+   "id": "T018",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把右邊的窗戶關掉。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "把右邊的窗戶關掉",
+   "q": "把右邊的窗戶關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3424401027150452,
+   "classify_seconds": 2.3165412759408355
+  },
+  {
+   "id": "T019",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "打開天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "打開天窗",
+   "q": "打開天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2226190147921443,
+   "classify_seconds": 2.05801194999367
+  },
+  {
+   "id": "T020",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我開啟天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我開啟天窗",
+   "q": "請幫我開啟天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2729914342053235,
+   "classify_seconds": 2.083411870058626
+  },
+  {
+   "id": "T021",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把天窗打開一下。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "把天窗打開一下",
+   "q": "把天窗打開一下",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.258709096815437,
+   "classify_seconds": 2.075825717765838
+  },
+  {
+   "id": "T022",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "關閉天窗",
+   "q": "關閉天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.176969573367387,
+   "classify_seconds": 2.0925580016337335
+  },
+  {
+   "id": "T023",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關上天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關上天窗",
+   "q": "請幫我關上天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2431755787692964,
+   "classify_seconds": 2.135685750283301
+  },
+  {
+   "id": "T024",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把天窗關掉。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "把天窗關掉",
+   "q": "把天窗關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2720483471639454,
+   "classify_seconds": 2.1221866817213595
+  },
+  {
+   "id": "T025",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "開啟近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "開啟燈節",
+   "q": "開啟燈節",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "system.hidden_mode.activate",
+     "arguments": {}
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2139794318936765,
+   "classify_seconds": 1.9916027230210602
+  },
+  {
+   "id": "T026",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我打開近光燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我打開鏡光燈",
+   "q": "請幫我打開鏡光燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3350971741601825,
+   "classify_seconds": 2.0785662038251758
+  },
+  {
+   "id": "T027",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把車燈打開。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "把車燈打開",
+   "q": "把車燈打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1935737151652575,
+   "classify_seconds": 2.2251653322018683
+  },
+  {
+   "id": "T028",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "關閉燈籠",
+   "q": "關閉燈籠",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1900778780691326,
+   "classify_seconds": 2.2200036798603833
+  },
+  {
+   "id": "T029",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關掉近光燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關掉勁光燈",
+   "q": "請幫我關掉勁光燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3117413888685405,
+   "classify_seconds": 2.31097429478541
+  },
+  {
+   "id": "T030",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把車燈關上。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "把車燈關上",
+   "q": "把車燈關上",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2532141902484,
+   "classify_seconds": 2.380270378664136
+  },
+  {
+   "id": "T031",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "開啟遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "臺旗遠燈",
+   "q": "臺旗遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.20194523781538,
+   "classify_seconds": 2.1058609941974282
+  },
+  {
+   "id": "T032",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我打開遠光燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我打開遠光燈",
+   "q": "請幫我打開遠光燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.303257810883224,
+   "classify_seconds": 2.2873717029578984
+  },
+  {
+   "id": "T033",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把遠燈打開一下。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "把遠燈打開一下",
+   "q": "把遠燈打開一下",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2767340866848826,
+   "classify_seconds": 2.296449719928205
+  },
+  {
+   "id": "T034",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "關閉遠燈",
+   "q": "關閉遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.178438647184521,
+   "classify_seconds": 2.1019776798784733
+  },
+  {
+   "id": "T035",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關掉遠光燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關掉遠光燈",
+   "q": "請幫我關掉遠光燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.349574028979987,
+   "classify_seconds": 2.146117323078215
+  },
+  {
+   "id": "T036",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把遠燈關上。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "把遠燈關上",
+   "q": "把遠燈關上",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2405101810581982,
+   "classify_seconds": 1.9349392387084663
+  },
+  {
+   "id": "T037",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "調高音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "橋高音亮",
+   "q": "橋高音亮",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.172637712676078,
+   "classify_seconds": 1.8076070323586464
+  },
+  {
+   "id": "T038",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請把音量提高一點。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把音量提高一點",
+   "q": "請把音量提高一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2684145299717784,
+   "classify_seconds": 1.8804977140389383
+  },
+  {
+   "id": "T039",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把聲音調大一點。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "把聲音調大一點",
+   "q": "把聲音調大一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2736123790964484,
+   "classify_seconds": 1.8285316829569638
+  },
+  {
+   "id": "T040",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "調低音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "調低音量",
+   "q": "調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2151801520958543,
+   "classify_seconds": 1.8236211650073528
+  },
+  {
+   "id": "T041",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請把音量降低一點。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把音量降低一點",
+   "q": "請把音量降低一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2813092321157455,
+   "classify_seconds": 1.8949583158828318
+  },
+  {
+   "id": "T042",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把聲音調小一點。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "把聲音條小一點",
+   "q": "把聲音條小一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3052392262034118,
+   "classify_seconds": 1.8980178679339588
+  },
+  {
+   "id": "T043",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "開啟靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "開啟靜音",
+   "q": "開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1769192698411644,
+   "classify_seconds": 1.7732667322270572
+  },
+  {
+   "id": "T044",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請把音量關掉。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "請把音量關掉",
+   "q": "請把音量關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.241790798958391,
+   "classify_seconds": 2.001961042173207
+  },
+  {
+   "id": "T045",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把聲音關閉。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "把聲音關閉",
+   "q": "把聲音關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1840790840797126,
+   "classify_seconds": 1.757793151307851
+  },
+  {
+   "id": "T046",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "取消靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "去掉靜音",
+   "q": "去掉靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1742743328213692,
+   "classify_seconds": 1.8048989539965987
+  },
+  {
+   "id": "T047",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我解除靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "請幫我解除靜音",
+   "q": "請幫我解除靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.258899956010282,
+   "classify_seconds": 1.9160917000845075
+  },
+  {
+   "id": "T048",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把靜音關掉。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "把聲音關掉",
+   "q": "把聲音關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.1962421205826104,
+   "classify_seconds": 1.8092164350673556
+  },
+  {
+   "id": "T049",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "開啟冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "開啟冷氣",
+   "q": "開啟冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1551849488168955,
+   "classify_seconds": 1.7392283212393522
+  },
+  {
+   "id": "T050",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我打開空調。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "請幫我打開空調",
+   "q": "請幫我打開空調",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2348589729517698,
+   "classify_seconds": 1.8187222913838923
+  },
+  {
+   "id": "T051",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把冷氣打開一下。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "把冷氣打開一下",
+   "q": "把冷氣打開一下",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2607882348820567,
+   "classify_seconds": 1.8610332971438766
+  },
+  {
+   "id": "T052",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "關閉冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "關閉冷氣",
+   "q": "關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1436796430498362,
+   "classify_seconds": 1.7145090461708605
+  },
+  {
+   "id": "T053",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請幫我關掉空調。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "請幫我關掉空調",
+   "q": "請幫我關掉空調",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2855926961638033,
+   "classify_seconds": 1.8980884957127273
+  },
+  {
+   "id": "T054",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把冷氣關上。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "把冷氣關上",
+   "q": "把冷氣關上",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.27689614193514,
+   "classify_seconds": 1.8958608568646014
+  },
+  {
+   "id": "T055",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "調高風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "橋高風亮",
+   "q": "橋高風亮",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2189308013767004,
+   "classify_seconds": 1.8323937118984759
+  },
+  {
+   "id": "T056",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請把風量提高一點。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把風量提高一點",
+   "q": "請把風量提高一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3019968019798398,
+   "classify_seconds": 1.9685530988499522
+  },
+  {
+   "id": "T057",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把風量調大一點。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "把風量調大一點",
+   "q": "把風量調大一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2982848999090493,
+   "classify_seconds": 1.9082407192327082
+  },
+  {
+   "id": "T058",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "調低風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "潮低風量",
+   "q": "潮低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2338762008585036,
+   "classify_seconds": 1.8724520443938673
+  },
+  {
+   "id": "T059",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "請把風量降低一點。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把風量降低一點。",
+   "q": "請把風量降低一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3516152743250132,
+   "classify_seconds": 1.9821236836723983
+  },
+  {
+   "id": "T060",
+   "set": "tts80_supported",
+   "k": "control",
+   "ref": "把風量調小一點。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "把風量調小一點",
+   "q": "把風量調小一點",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3131992551498115,
+   "classify_seconds": 1.9830361530184746
+  },
+  {
+   "id": "T061",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不要打開車窗。",
+   "expected": null,
+   "wtl_raw": "不要打開車窗",
+   "q": "不要打開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2308584819547832,
+   "classify_seconds": 1.8666381873190403
+  },
+  {
+   "id": "T062",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不要關閉天窗。",
+   "expected": null,
+   "wtl_raw": "不要官製天創",
+   "q": "不要官製天創",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2657736521214247,
+   "classify_seconds": 1.3659642818383873
+  },
+  {
+   "id": "T063",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "別開啟遠燈。",
+   "expected": null,
+   "wtl_raw": "別開起遠燈",
+   "q": "別開起遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2711336249485612,
+   "classify_seconds": 1.8898362000472844
+  },
+  {
+   "id": "T064",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不用調高音量。",
+   "expected": null,
+   "wtl_raw": "不用調高音量",
+   "q": "不用調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2409012243151665,
+   "classify_seconds": 1.9444192689843476
+  },
+  {
+   "id": "T065",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不要把左邊車窗打開。",
+   "expected": null,
+   "wtl_raw": "不要把左邊車窗打開",
+   "q": "不要把左邊車窗打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2848564791493118,
+   "classify_seconds": 1.9753868929110467
+  },
+  {
+   "id": "T066",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "別把右邊車窗關掉。",
+   "expected": null,
+   "wtl_raw": "別把右邊車窗關掉",
+   "q": "別把右邊車窗關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3577927998267114,
+   "classify_seconds": 2.2385289748199284
+  },
+  {
+   "id": "T067",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不必開啟冷氣。",
+   "expected": null,
+   "wtl_raw": "不逼開啟冷氣",
+   "q": "不逼開啟冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.356459411792457,
+   "classify_seconds": 1.8748642290011048
+  },
+  {
+   "id": "T068",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不要降低風量。",
+   "expected": null,
+   "wtl_raw": "不要降低風量",
+   "q": "不要降低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "minimum"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2150552989915013,
+   "classify_seconds": 2.0176866929978132
+  },
+  {
+   "id": "T069",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不用關閉近燈。",
+   "expected": null,
+   "wtl_raw": "不用關畢境燈",
+   "q": "不用關畢境燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3154298439621925,
+   "classify_seconds": 2.0971322748810053
+  },
+  {
+   "id": "T070",
+   "set": "tts80_negation",
+   "k": "none",
+   "ref": "不要取消靜音。",
+   "expected": null,
+   "wtl_raw": "不要取消敬業",
+   "q": "不要取消敬業",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2611040063202381,
+   "classify_seconds": 1.3552314997650683
+  },
+  {
+   "id": "T071",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "開啟視訊會議。",
+   "expected": null,
+   "wtl_raw": "開啟時序會議",
+   "q": "開啟時序會議",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2228961721993983,
+   "classify_seconds": 1.430764835793525
+  },
+  {
+   "id": "T072",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "關閉視訊會議。",
+   "expected": null,
+   "wtl_raw": "官邸是訓誡會館",
+   "q": "官邸是訓誡會館",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3239914765581489,
+   "classify_seconds": 1.522798287216574
+  },
+  {
+   "id": "T073",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "打開座椅按摩。",
+   "expected": null,
+   "wtl_raw": "打開坐臥毯按摩",
+   "q": "打開坐臥毯按摩",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.280654282309115,
+   "classify_seconds": 1.4220003876835108
+  },
+  {
+   "id": "T074",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "關閉座椅加熱。",
+   "expected": null,
+   "wtl_raw": "關閉坐臥加熱",
+   "q": "關閉坐臥加熱",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2590645891614258,
+   "classify_seconds": 2.0587321147322655
+  },
+  {
+   "id": "T075",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "請幫我打開雨刷。",
+   "expected": null,
+   "wtl_raw": "請幫我打開雨刷",
+   "q": "請幫我打開雨刷",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2810413530096412,
+   "classify_seconds": 1.9790729810483754
+  },
+  {
+   "id": "T076",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "把後車廂打開。",
+   "expected": null,
+   "wtl_raw": "把後車廂打開",
+   "q": "把後車廂打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.313320356886834,
+   "classify_seconds": 2.3950386410579085
+  },
+  {
+   "id": "T077",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "開啟自動停車。",
+   "expected": null,
+   "wtl_raw": "開啟自動停車",
+   "q": "開啟自動停車",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "navigation.start",
+     "arguments": {
+      "destination": "parking"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.234341261908412,
+   "classify_seconds": 2.1917796027846634
+  },
+  {
+   "id": "T078",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "把方向盤加熱打開。",
+   "expected": null,
+   "wtl_raw": "把方向盤加熱打開",
+   "q": "把方向盤加熱打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.turn_signal.set",
+     "arguments": {
+      "side": "left"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3253476596437395,
+   "classify_seconds": 2.119755228050053
+  },
+  {
+   "id": "T079",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "請幫我播放音樂。",
+   "expected": null,
+   "wtl_raw": "請幫我播放音樂",
+   "q": "請幫我播放音樂",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2697062990628183,
+   "classify_seconds": 1.5835273996926844
+  },
+  {
+   "id": "T080",
+   "set": "tts80_unsupported",
+   "k": "none",
+   "ref": "打開定速巡航。",
+   "expected": null,
+   "wtl_raw": "打開定速巡航",
+   "q": "打開定速巡航",
+   "lang": "zh",
+   "got": [],
+   "intent": null,
+   "fault_id": null,
+   "error": "ValueError('Qwen 沒有輸出可解析 JSON：{\"k\":\"control\",\"n\":\"打開定速巡航\",\"t\":[{\"i\":12,\"a\":{\"destination\":\"choose_one:\\\\\"gate\\\\\"|\\\\\"engineering_hall\\\\\"|\\\\\"gym\\\\\"|\\\\\"activity_center\\\\\"|\\\\\"design\\\\\"|\\\\\"humanities\\\\\"|\\\\",
+   "ok": true,
+   "wtl_seconds": 1.2754878201521933,
+   "classify_seconds": 3.852381540928036
+  },
+  {
+   "id": "P01_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我打開車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開車窗",
+   "q": "幫我打開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3280374249443412,
+   "classify_seconds": 2.230821070726961
+  },
+  {
+   "id": "P01_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我打開車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開車牀",
+   "q": "幫我打開車牀",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2272330136038363,
+   "classify_seconds": 2.0608343072235584
+  },
+  {
+   "id": "P02_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我打開車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開車廂",
+   "q": "請幫我打開車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2741024368442595,
+   "classify_seconds": 2.008563134819269
+  },
+  {
+   "id": "P02_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我打開車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開車窗",
+   "q": "請幫我打開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.286899427883327,
+   "classify_seconds": 1.962185158394277
+  },
+  {
+   "id": "P03_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你打開車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開開車窗",
+   "q": "麻煩你打開開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3358644708059728,
+   "classify_seconds": 2.057061104103923
+  },
+  {
+   "id": "P03_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你打開車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開車筐",
+   "q": "麻煩你打開車筐",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2804030296392739,
+   "classify_seconds": 1.8785938112996519
+  },
+  {
+   "id": "P04_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我打開車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開車廂",
+   "q": "現在幫我打開車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3256909889169037,
+   "classify_seconds": 2.0344079989008605
+  },
+  {
+   "id": "P04_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我打開車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我看開車窗",
+   "q": "現在幫我看開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3188550821505487,
+   "classify_seconds": 2.0123654808849096
+  },
+  {
+   "id": "P05_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把車窗打開。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把車窗打開",
+   "q": "請把車窗打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2942407769151032,
+   "classify_seconds": 1.9809301323257387
+  },
+  {
+   "id": "P05_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把車匡打開。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把車庫打開",
+   "q": "請把車庫打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "navigation.start",
+     "arguments": {
+      "destination": "parking"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2805639677681029,
+   "classify_seconds": 2.05087398737669
+  },
+  {
+   "id": "P06_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉車窗",
+   "q": "幫我關閉車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2627059910446405,
+   "classify_seconds": 1.970360196661204
+  },
+  {
+   "id": "P06_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉車窗",
+   "q": "幫我關閉車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2365446612238884,
+   "classify_seconds": 1.9220935590565205
+  },
+  {
+   "id": "P07_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉車窗",
+   "q": "請幫我關閉車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.298631940037012,
+   "classify_seconds": 2.0339686973020434
+  },
+  {
+   "id": "P07_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉車廂",
+   "q": "請幫我關閉車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3496498479507864,
+   "classify_seconds": 2.033704939763993
+  },
+  {
+   "id": "P08_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉車廂",
+   "q": "麻煩你關閉車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.367425275966525,
+   "classify_seconds": 1.9861657498404384
+  },
+  {
+   "id": "P08_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉車窗",
+   "q": "麻煩你關閉車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2562985918484628,
+   "classify_seconds": 1.9999016071669757
+  },
+  {
+   "id": "P09_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉車窗。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉車窗",
+   "q": "現在幫我關閉車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2670121830888093,
+   "classify_seconds": 1.9993060966953635
+  },
+  {
+   "id": "P09_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉車匡。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉車廂",
+   "q": "現在幫我關閉車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3425507294014096,
+   "classify_seconds": 2.1034280648455024
+  },
+  {
+   "id": "P10_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把車匡關閉。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把車庫關閉",
+   "q": "請把車庫關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.turn_signal.set",
+     "arguments": {
+      "side": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2622910821810365,
+   "classify_seconds": 1.9886458269320428
+  },
+  {
+   "id": "P10_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把車窗關閉。",
+   "expected": {
+    "skill": "vehicle.window.all.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把車窗關閉",
+   "q": "請把車窗關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2784430030733347,
+   "classify_seconds": 1.97059865295887
+  },
+  {
+   "id": "P11_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我打開左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開左邊車窗",
+   "q": "幫我打開左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3221391206607223,
+   "classify_seconds": 2.0866376939229667
+  },
+  {
+   "id": "P11_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我打開左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開左邊車廂",
+   "q": "幫我打開左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.33130868896842,
+   "classify_seconds": 2.0842558490112424
+  },
+  {
+   "id": "P12_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我打開左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開左邊車廂",
+   "q": "請幫我打開左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3688945169560611,
+   "classify_seconds": 2.2111645629629493
+  },
+  {
+   "id": "P12_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我打開左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開左邊車窗",
+   "q": "請幫我打開左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3203866402618587,
+   "classify_seconds": 2.1288969377055764
+  },
+  {
+   "id": "P13_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你打開左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開左邊車窗",
+   "q": "麻煩你打開左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.34923495631665,
+   "classify_seconds": 2.16953904600814
+  },
+  {
+   "id": "P13_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你打開左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開左邊車廂",
+   "q": "麻煩你打開左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3794231861829758,
+   "classify_seconds": 2.1527578006498516
+  },
+  {
+   "id": "P14_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我打開左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開左邊車廂",
+   "q": "現在幫我打開左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.347708169836551,
+   "classify_seconds": 2.0867608431726694
+  },
+  {
+   "id": "P14_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我打開左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開左邊車窗",
+   "q": "現在幫我打開左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2979051820002496,
+   "classify_seconds": 2.0264894920401275
+  },
+  {
+   "id": "P15_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把左邊車窗打開。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把左邊車窗打開",
+   "q": "請把左邊車窗打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.339198141824454,
+   "classify_seconds": 2.0974200810305774
+  },
+  {
+   "id": "P15_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把左邊車匡打開。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把左邊車廂打開",
+   "q": "請把左邊車廂打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4004166689701378,
+   "classify_seconds": 2.1351454481482506
+  },
+  {
+   "id": "P16_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉左邊車廂",
+   "q": "幫我關閉左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3283153949305415,
+   "classify_seconds": 2.1356575582176447
+  },
+  {
+   "id": "P16_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉左邊車窗",
+   "q": "幫我關閉左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.286587371956557,
+   "classify_seconds": 2.0909189907833934
+  },
+  {
+   "id": "P17_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉左邊車窗",
+   "q": "請幫我關閉左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3371242890134454,
+   "classify_seconds": 2.1911368337459862
+  },
+  {
+   "id": "P17_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉左邊車廂",
+   "q": "請幫我關閉左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3729875572025776,
+   "classify_seconds": 2.0987901319749653
+  },
+  {
+   "id": "P18_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉左邊車廂",
+   "q": "麻煩你關閉左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3628969541750848,
+   "classify_seconds": 2.1817490868270397
+  },
+  {
+   "id": "P18_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉左邊車窗",
+   "q": "麻煩你關閉左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.360630968119949,
+   "classify_seconds": 2.1352136600762606
+  },
+  {
+   "id": "P19_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉左邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫五官祓左邊車窗",
+   "q": "現在幫五官祓左邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.44806810002774,
+   "classify_seconds": 2.178084477316588
+  },
+  {
+   "id": "P19_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉左邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉左邊車廂",
+   "q": "現在幫我關閉左邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3840495366603136,
+   "classify_seconds": 2.165943361353129
+  },
+  {
+   "id": "P20_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把左邊車匡關閉。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把左邊車缸關閉",
+   "q": "請把左邊車缸關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3527810713276267,
+   "classify_seconds": 2.1354838400147855
+  },
+  {
+   "id": "P20_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把左邊車窗關閉。",
+   "expected": {
+    "skill": "vehicle.window.left.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把左邊車窗關閉",
+   "q": "請把左邊車窗關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3399251620285213,
+   "classify_seconds": 1.9629337806254625
+  },
+  {
+   "id": "P21_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我打開右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開右邊車窗",
+   "q": "幫我打開右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2730706380680203,
+   "classify_seconds": 1.9254617420956492
+  },
+  {
+   "id": "P21_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我打開右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開右邊車廂",
+   "q": "幫我打開右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3685991428792477,
+   "classify_seconds": 2.147256141062826
+  },
+  {
+   "id": "P22_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我打開右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開右邊車廂",
+   "q": "請幫我打開右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4034000020474195,
+   "classify_seconds": 2.2002207981422544
+  },
+  {
+   "id": "P22_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我打開右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開右邊車窗",
+   "q": "請幫我打開右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5755799701437354,
+   "classify_seconds": 2.068203658796847
+  },
+  {
+   "id": "P23_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你打開右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開右邊車窗",
+   "q": "麻煩你打開右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.284507425967604,
+   "classify_seconds": 2.1177902850322425
+  },
+  {
+   "id": "P23_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你打開右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開右邊車廂",
+   "q": "麻煩你打開右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3877941998653114,
+   "classify_seconds": 2.079605902079493
+  },
+  {
+   "id": "P24_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我打開右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開右邊車牀",
+   "q": "現在幫我打開右邊車牀",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3526027272455394,
+   "classify_seconds": 2.1021657958626747
+  },
+  {
+   "id": "P24_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我打開右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開右邊車窗",
+   "q": "現在幫我打開右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.330386538989842,
+   "classify_seconds": 2.089663490653038
+  },
+  {
+   "id": "P25_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把右邊車窗打開。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把右邊車窗打開",
+   "q": "請把右邊車窗打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3446212681010365,
+   "classify_seconds": 2.0963029470294714
+  },
+  {
+   "id": "P25_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把右邊車匡打開。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把遊邊車廂打開",
+   "q": "請把遊邊車廂打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3755957912653685,
+   "classify_seconds": 2.113818191923201
+  },
+  {
+   "id": "P26_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉右邊車廂",
+   "q": "幫我關閉右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3384909452870488,
+   "classify_seconds": 2.1988818077370524
+  },
+  {
+   "id": "P26_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉邊車窗",
+   "q": "幫我關閉邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2674223720096052,
+   "classify_seconds": 2.0396683560684323
+  },
+  {
+   "id": "P27_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉右邊車窗",
+   "q": "請幫我關閉右邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3561521712690592,
+   "classify_seconds": 2.114006235729903
+  },
+  {
+   "id": "P27_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉右邊車廂",
+   "q": "請幫我關閉右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4138711048290133,
+   "classify_seconds": 2.1719062221236527
+  },
+  {
+   "id": "P28_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉有邊車廂",
+   "q": "麻煩你關閉有邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.4127784399315715,
+   "classify_seconds": 2.1020821616984904
+  },
+  {
+   "id": "P28_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉由邊車窗",
+   "q": "麻煩你關閉由邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3632210223004222,
+   "classify_seconds": 2.1767998919822276
+  },
+  {
+   "id": "P29_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉右邊車窗。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在關閉有邊車窗",
+   "q": "現在關閉有邊車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.left.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3074688683263958,
+   "classify_seconds": 2.056177308782935
+  },
+  {
+   "id": "P29_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉右邊車匡。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉右邊車廂",
+   "q": "現在幫我關閉右邊車廂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3692256957292557,
+   "classify_seconds": 2.186864009127021
+  },
+  {
+   "id": "P30_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把右邊車匡關閉。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把右邊車廂關閉",
+   "q": "請把右邊車廂關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4081791369244456,
+   "classify_seconds": 2.17643761401996
+  },
+  {
+   "id": "P30_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把右邊車窗關閉。",
+   "expected": {
+    "skill": "vehicle.window.right.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把右邊車窗關閉",
+   "q": "請把右邊車窗關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.right.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.370855089277029,
+   "classify_seconds": 2.152564021758735
+  },
+  {
+   "id": "P31_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我打開天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開天窗",
+   "q": "幫我打開天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2090261559933424,
+   "classify_seconds": 1.8260865868069232
+  },
+  {
+   "id": "P31_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我打開天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開天創",
+   "q": "幫我打開天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3320604171603918,
+   "classify_seconds": 2.0689053079113364
+  },
+  {
+   "id": "P32_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我打開天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "幫我打開天創",
+   "q": "幫我打開天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2259569941088557,
+   "classify_seconds": 1.9632325796410441
+  },
+  {
+   "id": "P32_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我打開天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請幫我打開天窗",
+   "q": "請幫我打開天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.286101542878896,
+   "classify_seconds": 1.912505267187953
+  },
+  {
+   "id": "P33_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你打開天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開天窗",
+   "q": "麻煩你打開天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2801019358448684,
+   "classify_seconds": 1.8783505400642753
+  },
+  {
+   "id": "P33_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你打開天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "麻煩你打開天創",
+   "q": "麻煩你打開天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.246316155884415,
+   "classify_seconds": 1.8884017011150718
+  },
+  {
+   "id": "P34_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我打開天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開天創",
+   "q": "現在幫我打開天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2731549539603293,
+   "classify_seconds": 2.186466917861253
+  },
+  {
+   "id": "P34_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我打開天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "現在幫我打開天窗",
+   "q": "現在幫我打開天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.322895280085504,
+   "classify_seconds": 1.9056808198802173
+  },
+  {
+   "id": "P35_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把天窗打開。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把天窗打開",
+   "q": "請把天窗打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3030121070332825,
+   "classify_seconds": 1.9462209939956665
+  },
+  {
+   "id": "P35_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把天創打開。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "open"
+    }
+   },
+   "wtl_raw": "請把天創打開",
+   "q": "請把天創打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2796073770150542,
+   "classify_seconds": 1.9852317068725824
+  },
+  {
+   "id": "P36_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉天創",
+   "q": "幫我關閉天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.208869429770857,
+   "classify_seconds": 1.9038318609818816
+  },
+  {
+   "id": "P36_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "幫我關閉天窗",
+   "q": "幫我關閉天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2357373796403408,
+   "classify_seconds": 1.837234141305089
+  },
+  {
+   "id": "P37_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉天窗",
+   "q": "請幫我關閉天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2520068669691682,
+   "classify_seconds": 1.8769838884472847
+  },
+  {
+   "id": "P37_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請幫我關閉天創",
+   "q": "請幫我關閉天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2738061370328069,
+   "classify_seconds": 1.941137257963419
+  },
+  {
+   "id": "P38_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉天創",
+   "q": "麻煩你關閉天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2696261429227889,
+   "classify_seconds": 1.9632192170247436
+  },
+  {
+   "id": "P38_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "麻煩你關閉天窗",
+   "q": "麻煩你關閉天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2568267928436399,
+   "classify_seconds": 1.864743642974645
+  },
+  {
+   "id": "P39_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉天窗。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉天窗",
+   "q": "現在幫我關閉天窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2542978953570127,
+   "classify_seconds": 1.8731608940288424
+  },
+  {
+   "id": "P39_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉天創。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "現在幫我關閉天創",
+   "q": "現在幫我關閉天創",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2621778859756887,
+   "classify_seconds": 1.8903768039308488
+  },
+  {
+   "id": "P40_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把天創關閉。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把天創關閉",
+   "q": "請把天創關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.245729744900018,
+   "classify_seconds": 1.9696456477977335
+  },
+  {
+   "id": "P40_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把天窗關閉。",
+   "expected": {
+    "skill": "vehicle.sunroof.set",
+    "arguments": {
+     "action": "close"
+    }
+   },
+   "wtl_raw": "請把天窗關閉",
+   "q": "請把天窗關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.sunroof.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2002145270816982,
+   "classify_seconds": 1.9229875071905553
+  },
+  {
+   "id": "P41_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我開啟近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "幫我開起燈籠",
+   "q": "幫我開起燈籠",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.251407153904438,
+   "classify_seconds": 1.4112214278429747
+  },
+  {
+   "id": "P41_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我開啟鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "幫我打開燈",
+   "q": "幫我打開燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1900723120197654,
+   "classify_seconds": 1.9250176488421857
+  },
+  {
+   "id": "P42_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我開啟鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我開起燈",
+   "q": "請幫我開起燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2725014267489314,
+   "classify_seconds": 1.9871895080432296
+  },
+  {
+   "id": "P42_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我開啟近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我開啟燈",
+   "q": "請幫我開啟燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2103795832954347,
+   "classify_seconds": 1.8692496507428586
+  },
+  {
+   "id": "P43_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你開啟近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "麻煩你開啟霓虹燈",
+   "q": "麻煩你開啟霓虹燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.242841474711895,
+   "classify_seconds": 1.8067304780706763
+  },
+  {
+   "id": "P43_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你開啟鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "拿開你開起燈",
+   "q": "拿開你開起燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3250851077027619,
+   "classify_seconds": 2.0145407179370522
+  },
+  {
+   "id": "P44_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我開啟鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "現在幫我打開燈",
+   "q": "現在幫我打開燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2355010462924838,
+   "classify_seconds": 1.9343013418838382
+  },
+  {
+   "id": "P44_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我開啟近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "現在幫我開啟燈燈",
+   "q": "現在幫我開啟燈燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2634038762189448,
+   "classify_seconds": 2.5043899388983846
+  },
+  {
+   "id": "P45_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把近燈開啟。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請把燈開起",
+   "q": "請把燈開起",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.369141846895218,
+   "classify_seconds": 2.471586552914232
+  },
+  {
+   "id": "P45_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把鏡登開啟。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請把燈燈開起",
+   "q": "請把燈燈開起",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2925285487435758,
+   "classify_seconds": 2.502289137337357
+  },
+  {
+   "id": "P46_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "幫我關閉警燈",
+   "q": "幫我關閉警燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.turn_signal.set",
+     "arguments": {
+      "side": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.1884777089580894,
+   "classify_seconds": 2.342513500712812
+  },
+  {
+   "id": "P46_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "幫我關閉燈燈",
+   "q": "幫我關閉燈燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1676260959357023,
+   "classify_seconds": 2.6133510139770806
+  },
+  {
+   "id": "P47_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關閉燈籠",
+   "q": "請幫我關閉燈籠",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3635359979234636,
+   "classify_seconds": 2.4918120950460434
+  },
+  {
+   "id": "P47_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關閉燈",
+   "q": "請幫我關閉燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1962183713912964,
+   "classify_seconds": 2.627018216997385
+  },
+  {
+   "id": "P48_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "麻煩你關閉燈燈",
+   "q": "麻煩你關閉燈燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.248223238158971,
+   "classify_seconds": 1.988799147773534
+  },
+  {
+   "id": "P48_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "麻煩你關閉燈燈",
+   "q": "麻煩你關閉燈燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3436133107170463,
+   "classify_seconds": 1.9458138719201088
+  },
+  {
+   "id": "P49_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉近燈。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "現在幫我關閉燈籠",
+   "q": "現在幫我關閉燈籠",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3689198908396065,
+   "classify_seconds": 2.0867903982289135
+  },
+  {
+   "id": "P49_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉鏡登。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "現在幫我關閉警燈",
+   "q": "現在幫我關閉警燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.turn_signal.set",
+     "arguments": {
+      "side": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2723048888146877,
+   "classify_seconds": 2.0236018332652748
+  },
+  {
+   "id": "P50_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把鏡登關閉。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請把鏡燈關閉",
+   "q": "請把鏡燈關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2864581728354096,
+   "classify_seconds": 1.9631116311065853
+  },
+  {
+   "id": "P50_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把近燈關閉。",
+   "expected": {
+    "skill": "vehicle.light.low_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請把燈關閉",
+   "q": "請把燈關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.220910084899515,
+   "classify_seconds": 2.0290923109278083
+  },
+  {
+   "id": "P51_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我開啟遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "幫我打開圓燈",
+   "q": "幫我打開圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1940813511610031,
+   "classify_seconds": 2.099424683023244
+  },
+  {
+   "id": "P51_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我開啟圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "幫我打開圓燈",
+   "q": "幫我打開圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1948620043694973,
+   "classify_seconds": 1.9254445126280189
+  },
+  {
+   "id": "P52_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我開啟圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我開啟圓燈",
+   "q": "請幫我開啟圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2639075913466513,
+   "classify_seconds": 2.2383987777866423
+  },
+  {
+   "id": "P52_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我開啟遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請幫我開啟遠燈",
+   "q": "請幫我開啟遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.329691116232425,
+   "classify_seconds": 1.9957825290039182
+  },
+  {
+   "id": "P53_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你開啟遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "麻煩你開啟遠端",
+   "q": "麻煩你開啟遠端",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.flash.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3125082990154624,
+   "classify_seconds": 2.0054085217416286
+  },
+  {
+   "id": "P53_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你開啟圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "麻煩你開啟元東",
+   "q": "麻煩你開啟元東",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "navigation.start",
+     "arguments": {
+      "destination": "yuntai_hall"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2102268794551492,
+   "classify_seconds": 2.3298361147753894
+  },
+  {
+   "id": "P54_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我開啟圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "現在幫我開啟圓燈",
+   "q": "現在幫我開啟圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.turn_signal.set",
+     "arguments": {
+      "side": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2245678822509944,
+   "classify_seconds": 2.0289593036286533
+  },
+  {
+   "id": "P54_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我開啟遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "現在幫我開啟遠燈",
+   "q": "現在幫我開啟遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2177826561965048,
+   "classify_seconds": 1.9790696478448808
+  },
+  {
+   "id": "P55_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把遠燈開啟。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請把遠燈開啟",
+   "q": "請把遠燈開啟",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": true
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2017673030495644,
+   "classify_seconds": 1.9833722356706858
+  },
+  {
+   "id": "P55_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把圓燈開啟。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": true
+    }
+   },
+   "wtl_raw": "請把園燈開啟",
+   "q": "請把園燈開啟",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "navigation.start",
+     "arguments": {
+      "destination": "gate"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2364883031696081,
+   "classify_seconds": 2.076760240830481
+  },
+  {
+   "id": "P56_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "幫我關閉圓燈",
+   "q": "幫我關閉圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2290438557974994,
+   "classify_seconds": 1.9387253602035344
+  },
+  {
+   "id": "P56_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "幫我關閉圓燈",
+   "q": "幫我關閉圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.1822158149443567,
+   "classify_seconds": 1.834601609967649
+  },
+  {
+   "id": "P57_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關閉遠燈",
+   "q": "請幫我關閉遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2216638177633286,
+   "classify_seconds": 1.9318342851474881
+  },
+  {
+   "id": "P57_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請幫我關閉圓燈",
+   "q": "請幫我關閉圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.1900134258903563,
+   "classify_seconds": 1.9145726151764393
+  },
+  {
+   "id": "P58_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "麻煩你關閉圓燈",
+   "q": "麻煩你關閉圓燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2064568661153316,
+   "classify_seconds": 1.8441183548420668
+  },
+  {
+   "id": "P58_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "麻煩你關閉遠燈",
+   "q": "麻煩你關閉遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2184129585511982,
+   "classify_seconds": 1.936730621382594
+  },
+  {
+   "id": "P59_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉遠燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "現在幫我關閉遠燈",
+   "q": "現在幫我關閉遠燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2246262091211975,
+   "classify_seconds": 2.0685102459974587
+  },
+  {
+   "id": "P59_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉圓燈。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "現在幫我關閉電源燈",
+   "q": "現在幫我關閉電源燈",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2535960106179118,
+   "classify_seconds": 1.9622526383027434
+  },
+  {
+   "id": "P60_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把圓燈關閉。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "請把元燈關閉",
+   "q": "請把元燈關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2316025123000145,
+   "classify_seconds": 2.0925143556669354
+  },
+  {
+   "id": "P60_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把遠燈關閉。",
+   "expected": {
+    "skill": "vehicle.light.high_beam.set",
+    "arguments": {
+     "enabled": false
+    }
+   },
+   "wtl_raw": "新八遠燈關閉",
+   "q": "新八遠燈關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.high_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2301272209733725,
+   "classify_seconds": 1.8884212938137352
+  },
+  {
+   "id": "P61_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我調高音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "幫我調高音量",
+   "q": "幫我調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1462823571637273,
+   "classify_seconds": 1.7990501318126917
+  },
+  {
+   "id": "P61_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我調高銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "幫我調高音量",
+   "q": "幫我調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1446180050261319,
+   "classify_seconds": 1.8638831828720868
+  },
+  {
+   "id": "P62_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我調高銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請幫我調高音量",
+   "q": "請幫我調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2626746241003275,
+   "classify_seconds": 1.942503753118217
+  },
+  {
+   "id": "P62_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我調高音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請幫我調高音量",
+   "q": "請幫我調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2115677269175649,
+   "classify_seconds": 1.9023183602839708
+  },
+  {
+   "id": "P63_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你調高音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "麻煩你調高音量",
+   "q": "麻煩你調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.202648226171732,
+   "classify_seconds": 1.8999463319778442
+  },
+  {
+   "id": "P63_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你調高銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "麻煩你調高音量",
+   "q": "麻煩你調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2175549119710922,
+   "classify_seconds": 1.934632504824549
+  },
+  {
+   "id": "P64_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我調高銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "現在幫我調高陰陽",
+   "q": "現在幫我調高陰陽",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.241352766752243,
+   "classify_seconds": 1.9718606821261346
+  },
+  {
+   "id": "P64_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我調高音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "現在幫我調高音量",
+   "q": "現在幫我調高音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2099337470717728,
+   "classify_seconds": 2.209825523197651
+  },
+  {
+   "id": "P65_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把音量調高。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把音量調高",
+   "q": "請把音量調高",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.39790976094082,
+   "classify_seconds": 1.9572602682746947
+  },
+  {
+   "id": "P65_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把銀兩調高。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把銀兩條高",
+   "q": "請把銀兩條高",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.321498136036098,
+   "classify_seconds": 1.5180629128590226
+  },
+  {
+   "id": "P66_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我調低銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "幫我調低音量",
+   "q": "幫我調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2694742209278047,
+   "classify_seconds": 1.965976650826633
+  },
+  {
+   "id": "P66_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我調低音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "幫我調低音量",
+   "q": "幫我調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2866313471458852,
+   "classify_seconds": 2.083605270832777
+  },
+  {
+   "id": "P67_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我調低音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請幫我調低量",
+   "q": "請幫我調低量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2761801788583398,
+   "classify_seconds": 2.0523016741499305
+  },
+  {
+   "id": "P67_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我調低銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請幫我調低音量",
+   "q": "請幫我調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4382444601505995,
+   "classify_seconds": 2.79427141090855
+  },
+  {
+   "id": "P68_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你調低銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "麻煩你調低音量",
+   "q": "麻煩你調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2974371053278446,
+   "classify_seconds": 2.4739675046876073
+  },
+  {
+   "id": "P68_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你調低音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "麻煩你調低音量",
+   "q": "麻煩你調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.197351816110313,
+   "classify_seconds": 2.387576893903315
+  },
+  {
+   "id": "P69_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我調低音量。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "現在幫我調低音量",
+   "q": "現在幫我調低音量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4357247231528163,
+   "classify_seconds": 2.407008608803153
+  },
+  {
+   "id": "P69_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我調低銀兩。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "現在幫我調低音響",
+   "q": "現在幫我調低音響",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3306744717992842,
+   "classify_seconds": 2.3614639691077173
+  },
+  {
+   "id": "P70_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把銀兩調低。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把音量調低",
+   "q": "請把音量調低",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2948292628861964,
+   "classify_seconds": 2.41567400097847
+  },
+  {
+   "id": "P70_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把音量調低。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把音量調低",
+   "q": "請把音量調低",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3325688801705837,
+   "classify_seconds": 2.5338787869550288
+  },
+  {
+   "id": "P71_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我開啟靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "幫我開啟靜音",
+   "q": "幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1794776460155845,
+   "classify_seconds": 2.4337958940304816
+  },
+  {
+   "id": "P71_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我開啟近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "幫我開啟靜音",
+   "q": "幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1763453432358801,
+   "classify_seconds": 2.416358985938132
+  },
+  {
+   "id": "P72_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我開啟近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "請幫我開啟靜音",
+   "q": "請幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1974999089725316,
+   "classify_seconds": 1.9178276830352843
+  },
+  {
+   "id": "P72_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我開啟靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "請幫我開啟靜音",
+   "q": "請幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1765146749094129,
+   "classify_seconds": 1.8980080168694258
+  },
+  {
+   "id": "P73_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你開啟靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "麻煩你啟起靜音",
+   "q": "麻煩你啟起靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2356294197961688,
+   "classify_seconds": 2.001082554925233
+  },
+  {
+   "id": "P73_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你開啟近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "麻煩你開啟靜音",
+   "q": "麻煩你開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1982028828933835,
+   "classify_seconds": 1.9993810770101845
+  },
+  {
+   "id": "P74_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我開啟近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "現在幫我開啟靜音",
+   "q": "現在幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2006739620119333,
+   "classify_seconds": 1.9805857329629362
+  },
+  {
+   "id": "P74_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我開啟靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "現在幫我開啟靜音",
+   "q": "現在幫我開啟靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1749413418583572,
+   "classify_seconds": 1.9226806382648647
+  },
+  {
+   "id": "P75_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把靜音開啟。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "請把鏡影開啟",
+   "q": "請把鏡影開啟",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2046150658279657,
+   "classify_seconds": 1.831047825049609
+  },
+  {
+   "id": "P75_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把近音開啟。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "mute"
+    }
+   },
+   "wtl_raw": "請把靜音開啟",
+   "q": "請把靜音開啟",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "mute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2016096482984722,
+   "classify_seconds": 1.9628453408367932
+  },
+  {
+   "id": "P76_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我取消近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "幫我取肖靜瑩",
+   "q": "幫我取肖靜瑩",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2049168511293828,
+   "classify_seconds": 1.8620412549935281
+  },
+  {
+   "id": "P76_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我取消靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "幫我取消靜音",
+   "q": "幫我取消靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.181587158702314,
+   "classify_seconds": 2.468173524364829
+  },
+  {
+   "id": "P77_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我取消靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "請幫我取肖靜瑩",
+   "q": "請幫我取肖靜瑩",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "voiceprint.register",
+     "arguments": {}
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2654313421808183,
+   "classify_seconds": 1.6437837448902428
+  },
+  {
+   "id": "P77_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我取消近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "請幫我取消靜音",
+   "q": "請幫我取消靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.206773143261671,
+   "classify_seconds": 1.8932385169900954
+  },
+  {
+   "id": "P78_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你取消近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "麻煩你取消靜音",
+   "q": "麻煩你取消靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.209813297726214,
+   "classify_seconds": 1.9064371399581432
+  },
+  {
+   "id": "P78_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你取消靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "麻煩你取消靜音",
+   "q": "麻煩你取消靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2036747550591826,
+   "classify_seconds": 2.000700472854078
+  },
+  {
+   "id": "P79_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我取消靜音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "現在幫我取消敬業",
+   "q": "現在幫我取消敬業",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2299948963336647,
+   "classify_seconds": 1.394912848714739
+  },
+  {
+   "id": "P79_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我取消近音。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "現在幫我取消靜音",
+   "q": "現在幫我取消靜音",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.21678799809888,
+   "classify_seconds": 1.9368790839798748
+  },
+  {
+   "id": "P80_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把近音取消。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "請把靜音取消",
+   "q": "請把靜音取消",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1949620340019464,
+   "classify_seconds": 1.942253869958222
+  },
+  {
+   "id": "P80_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把靜音取消。",
+   "expected": {
+    "skill": "audio.volume.set",
+    "arguments": {
+     "action": "unmute"
+    }
+   },
+   "wtl_raw": "請把音譯取消",
+   "q": "請把音譯取消",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "unmute"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1733899042010307,
+   "classify_seconds": 1.8659233837388456
+  },
+  {
+   "id": "P81_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我打開冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "幫我打開冷氣",
+   "q": "幫我打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1605483279563487,
+   "classify_seconds": 1.8597578289918602
+  },
+  {
+   "id": "P81_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我打開冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "幫我打開冷氣",
+   "q": "幫我打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1528752730228007,
+   "classify_seconds": 1.8165407688356936
+  },
+  {
+   "id": "P82_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我打開冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "請幫我打開冷氣",
+   "q": "請幫我打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1946056736633182,
+   "classify_seconds": 1.9071985739283264
+  },
+  {
+   "id": "P82_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我打開冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "請幫我打開冷氣",
+   "q": "請幫我打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1660697660408914,
+   "classify_seconds": 1.825112481135875
+  },
+  {
+   "id": "P83_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你打開冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "麻煩你打開冷氣",
+   "q": "麻煩你打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1838233578018844,
+   "classify_seconds": 1.8701254790648818
+  },
+  {
+   "id": "P83_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你打開冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "麻煩你打開冷氣",
+   "q": "麻煩你打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1594348810613155,
+   "classify_seconds": 1.8537805872038007
+  },
+  {
+   "id": "P84_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我打開冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "現在幫我打開冷機",
+   "q": "現在幫我打開冷機",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.248820903711021,
+   "classify_seconds": 1.910847159102559
+  },
+  {
+   "id": "P84_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我打開冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "現在幫我打開冷氣",
+   "q": "現在幫我打開冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1892798328772187,
+   "classify_seconds": 1.8425632752478123
+  },
+  {
+   "id": "P85_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把冷氣打開。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "請把冷氣打開",
+   "q": "請把冷氣打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1796667142771184,
+   "classify_seconds": 1.9024546099826694
+  },
+  {
+   "id": "P85_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把冷記打開。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "on"
+    }
+   },
+   "wtl_raw": "請把冷機打開",
+   "q": "請把冷機打開",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "on"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1939726429991424,
+   "classify_seconds": 1.9670841759070754
+  },
+  {
+   "id": "P86_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我關閉冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "幫我關閉冷氣",
+   "q": "幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1289557488635182,
+   "classify_seconds": 1.8486836631782353
+  },
+  {
+   "id": "P86_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我關閉冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "幫我關閉冷氣",
+   "q": "幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1760915387421846,
+   "classify_seconds": 1.7676167120225728
+  },
+  {
+   "id": "P87_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我關閉冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "請幫我關閉冷氣",
+   "q": "請幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1580362608656287,
+   "classify_seconds": 1.8222887408919632
+  },
+  {
+   "id": "P87_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我關閉冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "請幫我關閉冷氣",
+   "q": "請幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2243867511861026,
+   "classify_seconds": 1.8447091039270163
+  },
+  {
+   "id": "P88_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你關閉冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "麻煩你關閉冷氣",
+   "q": "麻煩你關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1741350083611906,
+   "classify_seconds": 1.817561848089099
+  },
+  {
+   "id": "P88_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你關閉冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "麻煩你關閉冷氣",
+   "q": "麻煩你關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2211929382756352,
+   "classify_seconds": 1.8385946126654744
+  },
+  {
+   "id": "P89_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我關閉冷氣。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "現在幫我關閉冷氣",
+   "q": "現在幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.215659983921796,
+   "classify_seconds": 1.8384855440817773
+  },
+  {
+   "id": "P89_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我關閉冷記。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "現在幫我關閉冷氣",
+   "q": "現在幫我關閉冷氣",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2384076239541173,
+   "classify_seconds": 1.829189585056156
+  },
+  {
+   "id": "P90_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把冷記關閉。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "請把冷機關蒂",
+   "q": "請把冷機關蒂",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2293574367649853,
+   "classify_seconds": 1.9146412941627204
+  },
+  {
+   "id": "P90_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把冷氣關閉。",
+   "expected": {
+    "skill": "climate.ac.set",
+    "arguments": {
+     "action": "off"
+    }
+   },
+   "wtl_raw": "請把冷氣關閉",
+   "q": "請把冷氣關閉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1575337988324463,
+   "classify_seconds": 1.8531081611290574
+  },
+  {
+   "id": "P91_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我調高風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "幫我調高風量",
+   "q": "幫我調高風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1837690388783813,
+   "classify_seconds": 1.887820087838918
+  },
+  {
+   "id": "P91_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我調高分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "幫我調高份量",
+   "q": "幫我調高份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.207323874346912,
+   "classify_seconds": 1.8605135949328542
+  },
+  {
+   "id": "P92_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我調高分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請幫我調高份量",
+   "q": "請幫我調高份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.1928497040644288,
+   "classify_seconds": 1.8913867101073265
+  },
+  {
+   "id": "P92_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我調高風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請幫我調高風量",
+   "q": "請幫我調高風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2425288041122258,
+   "classify_seconds": 1.937924777623266
+  },
+  {
+   "id": "P93_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你調高風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "麻煩你調高風量",
+   "q": "麻煩你調高風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2181870839558542,
+   "classify_seconds": 1.9149152878671885
+  },
+  {
+   "id": "P93_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你調高分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "麻煩你調高份量",
+   "q": "麻煩你調高份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2027189619839191,
+   "classify_seconds": 2.0525494129396975
+  },
+  {
+   "id": "P94_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我調高分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "現在幫我調高份量",
+   "q": "現在幫我調高份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2387354131788015,
+   "classify_seconds": 2.0506445728242397
+  },
+  {
+   "id": "P94_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我調高風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "現在幫我調高風量",
+   "q": "現在幫我調高風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3630424551665783,
+   "classify_seconds": 2.325158979743719
+  },
+  {
+   "id": "P95_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把風量調高。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把風量調高",
+   "q": "請把風量調高",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3900645021349192,
+   "classify_seconds": 2.061821644194424
+  },
+  {
+   "id": "P95_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把分量調高。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "increase"
+    }
+   },
+   "wtl_raw": "請把份量調高",
+   "q": "請把份量調高",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "increase"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.253309556748718,
+   "classify_seconds": 2.28940783534199
+  },
+  {
+   "id": "P96_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "幫我調低分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "幫我調低份量",
+   "q": "幫我調低份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2470718501135707,
+   "classify_seconds": 2.050972731783986
+  },
+  {
+   "id": "P96_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "幫我調低風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "幫我調低風量",
+   "q": "幫我調低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2407923280261457,
+   "classify_seconds": 2.0820337259210646
+  },
+  {
+   "id": "P97_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請幫我調低風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請幫我調低風量",
+   "q": "請幫我調低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.3092039870098233,
+   "classify_seconds": 2.2405895958654583
+  },
+  {
+   "id": "P97_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請幫我調低分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請幫我調低份量",
+   "q": "請幫我調低份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5543324532918632,
+   "classify_seconds": 2.072843289002776
+  },
+  {
+   "id": "P98_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "麻煩你調低分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "麻煩你調低份量",
+   "q": "麻煩你調低份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5312174269929528,
+   "classify_seconds": 2.23782159993425
+  },
+  {
+   "id": "P98_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "麻煩你調低風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "麻煩你調低風量",
+   "q": "麻煩你調低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.256793478038162,
+   "classify_seconds": 2.1625061980448663
+  },
+  {
+   "id": "P99_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "現在幫我調低風量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "現在幫我調低風量",
+   "q": "現在幫我調低風量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2600726438686252,
+   "classify_seconds": 1.9584136698395014
+  },
+  {
+   "id": "P99_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "現在幫我調低分量。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "現在幫我調低份量",
+   "q": "現在幫我調低份量",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2451455132104456,
+   "classify_seconds": 1.9959964049048722
+  },
+  {
+   "id": "P100_near_sound",
+   "set": "ns200_near_sound",
+   "k": "control",
+   "ref": "請把分量調低。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把份量調低",
+   "q": "請把份量調低",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "audio.volume.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.2215443141758442,
+   "classify_seconds": 1.9530579741112888
+  },
+  {
+   "id": "P100_clean",
+   "set": "ns200_clean",
+   "k": "control",
+   "ref": "請把風量調低。",
+   "expected": {
+    "skill": "climate.fan.set",
+    "arguments": {
+     "action": "decrease"
+    }
+   },
+   "wtl_raw": "請把風量調低",
+   "q": "請把風量調低",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "climate.fan.set",
+     "arguments": {
+      "action": "decrease"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.2608061297796667,
+   "classify_seconds": 2.3668890330009162
+  },
+  {
+   "id": "R01",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "cooling_fan",
+   "ref": "散熱風扇都不會轉要怎麼檢查",
+   "wtl_raw": "散熱風扇都不會轉到怎麼檢查",
+   "q": "散熱風扇都不會轉到怎麼檢查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "cooling_fan",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6465208753943443,
+   "classify_seconds": 3.734466779977083
+  },
+  {
+   "id": "R02",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "cooling_fan",
+   "ref": "冷卻風扇好像壞掉了",
+   "wtl_raw": "冷雪風上好像壞掉了",
+   "q": "冷雪風上好像壞掉了",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.9030412007123232,
+   "classify_seconds": 3.495885936077684
+  },
+  {
+   "id": "R03",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "cooling_fan",
+   "ref": "The radiator fan stopped spinning, how do I check it?",
+   "wtl_raw": "The radiator fan stops spinning. How do I check it?",
+   "q": "The radiator fan stops spinnin",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "cooling_fan",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 2.110136827919632,
+   "classify_seconds": 2.992668641731143
+  },
+  {
+   "id": "R04",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "power_control_pump",
+   "ref": "動力控制系統的電動水泵不會動",
+   "wtl_raw": "動力控制系統的電動水崩不會動",
+   "q": "動力控制系統的電動水崩不會動",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "power_control_pump",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 2.096457506995648,
+   "classify_seconds": 2.9531753030605614
+  },
+  {
+   "id": "R05",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "power_control_pump",
+   "ref": "動力控制水幫浦沒作用怎麼查",
+   "wtl_raw": "東力控制水幫浦沒作用怎麼查",
+   "q": "東力控制水幫浦沒作用怎麼查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "power_control_pump",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.7879517911933362,
+   "classify_seconds": 2.971885066945106
+  },
+  {
+   "id": "R06",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "battery_pump",
+   "ref": "電池那邊的電動水泵不會轉",
+   "wtl_raw": "電池那邊的電動水泵不會轉",
+   "q": "電池那邊的電動水泵不會轉",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_pump",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.765545696951449,
+   "classify_seconds": 2.639667275827378
+  },
+  {
+   "id": "R07",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "battery_pump",
+   "ref": "鋰電池水泵沒有反應要怎麼修",
+   "wtl_raw": "理電池水波沒有反義詞怎麼修",
+   "q": "理電池水波沒有反義詞怎麼修",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_overheat",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.8172344351187348,
+   "classify_seconds": 2.501408111769706
+  },
+  {
+   "id": "R08",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "obc_overheat",
+   "ref": "OBC溫度太高怎麼辦",
+   "wtl_raw": "奧夫克溫度越高怎麼辦？",
+   "q": "奧夫克溫度越高怎麼辦？",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "obc_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6229450330138206,
+   "classify_seconds": 2.3053895998746157
+  },
+  {
+   "id": "R09",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "obc_overheat",
+   "ref": "充電的時候車載充電機很燙",
+   "wtl_raw": "充電的時候車在充電機很燙",
+   "q": "充電的時候車在充電機很燙",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "obc_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6807314553298056,
+   "classify_seconds": 2.351731590926647
+  },
+  {
+   "id": "R10",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "obc_overheat",
+   "ref": "The OBC temperature is too high",
+   "wtl_raw": "The OBC temperature is too high.",
+   "q": "The OBC temperature is too hig",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "obc_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5549601530656219,
+   "classify_seconds": 2.274873476009816
+  },
+  {
+   "id": "R11",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "dc_converter_overheat",
+   "ref": "DC轉換器溫度太高要怎麼查",
+   "wtl_raw": "d. 轉換其溫度太高要怎麼查",
+   "q": "d 轉換其溫度太高要怎麼查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "dc_converter_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.7835910371504724,
+   "classify_seconds": 2.3833524072542787
+  },
+  {
+   "id": "R12",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "dc_converter_overheat",
+   "ref": "DCDC過熱警告",
+   "wtl_raw": "跳進溪邊過熱井高",
+   "q": "跳進溪邊過熱井高",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_overheat",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.6348933256231248,
+   "classify_seconds": 2.30707765230909
+  },
+  {
+   "id": "R13",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "mcu_overheat",
+   "ref": "MCU溫度太高",
+   "wtl_raw": "母苦溫度太高",
+   "q": "母苦溫度太高",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_overheat",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.4071617862209678,
+   "classify_seconds": 1.8571121310815215
+  },
+  {
+   "id": "R14",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "mcu_overheat",
+   "ref": "MCU temperature warning, what should I check?",
+   "wtl_raw": "M.C. Temperature Warning - What should I check?",
+   "q": "MC Temperature Warning - What",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.8171680779196322,
+   "classify_seconds": 2.1849785852245986
+  },
+  {
+   "id": "R15",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor_overheat",
+   "ref": "驅動馬達溫度太高怎麼處理",
+   "wtl_raw": "區動馬達溫度太高怎麼處理",
+   "q": "區動馬達溫度太高怎麼處理",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "drive_motor_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6642457349225879,
+   "classify_seconds": 2.3419167581014335
+  },
+  {
+   "id": "R16",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor_overheat",
+   "ref": "馬達很燙出現過熱警示",
+   "wtl_raw": "瓦達很烫出現過熱警示",
+   "q": "瓦達很烫出現過熱警示",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "obc_overheat",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.7151837097480893,
+   "classify_seconds": 2.3363417792133987
+  },
+  {
+   "id": "R17",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "battery_overheat",
+   "ref": "電池組過熱要檢查哪裡",
+   "wtl_raw": "電車走過熱藥檢查那裡",
+   "q": "電車走過熱藥檢查那裡",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "obc_overheat",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.5765411499887705,
+   "classify_seconds": 2.323814753908664
+  },
+  {
+   "id": "R18",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "battery_overheat",
+   "ref": "Battery temperature is too high",
+   "wtl_raw": "Battery temperature is too high.",
+   "q": "Battery temperature is too hig",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4759994023479521,
+   "classify_seconds": 2.1931428578682244
+  },
+  {
+   "id": "R19",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "brake_control",
+   "ref": "煞車踩下去沒什麼作用",
+   "wtl_raw": "掃車踩下去沒什麼作用",
+   "q": "掃車踩下去沒什麼作用",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "drive_motor",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.6367646008729935,
+   "classify_seconds": 2.225491634104401
+  },
+  {
+   "id": "R20",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "brake_control",
+   "ref": "煞車控制異常怎麼查修",
+   "wtl_raw": "沙車控制工場怎麼查修",
+   "q": "沙車控制工場怎麼查修",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.6495014461688697,
+   "classify_seconds": 2.3666883539408445
+  },
+  {
+   "id": "R21",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "brake_control",
+   "ref": "The brakes are not responding",
+   "wtl_raw": "The brakes are not responding.",
+   "q": "The brakes are not responding",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.6023822892457247,
+   "classify_seconds": 2.1281972131691873
+  },
+  {
+   "id": "R22",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "gear_selection",
+   "ref": "打不進倒車檔",
+   "wtl_raw": "打斷道路車擋",
+   "q": "打斷道路車擋",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.5581114529632032,
+   "classify_seconds": 2.288022164721042
+  },
+  {
+   "id": "R23",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "gear_selection",
+   "ref": "排檔桿推到D檔沒反應",
+   "wtl_raw": "派檔敢推到第一檔沒反應",
+   "q": "派檔敢推到第一檔沒反應",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "gear_selection",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6682924190536141,
+   "classify_seconds": 2.155108636710793
+  },
+  {
+   "id": "R24",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "gear_selection",
+   "ref": "I can't shift into drive",
+   "wtl_raw": "I can't shift into drive.",
+   "q": "I can't shift into drive",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.6267323922365904,
+   "classify_seconds": 2.1052428781986237
+  },
+  {
+   "id": "R25",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "overcurrent",
+   "ref": "儀表顯示電流過高",
+   "wtl_raw": "一標顯示電流過大",
+   "q": "一標顯示電流過大",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "overcurrent",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6966260406188667,
+   "classify_seconds": 2.255936007015407
+  },
+  {
+   "id": "R26",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "overcurrent",
+   "ref": "出現過電流警告要怎麼檢查",
+   "wtl_raw": "除線火電流鏡高料怎麼檢查",
+   "q": "除線火電流鏡高料怎麼檢查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "overcurrent",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.7937420550733805,
+   "classify_seconds": 2.304624415934086
+  },
+  {
+   "id": "R27",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor",
+   "ref": "驅動馬達異常怎麼檢查",
+   "wtl_raw": "驅動馬達異常怎麼檢查",
+   "q": "驅動馬達異常怎麼檢查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "drive_motor",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5858483212068677,
+   "classify_seconds": 2.111638448666781
+  },
+  {
+   "id": "R28",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor",
+   "ref": "車子踩油門都不會走",
+   "wtl_raw": "車子採油門都不會走",
+   "q": "車子採油門都不會走",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "drive_motor",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.519680137746036,
+   "classify_seconds": 2.112180845346302
+  },
+  {
+   "id": "R29",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor",
+   "ref": "The car has no power when I press the accelerator",
+   "wtl_raw": "A car has no power when I press the accelerator.",
+   "q": "A car has no power when I pres",
+   "lang": "en",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "power_control_pump",
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.842014451045543,
+   "classify_seconds": 2.2230670042335987
+  },
+  {
+   "id": "R30",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "cooling_fan",
+   "ref": "冷卻風扇故障",
+   "wtl_raw": "冷雪風扇故障",
+   "q": "冷雪風扇故障",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "cooling_fan",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5671863709576428,
+   "classify_seconds": 2.2815978419966996
+  },
+  {
+   "id": "R31",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "brake_control",
+   "ref": "煞車一場",
+   "wtl_raw": "沙車一輛",
+   "q": "沙車一輛",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.4617276168428361,
+   "classify_seconds": 1.570315482094884
+  },
+  {
+   "id": "R32",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "drive_motor_overheat",
+   "ref": "區動馬達過熱",
+   "wtl_raw": "區動馬達過熱",
+   "q": "區動馬達過熱",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "drive_motor_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.543294101022184,
+   "classify_seconds": 2.266290176194161
+  },
+  {
+   "id": "R33",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "battery_overheat",
+   "ref": "電池組溫度過高要怎麼查",
+   "wtl_raw": "電池煮湯度過高考怎麼查",
+   "q": "電池煮湯度過高考怎麼查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": "battery_overheat",
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6271902970038354,
+   "classify_seconds": 2.070461055729538
+  },
+  {
+   "id": "R34",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "",
+   "ref": "雨刷馬達故障怎麼查",
+   "wtl_raw": "與刷馬達故障相比，與刷馬達故障相比，",
+   "q": "與刷馬達故障相比，與刷馬達故障相比，",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.9046233859844506,
+   "classify_seconds": 2.068971895147115
+  },
+  {
+   "id": "R35",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "",
+   "ref": "胎壓警示燈一直亮",
+   "wtl_raw": "胎壓警戒燈亮亮亮",
+   "q": "胎壓警戒燈亮亮亮",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6405284800566733,
+   "classify_seconds": 2.479647057130933
+  },
+  {
+   "id": "R36",
+   "set": "extra60_repair",
+   "k": "repair",
+   "f": "",
+   "ref": "車門鎖故障要怎麼檢查",
+   "wtl_raw": "車門所掛帳票怎麼檢查",
+   "q": "車門所掛帳票怎麼檢查",
+   "lang": "zh",
+   "got": [],
+   "intent": "repair",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.674048245884478,
+   "classify_seconds": 2.6615708428435028
+  },
+  {
+   "id": "O01",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "今天天氣怎麼樣",
+   "wtl_raw": "今天天氣怎麼樣？",
+   "q": "今天天氣怎麼樣？",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4549341308884323,
+   "classify_seconds": 1.5724506969563663
+  },
+  {
+   "id": "O02",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "講一個笑話給我聽",
+   "wtl_raw": "叫個笑話給我聽",
+   "q": "叫個笑話給我聽",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6401573168113828,
+   "classify_seconds": 1.6685629598796368
+  },
+  {
+   "id": "O03",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "你好，請介紹一下你自己",
+   "wtl_raw": "你好請介紹一下你自己",
+   "q": "你好請介紹一下你自己",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4634648929350078,
+   "classify_seconds": 1.6276065451093018
+  },
+  {
+   "id": "O04",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "我昨天把天窗打開了",
+   "wtl_raw": "我昨天把電視窗打開了",
+   "q": "我昨天把電視窗打開了",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6448374008759856,
+   "classify_seconds": 1.6978639578446746
+  },
+  {
+   "id": "O05",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "不要打開車窗",
+   "wtl_raw": "不要打開車窗",
+   "q": "不要打開車窗",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.4683814137242734,
+   "classify_seconds": 2.28018741030246
+  },
+  {
+   "id": "O06",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "如果我打開遠燈會怎麼樣",
+   "wtl_raw": "如果我打開遠燈會怎麼樣",
+   "q": "如果我打開遠燈會怎麼樣",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4733388540335,
+   "classify_seconds": 1.6469877981580794
+  },
+  {
+   "id": "O07",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "這台車可以控制座椅加熱嗎",
+   "wtl_raw": "這台車可以控制做一家熱馬",
+   "q": "這台車可以控制做一家熱馬",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.721706261858344,
+   "classify_seconds": 1.8411494181491435
+  },
+  {
+   "id": "O08",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "這個系統支援調整冷氣嗎",
+   "wtl_raw": "這個系統支援調整冷氣嗎？",
+   "q": "這個系統支援調整冷氣嗎？",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6149093327112496,
+   "classify_seconds": 1.6167486193589866
+  },
+  {
+   "id": "O09",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "台灣最高的山是哪一座",
+   "wtl_raw": "台灣最高的山是哪一座",
+   "q": "台灣最高的山是哪一座",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4228490740060806,
+   "classify_seconds": 1.667594030033797
+  },
+  {
+   "id": "O10",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "幫我想一個晚餐吃什麼",
+   "wtl_raw": "保我想一個晚餐吃什麼",
+   "q": "保我想一個晚餐吃什麼",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.5810739630833268,
+   "classify_seconds": 1.751656549051404
+  },
+  {
+   "id": "O11",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "他說要把車燈關掉",
+   "wtl_raw": "他說要把車燈關掉",
+   "q": "他說要把車燈關掉",
+   "lang": "zh",
+   "got": [
+    {
+     "skill": "vehicle.light.low_beam.set",
+     "arguments": {
+      "enabled": false
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.5528106223791838,
+   "classify_seconds": 2.3977039428427815
+  },
+  {
+   "id": "O12",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "電動車跟油車哪個比較省錢",
+   "wtl_raw": "電動車跟油車哪個比較省錢",
+   "q": "電動車跟油車哪個比較省錢",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.6815510117448866,
+   "classify_seconds": 1.7558415532112122
+  },
+  {
+   "id": "O13",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "剛剛的冷氣是誰開的",
+   "wtl_raw": "剛當的冷氣是誰開的",
+   "q": "剛當的冷氣是誰開的",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.654967799782753,
+   "classify_seconds": 1.6383795998990536
+  },
+  {
+   "id": "O14",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "說一個短短的故事",
+   "wtl_raw": "說一個短短的故事",
+   "q": "說一個短短的故事",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4124520737677813,
+   "classify_seconds": 1.5362335578538477
+  },
+  {
+   "id": "O15",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "謝謝你",
+   "wtl_raw": "謝謝你",
+   "q": "謝謝你",
+   "lang": "zh",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4064804962836206,
+   "classify_seconds": 1.6261499337852001
+  },
+  {
+   "id": "O16",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "What's the capital of France?",
+   "wtl_raw": "What's the capital of France?",
+   "q": "What's the capital of France?",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.695445564109832,
+   "classify_seconds": 1.7193553247489035
+  },
+  {
+   "id": "O17",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "Tell me a joke",
+   "wtl_raw": "That's a joke.",
+   "q": "That's a joke",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4669656180776656,
+   "classify_seconds": 1.423599909991026
+  },
+  {
+   "id": "O18",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "I didn't turn on the air conditioner",
+   "wtl_raw": "I didn't turn on the air conditioner.",
+   "q": "I didn't turn on the air condi",
+   "lang": "en",
+   "got": [
+    {
+     "skill": "climate.ac.set",
+     "arguments": {
+      "action": "off"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3389572128653526,
+   "classify_seconds": 2.0304034180007875
+  },
+  {
+   "id": "O19",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "Does this car support seat heating?",
+   "wtl_raw": "Does this car support seat heating?",
+   "q": "Does this car support seat hea",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.319353125989437,
+   "classify_seconds": 1.4835113547742367
+  },
+  {
+   "id": "O20",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "My friend opened the sunroof last week",
+   "wtl_raw": "My friend opened the sunroof last week.",
+   "q": "My friend opened the sunroof l",
+   "lang": "en",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "open"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.5035678441636264,
+   "classify_seconds": 2.11885601002723
+  },
+  {
+   "id": "O21",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "How are you today?",
+   "wtl_raw": "How are you today?",
+   "q": "How are you today?",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.193519851192832,
+   "classify_seconds": 1.4697400429286063
+  },
+  {
+   "id": "O22",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "What would happen if I turned off the headlights while driving?",
+   "wtl_raw": "What would happen if I turned off the headlights while driving?",
+   "q": "What would happen if I turned",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.4895407469011843,
+   "classify_seconds": 1.4559881067834795
+  },
+  {
+   "id": "O23",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "Please don't open the window",
+   "wtl_raw": "Please don't open the window.",
+   "q": "Please don't open the window",
+   "lang": "en",
+   "got": [
+    {
+     "skill": "vehicle.window.all.set",
+     "arguments": {
+      "action": "close"
+     }
+    }
+   ],
+   "intent": "control",
+   "fault_id": null,
+   "error": null,
+   "ok": false,
+   "wtl_seconds": 1.3303008349612355,
+   "classify_seconds": 1.9496641079895198
+  },
+  {
+   "id": "O24",
+   "set": "extra60_other",
+   "k": "other",
+   "f": null,
+   "ref": "Explain how an electric motor works",
+   "wtl_raw": "Explain how an electric motor works.",
+   "q": "Explain how an electric motor",
+   "lang": "en",
+   "got": [],
+   "intent": "other",
+   "fault_id": null,
+   "error": null,
+   "ok": true,
+   "wtl_seconds": 1.331196695100516,
+   "classify_seconds": 1.60923383384943
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "faster-whisper": null,
+  "ctranslate2": null,
+  "llama-cpp-python": null,
+  "torch": null,
+  "safetensors": null,
+  "numpy": "2.5.3"
+}

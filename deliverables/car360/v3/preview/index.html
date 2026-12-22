@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>車輛語音助理</title>
+  <link rel="stylesheet" href="styles.css?v=21">
+  <script src="app.js?v=21" defer></script>
+  <script src="voice.js" defer></script>
+</head>
+<body>
+  <main class="cockpit">
+    <header class="topbar">
+      <div><small>ONE · 模擬預覽</small><h1>車輛控制</h1></div>
+      <div class="mode"><i></i><span id="bridge-status">本機模擬模式</span></div>
+      <div class="system">
+        <span id="can-status">CAN --</span>
+      </div>
+    </header>
+
+    <section class="controls">
+      <div class="left-stack">
+        <section class="panel speed-panel">
+          <header><div><small>即時資訊</small><h2>目前車速</h2></div><span class="speed-icon" aria-hidden="true">◴</span></header>
+          <div class="speed-readout"><strong id="speed-value">--</strong><span>km/h</span></div>
+          <div class="speed-scale" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </section>
+
+        <section class="panel chat-panel">
+          <header>
+            <div><small>RAG ASSISTANT</small><h2>LLM 對話</h2></div>
+            <span class="pill" id="chat-status">維修手冊已連線</span>
+          </header>
+          <div class="chat-messages" id="chat-messages" aria-live="polite">
+            <div class="chat-empty">喊出喚醒詞後，可詢問故障原因與查修步驟。</div>
+          </div>
+          <div class="chat-footer"><i></i><span>CAN 異常訊息為最高優先</span></div>
+        </section>
+      </div>
+
+      <section class="car-column">
+        <div class="car-meta"><span><a style="color:cyan" href="../index.html">360° 放大 ↗</a></span><span class="ready"><i></i><span id="door-summary">車門狀態 --</span></span></div>
+        <div class="car-stage lights-off signal-off" id="car-stage">
+          <div class="car-halo"></div>
+          <iframe title="ONE 360" src="../index.html" style="position:absolute;width:100%;height:100%;border:0;z-index:20"></iframe><style>#car-stage>div{visibility:hidden}</style>
+          <span class="door-badge front-left" id="door-front-left">左前門：關</span>
+          <span class="door-badge front-right" id="door-front-right">右前門：關</span>
+          <span class="door-badge rear-left" id="door-rear-left">左後門：關</span>
+          <span class="door-badge rear-right" id="door-rear-right">右後門：關</span>
+          <div class="vehicle-shell" id="vehicle-shell">
+            <img class="car-view car-top" id="car-top-view" src="assets/light-green-car-door-state-0000.png?v=14" alt="青綠色實驗車俯視圖">
+            <img class="car-view car-side side-state-before" src="assets/light-green-car-side.png" alt="動作前車窗狀態" loading="eager" decoding="sync">
+            <img class="car-view car-side side-state-after" src="assets/light-green-car-side.png" alt="動作後車窗狀態" loading="eager" decoding="sync">
+            <img class="car-view car-side side-open" src="assets/light-green-car-side-doors-open.png" alt="淺綠色車輛開門側視圖" loading="eager" decoding="sync">
+            <i class="sunroof-indicator" aria-hidden="true"></i>
+            <i class="headlight left"></i><i class="headlight right"></i>
+            <i class="indicator front-left"></i><i class="indicator front-right"></i>
+            <i class="indicator rear-left"></i><i class="indicator rear-right"></i>
+            <svg class="window-glass-model" viewBox="0 0 1774 887" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <defs>
+                <linearGradient id="factory-glass-color" x1="0" y1="0" x2="0.72" y2="1">
+                  <stop offset="0" stop-color="#4b4e50"/>
+                  <stop offset="0.42" stop-color="#34383a"/>
+                  <stop offset="1" stop-color="#171c1f"/>
+                </linearGradient>
+                <clipPath id="front-window-opening" clipPathUnits="userSpaceOnUse">
+                  <path d="M658 368 L663 347 C691 313 754 274 900 263 C925 260 943 259 952 258 L940 368 Z"/>
+                </clipPath>
+                <clipPath id="rear-window-opening" clipPathUnits="userSpaceOnUse">
+                  <path d="M998 258 L1225 266 C1243 271 1255 300 1260 326 L1249 365 L1002 372 Z"/>
+                </clipPath>
+              </defs>
+              <g class="front-window-glass" clip-path="url(#front-window-opening)">
+                <path class="moving-window-glass" fill="url(#factory-glass-color)" d="M658 368 L663 347 C691 313 754 274 900 263 C925 260 943 259 952 258 L940 368 Z"/>
+              </g>
+              <g class="rear-window-glass" clip-path="url(#rear-window-opening)">
+                <path class="moving-window-glass" fill="url(#factory-glass-color)" d="M998 258 L1225 266 C1243 271 1255 300 1260 326 L1249 365 L1002 372 Z"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+        <div class="car-summary"><span id="car-light-summary">● 車燈關閉</span><span id="car-signal-summary" aria-live="polite"></span></div>
+      </section>
+
+      <div class="right-stack">
+        <section class="panel music-panel" id="music-panel" aria-live="polite">
+          <button class="music-now-playing" id="music-track-picker" type="button" aria-expanded="false" aria-controls="music-track-list">
+            <span class="music-note" aria-hidden="true">♫</span>
+            <span class="music-track-copy"><small id="music-track-index">尚未選擇歌曲</small><strong id="music-track-name">歌單載入中</strong></span>
+          </button>
+          <div class="music-track-list" id="music-track-list" role="listbox" aria-label="歌單資料夾歌曲" hidden></div>
+          <div class="music-progress-row">
+            <span id="music-current-time">0:00</span>
+            <input id="music-progress" type="range" min="0" max="1000" value="0" aria-label="歌曲播放進度">
+            <span id="music-duration">0:00</span>
+          </div>
+          <div class="music-controls">
+            <button id="music-previous" type="button" aria-label="上一首">|◀</button>
+            <button class="music-play" id="music-play" type="button" aria-label="播放">▶</button>
+            <button id="music-next" type="button" aria-label="下一首">▶|</button>
+          </div>
+          <small class="music-hint" id="music-hint">正在讀取歌單資料夾</small>
+          <audio id="music-audio" preload="metadata"></audio>
+        </section>
+
+        <section class="panel windows-panel">
+          <header><div><small>艙體</small><h2>車窗</h2></div><span class="pill">全車窗開關</span></header>
+          <div class="all-window-actions" aria-label="全部車窗控制">
+            <button type="button" data-all-windows="close">全部關閉</button>
+            <button type="button" data-all-windows="open">全部開啟</button>
+          </div>
+          <div class="window-list" id="window-list">
+            <div class="window-row" data-window="0"><div><b>左前車窗</b><small>目前已關</small></div><div class="toggle"><button class="selected" data-open="false">關</button><button data-open="true">開</button></div></div>
+            <div class="window-row" data-window="1"><div><b>右前車窗</b><small>目前已關</small></div><div class="toggle"><button class="selected" data-open="false">關</button><button data-open="true">開</button></div></div>
+            <div class="window-row" data-window="2"><div><b>左後車窗</b><small>目前已關</small></div><div class="toggle"><button class="selected" data-open="false">關</button><button data-open="true">開</button></div></div>
+            <div class="window-row" data-window="3"><div><b>右後車窗</b><small>目前已關</small></div><div class="toggle"><button class="selected" data-open="false">關</button><button data-open="true">開</button></div></div>
+            <div class="window-row" data-window="sunroof"><div><b>天窗</b><small>目前已關</small></div><div class="toggle"><button class="selected" data-open="false">關</button><button data-open="true">開</button></div></div>
+          </div>
+        </section>
+
+        <section class="panel headlight-panel">
+          <header><div><small>FRONT LIGHTING</small><h2>車頭燈</h2></div><span class="pill" id="light-status">車頭燈關閉</span></header>
+          <div class="lamp-actions headlight-actions" id="headlights" aria-label="車頭燈控制">
+            <button type="button" data-headlight="low" data-value="low"><b>◖</b><span>近燈</span></button>
+            <button type="button" data-headlight="flash" data-value="flash"><b>✦</b><span>閃爍燈</span></button>
+            <button type="button" data-headlight="high" data-value="high"><b>◗</b><span>遠燈</span></button>
+          </div>
+        </section>
+
+        <section class="panel taillight-panel">
+          <header><div><small>REAR LIGHTING</small><h2>車尾燈</h2></div><span class="pill" id="rear-light-status">車尾燈待命</span></header>
+          <div class="lamp-actions taillight-actions" id="rear-lights" aria-label="車尾燈控制">
+            <button type="button" data-tail="left" data-value="left"><b>←</b><span>左轉向燈</span></button>
+            <button type="button" data-tail="driving" data-value="driving"><b>●</b><span>行車燈</span></button>
+            <button type="button" data-tail="right" data-value="right"><b>→</b><span>右轉向燈</span></button>
+          </div>
+        </section>
+
+        <section class="info-panel" aria-label="行車資訊">
+          <div class="info-grid">
+            <div class="info-time"><small>現在時間</small><strong id="clock">--:--</strong></div>
+            <div class="info-metric"><small>電池溫度</small><div><strong id="battery-temp">--</strong><span>°C</span></div></div>
+            <div class="info-metric"><small>電池電量</small><div><strong id="battery-value">--%</strong></div><span class="info-battery"><i id="battery-bar"></i></span></div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="voice-panel" id="voice-panel">
+      <button class="mic-button" id="mic" aria-label="顯示語音喚醒提示"><span></span></button>
+      <div class="voice-copy"><small>語音輸入</small><h2 id="voice-title">語音助理待命</h2><p id="voice-message">請說出喚醒詞</p></div>
+      <div class="waveform" id="waveform" aria-hidden="true"></div>
+      <div class="voice-tip"><i></i><span>主程式負責麥克風與辨識</span></div>
+      <button class="brake-light-button" id="brake-light-button" type="button" data-value="brake" aria-label="煞車燈" aria-pressed="false">
+        <svg viewBox="0 0 48 42" aria-hidden="true"><path d="M24 3 45 39H3Z"></path><path d="M24 11 37 34H11Z"></path></svg>
+        <span>煞車燈</span>
+      </button>
+    </section>
+
+    <aside class="volume-drawer" id="volume-drawer" aria-live="polite" aria-hidden="true">
+      <div class="volume-drawer-icon" aria-hidden="true">◖))</div>
+      <div class="volume-drawer-copy">
+        <small>媒體音量</small>
+        <div><strong id="volume-value">--</strong><span>%</span></div>
+        <div class="volume-drawer-track"><i id="volume-drawer-bar"></i></div>
+      </div>
+    </aside>
+
+  </main>
+</body>
+</html>

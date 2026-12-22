@@ -1,0 +1,101 @@
+[0;93m2026-09-12 13:47:06.942982857 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[TTS] 載入 PrimeTTS v2 中文模型...
+[TTS] PrimeTTS 中文前端暖機完成：6.561 秒
+[TTS] 載入 Piper 英文模型...
+/project/sherpa-onnx/csrc/offline-tts-vits-model.cc:Init:162 ---vits model---
+n_speakers=1
+has_espeak=1
+voice=en-us
+sample_rate=22050
+language=English
+comment=piper
+model_type=vits
+----------input names----------
+0 input
+1 input_lengths
+2 scales
+----------output names----------
+0 output
+
+
+[TTS] PrimeTTS＋Piper 已就緒。
+TTS T001 打開全部車窗。 1.54
+TTS T002 請幫我開啟所有車窗。 2.14
+TTS T003 把所有窗戶打開。 1.74
+TTS T004 關閉全部車窗。 1.62
+TTS T005 請幫我關上所有車窗。 2.21
+TTS T006 把所有窗戶關掉。 1.78
+TTS T007 打開左邊車窗。 1.57
+TTS T008 請幫我開啟左側車窗。 2.14
+TTS T009 把左邊的窗戶打開。 1.9
+TTS T010 關閉左邊車窗。 1.63
+TTS T011 請幫我關上左側車窗。 2.27
+TTS T012 把左邊的窗戶關掉。 1.94
+TTS T013 打開右邊車窗。 1.58
+TTS T014 請幫我開啟右側車窗。 2.14
+TTS T015 把右邊的窗戶打開。 1.87
+TTS T016 關閉右邊車窗。 1.65
+TTS T017 請幫我關上右側車窗。 2.24
+TTS T018 把右邊的窗戶關掉。 2.0
+TTS T019 打開天窗。 1.1
+TTS T020 請幫我開啟天窗。 1.78
+TTS T021 把天窗打開一下。 1.68
+TTS T022 關閉天窗。 1.18
+TTS T023 請幫我關上天窗。 1.82
+TTS T024 把天窗關掉。 1.42
+TTS T025 開啟近燈。 1.04
+TTS T026 請幫我打開近光燈。 1.95
+TTS T027 把車燈打開。 1.2
+TTS T028 關閉近燈。 1.1
+TTS T029 請幫我關掉近光燈。 2.11
+TTS T030 把車燈關上。 1.31
+TTS T031 開啟遠燈。 1.07
+TTS T032 請幫我打開遠光燈。 2.03
+TTS T033 把遠燈打開一下。 1.62
+TTS T034 關閉遠燈。 1.06
+TTS T035 請幫我關掉遠光燈。 2.0
+TTS T036 把遠燈關上。 1.31
+TTS T037 調高音量。 1.15
+TTS T038 請把音量提高一點。 1.86
+TTS T039 把聲音調大一點。 1.52
+TTS T040 調低音量。 1.02
+TTS T041 請把音量降低一點。 1.86
+TTS T042 把聲音調小一點。 1.54
+TTS T043 開啟靜音。 1.07
+TTS T044 請把音量關掉。 1.55
+TTS T045 把聲音關閉。 1.25
+TTS T046 取消靜音。 1.15
+TTS T047 請幫我解除靜音。 1.79
+TTS T048 把靜音關掉。 1.25
+TTS T049 開啟冷氣。 1.06
+TTS T050 請幫我打開空調。 1.79
+TTS T051 把冷氣打開一下。 1.58
+TTS T052 關閉冷氣。 1.1
+TTS T053 請幫我關掉空調。 1.82
+TTS T054 把冷氣關上。 1.33
+TTS T055 調高風量。 1.18
+TTS T056 請把風量提高一點。 1.84
+TTS T057 把風量調大一點。 1.66
+TTS T058 調低風量。 1.1
+TTS T059 請把風量降低一點。 1.86
+TTS T060 把風量調小一點。 1.68
+TTS T061 不要打開車窗。 1.44
+TTS T062 不要關閉天窗。 1.5
+TTS T063 別開啟遠燈。 1.3
+TTS T064 不用調高音量。 1.42
+TTS T065 不要把左邊車窗打開。 2.18
+TTS T066 別把右邊車窗關掉。 2.11
+TTS T067 不必開啟冷氣。 1.39
+TTS T068 不要降低風量。 1.38
+TTS T069 不用關閉近燈。 1.47
+TTS T070 不要取消靜音。 1.5
+TTS T071 開啟視訊會議。 1.44
+TTS T072 關閉視訊會議。 1.42
+TTS T073 打開座椅按摩。 1.33
+TTS T074 關閉座椅加熱。 1.47
+TTS T075 請幫我打開雨刷。 1.84
+TTS T076 把後車廂打開。 1.55
+TTS T077 開啟自動停車。 1.55
+TTS T078 把方向盤加熱打開。 2.05
+TTS T079 請幫我播放音樂。 1.66
+TTS T080 打開定速巡航。 1.54

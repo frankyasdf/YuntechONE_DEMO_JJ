@@ -1,0 +1,12 @@
+{
+  "detector_version": 1,
+  "page_sha256": "838d398b71483764624476dbb6394fda8f5ff12580116928f0d124c76cba193e",
+  "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+  "headings": [
+    {
+      "start_line": 5,
+      "level": 2,
+      "title": "本文件為第一版系統整合草案。正式上線前，螺絲料號、扭力、返修資格及放行權限必須由工廠權責單位確認。"
+    }
+  ]
+}

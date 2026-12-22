@@ -1,0 +1,556 @@
+{
+  "intent_index": [
+    {
+      "value": 1,
+      "label": "幫我打開車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 3,
+          "skills": 2,
+          "rescued": 0,
+          "regressed": 2
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 4,
+          "skills": 1,
+          "rescued": 4,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 2,
+      "label": "幫我關閉車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 3,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 5,
+          "skills": 3,
+          "rescued": 5,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 3,
+      "label": "幫我打開左邊車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 4,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 5,
+          "skills": 2,
+          "rescued": 5,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 4,
+      "label": "幫我關閉左邊車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 3,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 1,
+          "after": 5,
+          "skills": 1,
+          "rescued": 4,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 5,
+      "label": "幫我打開右邊車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 0,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 5,
+          "skills": 0,
+          "rescued": 5,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 6,
+      "label": "幫我關閉右邊車窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 3,
+          "after": 3,
+          "skills": 0,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 5,
+          "skills": 1,
+          "rescued": 5,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 7,
+      "label": "幫我打開天窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 4,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 4,
+          "after": 5,
+          "skills": 3,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 8,
+      "label": "幫我關閉天窗。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 4,
+          "after": 4,
+          "skills": 3,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 4,
+          "rescued": 0,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 9,
+      "label": "幫我開啟近燈。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 0,
+          "after": 2,
+          "skills": 1,
+          "rescued": 2,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 1,
+          "skills": 1,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 10,
+      "label": "幫我關閉近燈。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 0,
+          "after": 4,
+          "skills": 2,
+          "rescued": 4,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 4,
+          "skills": 0,
+          "rescued": 4,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 11,
+      "label": "幫我開啟遠燈。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 4,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 0,
+          "skills": 0,
+          "rescued": 0,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 12,
+      "label": "幫我關閉遠燈。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 3,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 0,
+          "skills": 0,
+          "rescued": 0,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 13,
+      "label": "幫我調高音量。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 4,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 3,
+          "after": 4,
+          "skills": 3,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 14,
+      "label": "幫我調低音量。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 4,
+          "after": 5,
+          "skills": 5,
+          "rescued": 1,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 4,
+          "after": 5,
+          "skills": 5,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 15,
+      "label": "幫我開啟靜音。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 2,
+          "skills": 2,
+          "rescued": 0,
+          "regressed": 3
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 5,
+          "after": 1,
+          "skills": 2,
+          "rescued": 0,
+          "regressed": 4
+        }
+      }
+    },
+    {
+      "value": 16,
+      "label": "幫我取消靜音。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 5,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 5,
+          "rescued": 0,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 17,
+      "label": "幫我打開冷氣。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 3,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 4,
+          "after": 5,
+          "skills": 3,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 18,
+      "label": "幫我關閉冷氣。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 2,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 3,
+          "after": 4,
+          "skills": 2,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 19,
+      "label": "幫我調高風量。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 4,
+          "after": 5,
+          "skills": 5,
+          "rescued": 1,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 1,
+          "skills": 2,
+          "rescued": 1,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 20,
+      "label": "幫我調低風量。",
+      "groups": {
+        "clean": {
+          "n": 5,
+          "before": 5,
+          "after": 5,
+          "skills": 5,
+          "rescued": 0,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 5,
+          "before": 0,
+          "after": 0,
+          "skills": 1,
+          "rescued": 0,
+          "regressed": 0
+        }
+      }
+    }
+  ],
+  "variant": [
+    {
+      "value": 1,
+      "label": "幫我…",
+      "groups": {
+        "clean": {
+          "n": 20,
+          "before": 16,
+          "after": 18,
+          "skills": 18,
+          "rescued": 3,
+          "regressed": 1
+        },
+        "near_sound": {
+          "n": 20,
+          "before": 8,
+          "after": 12,
+          "skills": 13,
+          "rescued": 5,
+          "regressed": 1
+        }
+      }
+    },
+    {
+      "value": 2,
+      "label": "請幫我…",
+      "groups": {
+        "clean": {
+          "n": 20,
+          "before": 16,
+          "after": 16,
+          "skills": 10,
+          "rescued": 2,
+          "regressed": 2
+        },
+        "near_sound": {
+          "n": 20,
+          "before": 6,
+          "after": 13,
+          "skills": 4,
+          "rescued": 8,
+          "regressed": 1
+        }
+      }
+    },
+    {
+      "value": 3,
+      "label": "麻煩你…",
+      "groups": {
+        "clean": {
+          "n": 20,
+          "before": 17,
+          "after": 16,
+          "skills": 12,
+          "rescued": 1,
+          "regressed": 2
+        },
+        "near_sound": {
+          "n": 20,
+          "before": 7,
+          "after": 14,
+          "skills": 8,
+          "rescued": 8,
+          "regressed": 1
+        }
+      }
+    },
+    {
+      "value": 4,
+      "label": "現在幫我…",
+      "groups": {
+        "clean": {
+          "n": 20,
+          "before": 18,
+          "after": 19,
+          "skills": 7,
+          "rescued": 1,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 20,
+          "before": 7,
+          "after": 15,
+          "skills": 4,
+          "rescued": 8,
+          "regressed": 0
+        }
+      }
+    },
+    {
+      "value": 5,
+      "label": "請把目標＋動作",
+      "groups": {
+        "clean": {
+          "n": 20,
+          "before": 18,
+          "after": 19,
+          "skills": 13,
+          "rescued": 1,
+          "regressed": 0
+        },
+        "near_sound": {
+          "n": 20,
+          "before": 6,
+          "after": 15,
+          "skills": 10,
+          "rescued": 10,
+          "regressed": 1
+        }
+      }
+    }
+  ]
+}

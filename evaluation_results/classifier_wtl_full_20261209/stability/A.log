@@ -1,0 +1,69 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+[Qwen 前段快取] 建立完成：3266 tokens，耗時 4.62 秒
+A 0 T002 請幫我開啟所有抽風
+A 0 T006 把所有窗戶關掉
+A 0 T025 開起燈燭
+A 0 T028 關閉警燈
+A 0 T037 橋高音亮
+A 0 T055 橋高風亮
+A 0 P18_clean 麻煩你關閉左邊車窗
+A 0 P28_clean 麻煩你關閉遊邊車窗
+A 0 R08 奧夫克溫度越高怎麼辦？
+A 0 R25 一標顯示電流過高
+A 1 T002 請幫我開啟所有視窗
+A 1 T006 把所有窗戶關掉
+A 1 T025 開始開燈
+A 1 T028 關閉警燈
+A 1 T037 橋高音亮
+A 1 T055 橋高風亮
+A 1 P18_clean 麻煩你關閉左邊車窗
+A 1 P28_clean 麻煩你關閉由邊車窗
+A 1 R08 奧夫克溫度太高怎麼辦？
+A 1 R25 一標顯示電流過高
+A 2 T002 請幫我開啟所有抽風
+A 2 T006 把所有窗戶關掉
+A 2 T025 開啟近燈
+A 2 T028 關閉警燈
+A 2 T037 橋高音亮
+A 2 T055 橋高風亮
+A 2 P18_clean 麻煩你關閉左邊車窗
+A 2 P28_clean 麻煩你關閉車窗
+A 2 R08 奧夫克溫度較高怎麼辦？
+A 2 R25 一標顯示電流過
+A 3 T002 請幫我開啟所有抽風
+A 3 T006 把所有窗戶關掉
+A 3 T025 開起燈燭
+A 3 T028 關閉燈籠
+A 3 T037 喬高音量
+A 3 T055 標高流量
+A 3 P18_clean 麻煩你關閉左邊車窗
+A 3 P28_clean 麻煩你關閉遊邊車窗
+A 3 R08 奧夫克溫度較高怎麼辦？
+A 3 R25 一標顯示電流過高
+A 4 T002 請幫我開啟所有抽獎
+A 4 T006 把所有的窗戶關掉
+A 4 T025 開啟燈燭
+A 4 T028 關閉警燈
+A 4 T037 橋高音亮
+A 4 T055 橋高風亮
+A 4 P18_clean 麻煩你關閉左邊車窗
+A 4 P28_clean 麻煩你關閉由邊車窗
+A 4 R08 奧夫克溫度太高怎麼辦？
+A 4 R25 一標顯示電流過高
+A distinct transcripts per file: {'T002': 3, 'T006': 2, 'T025': 4, 'T028': 2, 'T037': 2, 'T055': 2, 'P18_clean': 1, 'P28_clean': 3, 'R08': 3, 'R25': 2}
+Exception ignored in: <function Llama.__del__ at 0xfffefb963be0>
+Traceback (most recent call last):
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2285, in __del__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/llama.py", line 2282, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 340, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 86, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 584, in close
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 576, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 561, in __exit__
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/contextlib.py", line 449, in _exit_wrapper
+  File "/home/nvidia/miniconda3/envs/LLM/lib/python3.10/site-packages/llama_cpp/_internals.py", line 75, in free_model
+TypeError: 'NoneType' object is not callable

@@ -1,0 +1,284 @@
+[
+  {
+    "old": "backup_before_rag_normalization_20260916_184041",
+    "new": "archive/backups/backup_before_rag_normalization_20260916_184041",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260916_184041/demov4.2_orin.py": "a62a5f8c759cda04febd234a008c46b4c002c8531e0f86e40a152d538d4fe111",
+      "backup_before_rag_normalization_20260916_184041/llm_intent_classifier.py": "6fb02da6b54d2a0853e330dcdd93d852222ef277c3aa14f5afdbf9dc1080ef78",
+      "backup_before_rag_normalization_20260916_184041/vehicle_fault_rag_api.py": "5111496847199bb36680fb8434b26356ded854357c093ab9d24c2e4d6796cc7c"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260916_190107_ocr_app",
+    "new": "archive/backups/backup_before_rag_normalization_20260916_190107_ocr_app",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260916_190107_ocr_app/app.py": "b93bc7e347a94e17b0d6a7efe930d258681059a460050bd20a0044363811d40b"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260916_192630_benchmark_json",
+    "new": "archive/backups/backup_before_rag_normalization_20260916_192630_benchmark_json",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260916_192630_benchmark_json/rag_benchmark_questions_50.json": "683fd7b6afc38692487aa5f4e639cbafbe23700b5c60ac00cbb95f0a9fff28db"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260917_175031_asr_test",
+    "new": "archive/backups/backup_before_rag_normalization_20260917_175031_asr_test",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260917_175031_asr_test/test_control_asr_error_normalization_300.py": "81bfc96736ab44c6b119023b3d27a6a239215ab8382cc2270de9aea2fc1cf125"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260918_144855_app_citation_validation",
+    "new": "archive/backups/backup_before_rag_normalization_20260918_144855_app_citation_validation",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260918_144855_app_citation_validation/app.py": "0b7243a363da628c6376eb99a8588b8c9a360f9b5912daaa962f97cac112d75d"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260918_204712_thesis_docx",
+    "new": "archive/backups/backup_before_rag_normalization_20260918_204712_thesis_docx",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260918_204712_thesis_docx/基於生成式模型的嵌入式車載多功能智慧助理_專題報告書_v2.docx": "934de0df4e8988ee0f3f4f23f7ecf2d3a29c1597228785529208493a39b14cc2"
+    }
+  },
+  {
+    "old": "backup_before_rag_normalization_20260918_204806_asr_test_150",
+    "new": "archive/backups/backup_before_rag_normalization_20260918_204806_asr_test_150",
+    "sha256_before": {
+      "backup_before_rag_normalization_20260918_204806_asr_test_150/test_control_asr_error_normalization_300.py": "7291af9f1a3af7b325479498ea2167a6ddcbead3fb5b4a6b18e36b593f8e2970"
+    }
+  },
+  {
+    "old": "backup_normalization_20261106",
+    "new": "archive/backups/backup_normalization_20261106",
+    "sha256_before": {
+      "backup_normalization_20261106/llm_intent_classifier.py": "2be6f82a362bb8404c8ee87bf729762d0a718cd307059087a2fae06d20a69ffc"
+    }
+  },
+  {
+    "old": "deliverables.zip",
+    "new": "archive/packages/deliverables.zip",
+    "sha256_before": {
+      "deliverables.zip": "bb8ddf72573e04719f61a9e0450a87febd1be950cd41c761b72de59134391fb0"
+    }
+  },
+  {
+    "old": "demov4.2_orin.py.bak_20260924_before_raw_audio_input",
+    "new": "archive/backups/demov4.2_orin.py.bak_20260924_before_raw_audio_input",
+    "sha256_before": {
+      "demov4.2_orin.py.bak_20260924_before_raw_audio_input": "db784295b6af5a73c29fe818d49370cb15a852309e53af92a224f1637a7c99e2"
+    }
+  },
+  {
+    "old": "demov4.2_orin.py.bak_20260924_speech_qwen_e5",
+    "new": "archive/backups/demov4.2_orin.py.bak_20260924_speech_qwen_e5",
+    "sha256_before": {
+      "demov4.2_orin.py.bak_20260924_speech_qwen_e5": "a62a5f8c759cda04febd234a008c46b4c002c8531e0f86e40a152d538d4fe111"
+    }
+  },
+  {
+    "old": "demov4.2_orin.py.bak_20260924_wtl_defaults",
+    "new": "archive/backups/demov4.2_orin.py.bak_20260924_wtl_defaults",
+    "sha256_before": {
+      "demov4.2_orin.py.bak_20260924_wtl_defaults": "6c4c676e4414bd8fdac408a74fcb8cfaba4a48dd3cc913c16bf4d60f21a97927"
+    }
+  },
+  {
+    "old": "llm_intent_classifier.py.bak_20260924_fault_catalog_prompt",
+    "new": "archive/backups/llm_intent_classifier.py.bak_20260924_fault_catalog_prompt",
+    "sha256_before": {
+      "llm_intent_classifier.py.bak_20260924_fault_catalog_prompt": "6fb02da6b54d2a0853e330dcdd93d852222ef277c3aa14f5afdbf9dc1080ef78"
+    }
+  },
+  {
+    "old": "llm_intent_classifier.py.bak_20260924_wtl_defaults",
+    "new": "archive/backups/llm_intent_classifier.py.bak_20260924_wtl_defaults",
+    "sha256_before": {
+      "llm_intent_classifier.py.bak_20260924_wtl_defaults": "68d81ad492137eea22dee298df032cbed12c822d813d32f88c02a34850bc069b"
+    }
+  },
+  {
+    "old": "speech_qwen_decoder.py.bak_20260924_wtl_defaults",
+    "new": "archive/backups/speech_qwen_decoder.py.bak_20260924_wtl_defaults",
+    "sha256_before": {
+      "speech_qwen_decoder.py.bak_20260924_wtl_defaults": "892e13463d8f130a8afbc33ddb626c81640d2949ee551e14d3bf8a6132c53c97"
+    }
+  },
+  {
+    "old": "test_Q_Embedding_Rev.py",
+    "new": "experiments/test_Q_Embedding_Rev.py",
+    "sha256_before": {
+      "test_Q_Embedding_Rev.py": "b7218393f44137cac5b0c339ec32132e89bc15dc7d685f5ca49321acfe708fe7"
+    }
+  },
+  {
+    "old": "test_Q_Embedding_answer_only.py",
+    "new": "experiments/test_Q_Embedding_answer_only.py",
+    "sha256_before": {
+      "test_Q_Embedding_answer_only.py": "3a95cf4aba889fc939a49e81db9d410c467fee8064b48076c89fb7ca832e8527"
+    }
+  },
+  {
+    "old": "test_Q_Rev.py",
+    "new": "experiments/test_Q_Rev.py",
+    "sha256_before": {
+      "test_Q_Rev.py": "8a9e36d34d31bc3639ee9f7e3f1f92e9c5f2283fb3a74dbe27b5fde35fd70174"
+    }
+  },
+  {
+    "old": "test_Q_Rev2.py",
+    "new": "experiments/test_Q_Rev2.py",
+    "sha256_before": {
+      "test_Q_Rev2.py": "c5dd1dcbec0ab3622a375bac5991a80db53f921d01e8f5d975a4380f2d01c7e7"
+    }
+  },
+  {
+    "old": "test_Q_Rev3_reuse_kv.py",
+    "new": "experiments/test_Q_Rev3_reuse_kv.py",
+    "sha256_before": {
+      "test_Q_Rev3_reuse_kv.py": "5dea7de122b208e031b37cc88aa2f195061d85b88fcb1ce5108890350ecfa6cf"
+    }
+  },
+  {
+    "old": "test_Q_Rev3_reuse_kv_with_transcript.py",
+    "new": "experiments/test_Q_Rev3_reuse_kv_with_transcript.py",
+    "sha256_before": {
+      "test_Q_Rev3_reuse_kv_with_transcript.py": "88e7abf9c5577b488fc14c8b4d00ddeb85d008f6fb6b08897e599289c64b42de"
+    }
+  },
+  {
+    "old": "test_WTL.py",
+    "new": "experiments/test_WTL.py",
+    "sha256_before": {
+      "test_WTL.py": "6afe04dfcae84943291a7e68f66ed84700c4a1942f201b6986b78cddbd776785"
+    }
+  },
+  {
+    "old": "test_WTL_direct_answer.py",
+    "new": "experiments/test_WTL_direct_answer.py",
+    "sha256_before": {
+      "test_WTL_direct_answer.py": "ed5b26a9a7e2612ff478154270ae0d91950a4d02d2e24be703ccdc13732a3303"
+    }
+  },
+  {
+    "old": "test_WTL_direct_answer_v2.py",
+    "new": "experiments/test_WTL_direct_answer_v2.py",
+    "sha256_before": {
+      "test_WTL_direct_answer_v2.py": "83666f1127c320997fabfe1ea452c920bd19d99f61d0afb52c3aa8b1b97dd77d"
+    }
+  },
+  {
+    "old": "test_classifier_command_consistency.py",
+    "new": "tests/test_classifier_command_consistency.py",
+    "sha256_before": {
+      "test_classifier_command_consistency.py": "996787de24fbc8a0483dde2824f437c01ca6eb1f0976168d611e0495f22c91fe"
+    }
+  },
+  {
+    "old": "test_compound_control_requests.py",
+    "new": "tests/test_compound_control_requests.py",
+    "sha256_before": {
+      "test_compound_control_requests.py": "1f21d0ec047f92382ee46adca1309c9b409706fa02ac836ab05cbfd8ff872454"
+    }
+  },
+  {
+    "old": "test_conversation_normalization.py",
+    "new": "tests/test_conversation_normalization.py",
+    "sha256_before": {
+      "test_conversation_normalization.py": "03e42fd714e160a4c0ea9d89931478861ba1a6d3c4a046eb56d13bb34a9e3f18"
+    }
+  },
+  {
+    "old": "test_headlight_command_consistency.py",
+    "new": "tests/test_headlight_command_consistency.py",
+    "sha256_before": {
+      "test_headlight_command_consistency.py": "63fef915f106c73358ac0561af88268be04a492b4130a09e4d19c85794174283"
+    }
+  },
+  {
+    "old": "test_polite_control_requests.py",
+    "new": "tests/test_polite_control_requests.py",
+    "sha256_before": {
+      "test_polite_control_requests.py": "61116a72a0a968ccb2138121aede743ea2d17d0ad2602255a11826f0f5eeb1b0"
+    }
+  },
+  {
+    "old": "test_repair_answer.py",
+    "new": "tests/test_repair_answer.py",
+    "sha256_before": {
+      "test_repair_answer.py": "9241a07dd76e96577c91bb3465741a27334fd7dcce5776c741b2a6f90e699ab5"
+    }
+  },
+  {
+    "old": "test_repair_generation.py",
+    "new": "tests/test_repair_generation.py",
+    "sha256_before": {
+      "test_repair_generation.py": "951195ab5310316dac7f5b0a6e71e60ae166ada78b25088b074f68c41f2717fb"
+    }
+  },
+  {
+    "old": "test_repair_optimization.py",
+    "new": "tests/test_repair_optimization.py",
+    "sha256_before": {
+      "test_repair_optimization.py": "12afc6c2a288774710bcaeb8a9280f507628b4ff6bdc756d02d69cbc33d13ff9"
+    }
+  },
+  {
+    "old": "test_repair_speech.py",
+    "new": "tests/test_repair_speech.py",
+    "sha256_before": {
+      "test_repair_speech.py": "d857c0df08469897fe3fa7200eb2a650e2a51bea305b4188b83bbe6797ab5a35"
+    }
+  },
+  {
+    "old": "test_speech_frontend.py",
+    "new": "tests/test_speech_frontend.py",
+    "sha256_before": {
+      "test_speech_frontend.py": "ad2873f00961b8ab7388052dbc54b8050995f35963a47d23539a894129a281ea"
+    }
+  },
+  {
+    "old": "test_vehicle_fault_indexed_pdf.py",
+    "new": "tests/test_vehicle_fault_indexed_pdf.py",
+    "sha256_before": {
+      "test_vehicle_fault_indexed_pdf.py": "6da75ecd3649adb96030f0348b113f784cefe3bd9cbd8ae65cd2afa1172ba0f5"
+    }
+  },
+  {
+    "old": "test_vehicle_fault_retrieval.py",
+    "new": "tests/test_vehicle_fault_retrieval.py",
+    "sha256_before": {
+      "test_vehicle_fault_retrieval.py": "c4daf3353a620e7231af7d80cf99e9c0c33901053ee710a2f121323cd7bd0915"
+    }
+  },
+  {
+    "old": "test_whisper_bilingual.py",
+    "new": "tests/test_whisper_bilingual.py",
+    "sha256_before": {
+      "test_whisper_bilingual.py": "eb86e3975c44d8fc3855a4dd7dc66a7290616fcebb390597bfa5f4781615ae30"
+    }
+  },
+  {
+    "old": "vehicle_fault_rag_api.py.bak_20260924_before_e5_route",
+    "new": "archive/backups/vehicle_fault_rag_api.py.bak_20260924_before_e5_route",
+    "sha256_before": {
+      "vehicle_fault_rag_api.py.bak_20260924_before_e5_route": "4c7d10a41efd212c8fe6ed5fe6738fd50540a9a5c5237d1695583168be1dd687"
+    }
+  },
+  {
+    "old": "vehicle_fault_rag_api.py.bak_20260924_before_pdf_section_retrieval",
+    "new": "archive/backups/vehicle_fault_rag_api.py.bak_20260924_before_pdf_section_retrieval",
+    "sha256_before": {
+      "vehicle_fault_rag_api.py.bak_20260924_before_pdf_section_retrieval": "ca43f24ea7255a69d87f0289366f11a127b42906f339712787fea77b3a892f6b"
+    }
+  },
+  {
+    "old": "歌單.zip",
+    "new": "archive/packages/歌單.zip",
+    "sha256_before": {
+      "歌單.zip": "6a375e683c280454b29370510d8bb8f7882c936cfc9f0c861394216840f9cdfb"
+    }
+  }
+]

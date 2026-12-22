@@ -1,0 +1,11 @@
+{
+  "faithfulness": 0.12,
+  "faithfulness_completed_by_ragas_before_interrupt": true,
+  "context_precision_verdicts": [
+    1,
+    1,
+    0
+  ],
+  "context_precision_recomputed_using_ragas_formula": 0.99999999995,
+  "answer_relevancy": "pending_resume"
+}

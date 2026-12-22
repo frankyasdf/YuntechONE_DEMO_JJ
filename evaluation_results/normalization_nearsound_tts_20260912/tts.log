@@ -1,0 +1,61 @@
+[0;93m2026-09-12 14:04:12.074875845 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"[m
+[TTS] 載入 PrimeTTS v2 中文模型...
+[TTS] PrimeTTS 中文前端暖機完成：6.710 秒
+[TTS] 載入 Piper 英文模型...
+/project/sherpa-onnx/csrc/offline-tts-vits-model.cc:Init:162 ---vits model---
+n_speakers=1
+has_espeak=1
+voice=en-us
+sample_rate=22050
+language=English
+comment=piper
+model_type=vits
+----------input names----------
+0 input
+1 input_lengths
+2 scales
+----------output names----------
+0 output
+
+
+[TTS] PrimeTTS＋Piper 已就緒。
+TTS P01_clean 幫我打開車窗。 1.49
+TTS P01_near_sound 幫我打開車匡。 1.49
+TTS P02_near_sound 幫我關閉車匡。 1.47
+TTS P02_clean 幫我關閉車窗。 1.5
+TTS P03_clean 幫我打開左邊車窗。 1.92
+TTS P03_near_sound 幫我打開左邊車匡。 1.94
+TTS P04_near_sound 幫我關閉左邊車匡。 1.9
+TTS P04_clean 幫我關閉左邊車窗。 1.94
+TTS P05_clean 幫我打開右邊車窗。 1.94
+TTS P05_near_sound 幫我打開右邊車匡。 1.94
+TTS P06_near_sound 幫我關閉右邊車匡。 1.84
+TTS P06_clean 幫我關閉右邊車窗。 1.82
+TTS P07_clean 幫我打開天窗。 1.44
+TTS P07_near_sound 幫我打開天創。 1.46
+TTS P08_near_sound 幫我關閉天創。 1.42
+TTS P08_clean 幫我關閉天窗。 1.46
+TTS P09_clean 幫我開啟近燈。 1.31
+TTS P09_near_sound 幫我開啟鏡登。 1.33
+TTS P10_near_sound 幫我關閉鏡登。 1.42
+TTS P10_clean 幫我關閉近燈。 1.41
+TTS P11_clean 幫我開啟遠燈。 1.44
+TTS P11_near_sound 幫我開啟圓燈。 1.36
+TTS P12_near_sound 幫我關閉圓燈。 1.39
+TTS P12_clean 幫我關閉遠燈。 1.38
+TTS P13_clean 幫我調高音量。 1.36
+TTS P13_near_sound 幫我調高銀兩。 1.42
+TTS P14_near_sound 幫我調低銀兩。 1.28
+TTS P14_clean 幫我調低音量。 1.28
+TTS P15_clean 幫我開啟靜音。 1.38
+TTS P15_near_sound 幫我開啟近音。 1.38
+TTS P16_near_sound 幫我取消近音。 1.46
+TTS P16_clean 幫我取消靜音。 1.47
+TTS P17_clean 幫我打開冷氣。 1.42
+TTS P17_near_sound 幫我打開冷記。 1.46
+TTS P18_near_sound 幫我關閉冷記。 1.42
+TTS P18_clean 幫我關閉冷氣。 1.44
+TTS P19_clean 幫我調高風量。 1.41
+TTS P19_near_sound 幫我調高分量。 1.41
+TTS P20_near_sound 幫我調低分量。 1.41
+TTS P20_clean 幫我調低風量。 1.36

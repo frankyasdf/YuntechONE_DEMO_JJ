@@ -1,0 +1,25 @@
+{
+  "ragas_version": "0.4.3",
+  "judge": "/home/nvidia/Unlimited-OCR/models/Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+  "judge_sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+  "judge_temperature": 0,
+  "judge_n_ctx": 16384,
+  "judge_json_mode": "prompt_json",
+  "judge_max_tokens_by_schema": {
+    "StatementGeneratorOutput": 768,
+    "NLIStatementOutput": 2048,
+    "other": 512
+  },
+  "judge_gpu_layers": -1,
+  "embedding": "intfloat/multilingual-e5-base, query prefix for both compared questions",
+  "metrics": [
+    "faithfulness",
+    "context_precision_without_reference",
+    "answer_relevancy"
+  ],
+  "answer_relevancy_strictness": 3,
+  "dataset_sha256": "31384e52f4b95630c5052218edb7ebc5a7fea5633fe1f5e86429e468f29de4bb",
+  "references": null,
+  "context_recall": "not measured: no reference answers",
+  "notes": "Official Ragas collections prompts/formulas; local grammar-constrained model adapter. Same Qwen family as generator; no independent human validation."
+}

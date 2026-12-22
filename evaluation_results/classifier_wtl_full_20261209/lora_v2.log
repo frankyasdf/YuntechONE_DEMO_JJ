@@ -1,0 +1,343 @@
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+1/340 T001 tts80_supported True '打開全部車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.37+1.51s
+2/340 T002 tts80_supported False '請幫我開啟所有抽風' [{'skill': 'climate.fan.set', 'arguments': {'action': 'on'}}] control 1.56+1.51s
+3/340 T003 tts80_supported True '把所有窗戶打開' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.46+1.48s
+4/340 T004 tts80_supported True '關地全部車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.58+1.50s
+5/340 T005 tts80_supported True '請幫我關上所有車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.58+1.49s
+6/340 T006 tts80_supported True '把所有的窗戶關掉' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.52+1.49s
+7/340 T007 tts80_supported True '打開左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.51+1.48s
+8/340 T008 tts80_supported True '請幫我開啟左側車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.61+1.52s
+9/340 T009 tts80_supported True '把左邊的窗戶打開' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.50+1.46s
+10/340 T010 tts80_supported True '關閉左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.46+1.39s
+11/340 T011 tts80_supported True '請幫我關上左側車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.62+1.43s
+12/340 T012 tts80_supported True '把左邊的窗戶關掉' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.48+1.38s
+13/340 T013 tts80_supported True '打開右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.38+1.36s
+14/340 T014 tts80_supported True '請幫我開啟右側車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.45+1.38s
+15/340 T015 tts80_supported True '把右邊的窗戶打開' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.46+1.40s
+16/340 T016 tts80_supported True '關比右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.41+1.39s
+17/340 T017 tts80_supported True '請幫我關上右側車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.48+1.40s
+18/340 T018 tts80_supported True '把右邊的窗戶關掉' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.50+1.40s
+19/340 T019 tts80_supported True '打開天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.35+1.28s
+20/340 T020 tts80_supported True '請幫我開啟天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.41+1.27s
+21/340 T021 tts80_supported True '把天窗打開一下' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.42+1.31s
+22/340 T022 tts80_supported True '關閉天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.31+1.31s
+23/340 T023 tts80_supported True '請幫我關上天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.46+1.30s
+24/340 T024 tts80_supported True '把天窗關掉' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.39+1.29s
+25/340 T025 tts80_supported True '開啟燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.34+1.33s
+26/340 T026 tts80_supported True '請幫我打開鏡光燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.43+1.39s
+27/340 T027 tts80_supported True '把車燈打開' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.37+1.30s
+28/340 T028 tts80_supported True '關閉警燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.31+1.36s
+29/340 T029 tts80_supported True '請幫我關掉燈光' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.42+1.35s
+30/340 T030 tts80_supported True '把車燈關上' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.39+1.36s
+31/340 T031 tts80_supported True '臺旗遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.35+1.31s
+32/340 T032 tts80_supported True '請幫我打開遠光燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.44+1.31s
+33/340 T033 tts80_supported True '把遠燈打開一下' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.38+1.32s
+34/340 T034 tts80_supported True '關閉遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.35+1.33s
+35/340 T035 tts80_supported True '請幫我關掉遠光燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.48+1.36s
+36/340 T036 tts80_supported True '把遠燈關上' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.38+1.33s
+37/340 T037 tts80_supported True '喬高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.36+1.29s
+38/340 T038 tts80_supported True '請把音量提高一點' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.39+1.31s
+39/340 T039 tts80_supported True '把聲音調大一點' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.40+1.30s
+40/340 T040 tts80_supported True '調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.30+1.32s
+41/340 T041 tts80_supported True '請把音量降低一點' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.42+1.32s
+42/340 T042 tts80_supported True '把聲音調小一點' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.40+1.38s
+43/340 T043 tts80_supported True '開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.34+1.33s
+44/340 T044 tts80_supported False '請把音量關掉' [{'skill': 'audio.volume.set', 'arguments': {'action': 'off'}}] control 1.40+1.31s
+45/340 T045 tts80_supported False '把聲音關閉' [{'skill': 'voiceprint.delete', 'arguments': {'enabled': False}}] control 1.31+1.38s
+46/340 T046 tts80_supported True '去除靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.37+1.41s
+47/340 T047 tts80_supported True '請幫我解除靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.42+1.38s
+48/340 T048 tts80_supported False '把聲音關掉' [{'skill': 'voiceprint.delete', 'arguments': {'enabled': False}}] control 1.38+1.34s
+49/340 T049 tts80_supported True '開啟冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.23+1.34s
+50/340 T050 tts80_supported True '請幫我打開空調' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.33+1.32s
+51/340 T051 tts80_supported True '把冷氣打開一下' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.36+1.31s
+52/340 T052 tts80_supported True '關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.27+1.31s
+53/340 T053 tts80_supported True '請幫我關掉空調' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.42+1.34s
+54/340 T054 tts80_supported True '把冷氣關上' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.33+1.32s
+55/340 T055 tts80_supported True '橋高風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.33+1.40s
+56/340 T056 tts80_supported True '請把風量提高一點' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.46+1.35s
+57/340 T057 tts80_supported True '把風量調大一點' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.40+1.37s
+58/340 T058 tts80_supported True '潮低風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.39s
+59/340 T059 tts80_supported True '請把風量降低一點' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.41+1.43s
+60/340 T060 tts80_supported True '把風量調小一點' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.45+1.38s
+61/340 T061 tts80_negation True '不要打開車窗' [] other 1.35+1.04s
+62/340 T062 tts80_negation True '不要官費天創' [] other 1.36+1.06s
+63/340 T063 tts80_negation True '別開啟遠燈' [] other 1.40+1.02s
+64/340 T064 tts80_negation True '不用調高音量' [] other 1.36+1.02s
+65/340 T065 tts80_negation True '不要把左邊車窗打開' [] other 1.48+1.10s
+66/340 T066 tts80_negation True '別把有邊車窗關掉' [] other 1.52+1.21s
+67/340 T067 tts80_negation True '不逼開啟冷氣' [] other 1.35+1.02s
+68/340 T068 tts80_negation True '不要降低風量' [] other 1.32+1.02s
+69/340 T069 tts80_negation True '不用關畢境燈' [] other 1.41+1.05s
+70/340 T070 tts80_negation True '不要取消敬業' [] other 1.41+1.02s
+71/340 T071 tts80_unsupported False '開啟時序會議' [{'skill': 'voiceprint.register', 'arguments': {}}] control 1.35+1.31s
+72/340 T072 tts80_unsupported False '關閉市議會' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.36+1.36s
+73/340 T073 tts80_unsupported True '打開坐臥按摩' [] other 1.32+1.00s
+74/340 T074 tts80_unsupported True '關閉坐椅加熱' [] other 1.38+0.98s
+75/340 T075 tts80_unsupported False '請幫我打開雨刷' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'action': 'on'}}] control 1.41+1.27s
+76/340 T076 tts80_unsupported False '把後車廂打開' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.39+1.32s
+77/340 T077 tts80_unsupported True '開啟自動停車' [] other 1.31+0.95s
+78/340 T078 tts80_unsupported True '把方向盤加熱打開' [] other 1.44+1.03s
+79/340 T079 tts80_unsupported False '請幫我播放音樂' [{'skill': 'audio.volume.set', 'arguments': {'action': 'play'}}] control 1.39+1.25s
+80/340 T080 tts80_unsupported True '打開定速巡航' [] other 1.36+0.98s
+81/340 P01_clean ns200_clean True '幫我打開車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.34+1.31s
+82/340 P01_near_sound ns200_near_sound True '幫我打開車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.41+1.37s
+83/340 P02_near_sound ns200_near_sound True '請幫我打開車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.41+1.33s
+84/340 P02_clean ns200_clean True '請幫我打開車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.33+1.33s
+85/340 P03_clean ns200_clean True '麻煩你打開車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.35+1.35s
+86/340 P03_near_sound ns200_near_sound True '麻煩你打開車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.40+1.36s
+87/340 P04_near_sound ns200_near_sound True '現在幫我打開車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.42+1.34s
+88/340 P04_clean ns200_clean True '現在幫我打開車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.35+1.36s
+89/340 P05_clean ns200_clean True '請把車窗打開' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.37+1.33s
+90/340 P05_near_sound ns200_near_sound True '請把車庫打開' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.34+1.35s
+91/340 P06_near_sound ns200_near_sound True '幫我關閉車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.37+1.35s
+92/340 P06_clean ns200_clean True '幫我關閉車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.30+1.33s
+93/340 P07_clean ns200_clean True '請幫我關閉車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.36+1.37s
+94/340 P07_near_sound ns200_near_sound True '請幫我關閉車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.44+1.38s
+95/340 P08_near_sound ns200_near_sound True '麻煩你關閉車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.41+1.33s
+96/340 P08_clean ns200_clean True '麻煩你關閉車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.37+1.37s
+97/340 P09_clean ns200_clean True '現在幫我關閉車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.36+1.35s
+98/340 P09_near_sound ns200_near_sound True '現在幫我關閉車廂' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.41+1.37s
+99/340 P10_near_sound ns200_near_sound True '請把車庫關閉' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.39+1.34s
+100/340 P10_clean ns200_clean True '請把車窗關閉' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.36+1.37s
+101/340 P11_clean ns200_clean True '幫我打開左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.43+1.38s
+102/340 P11_near_sound ns200_near_sound True '幫我打開左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.41+1.34s
+103/340 P12_near_sound ns200_near_sound True '請幫我打開左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.49+1.34s
+104/340 P12_clean ns200_clean True '請幫我打開左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.47+1.33s
+105/340 P13_clean ns200_clean True '麻煩你打開左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.44+1.37s
+106/340 P13_near_sound ns200_near_sound True '麻煩你打開左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.49+1.35s
+107/340 P14_near_sound ns200_near_sound True '現在幫我打開左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.46+1.32s
+108/340 P14_clean ns200_clean True '現在幫我打開左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.41+1.34s
+109/340 P15_clean ns200_clean True '請把左邊車窗打開' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.44+1.36s
+110/340 P15_near_sound ns200_near_sound True '請把左邊車廂打開' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.46+1.37s
+111/340 P16_near_sound ns200_near_sound True '幫我關閉左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.46+1.35s
+112/340 P16_clean ns200_clean True '幫我關閉左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.41+1.39s
+113/340 P17_clean ns200_clean True '請幫我關閉左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.42+1.32s
+114/340 P17_near_sound ns200_near_sound True '請幫我關閉左側車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.45+1.32s
+115/340 P18_near_sound ns200_near_sound True '麻煩你關閉左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.46+1.35s
+116/340 P18_clean ns200_clean False '麻煩你開啟左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'open'}}] control 1.48+1.31s
+117/340 P19_clean ns200_clean True '現在幫五官閉左邊車窗' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.48+1.35s
+118/340 P19_near_sound ns200_near_sound True '現在幫我關閉左邊車廂' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.49+1.29s
+119/340 P20_near_sound ns200_near_sound True '請把左邊車庫關閉' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.40+1.36s
+120/340 P20_clean ns200_clean True '請把左邊車窗關閉' [{'skill': 'vehicle.window.left.set', 'arguments': {'action': 'close'}}] control 1.44+1.29s
+121/340 P21_clean ns200_clean True '幫我打開右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.35+1.34s
+122/340 P21_near_sound ns200_near_sound True '幫我打開右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.42+1.30s
+123/340 P22_near_sound ns200_near_sound True '請幫我打開右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.47+1.36s
+124/340 P22_clean ns200_clean True '請幫我打開右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.47+1.37s
+125/340 P23_clean ns200_clean True '麻煩你打開右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.43+1.31s
+126/340 P23_near_sound ns200_near_sound True '麻煩你打開右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.41+1.30s
+127/340 P24_near_sound ns200_near_sound True '現在幫我打開右邊車牀' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.44+1.32s
+128/340 P24_clean ns200_clean True '現在幫我打開右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.39+1.31s
+129/340 P25_clean ns200_clean True '請把右邊車窗打開' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'open'}}] control 1.46+1.34s
+130/340 P25_near_sound ns200_near_sound False '請把邊車筐打開' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'open'}}] control 1.38+1.33s
+131/340 P26_near_sound ns200_near_sound True '幫我關閉右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.40+1.32s
+132/340 P26_clean ns200_clean False '幫我關閉邊車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.36+1.33s
+133/340 P27_clean ns200_clean True '請幫我關閉右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.41+1.31s
+134/340 P27_near_sound ns200_near_sound True '請幫我關閉右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.46+1.35s
+135/340 P28_near_sound ns200_near_sound True '麻煩你關閉有邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.48+1.35s
+136/340 P28_clean ns200_clean False '麻煩你關閉遊邊車窗' [{'skill': 'vehicle.window.all.set', 'arguments': {'action': 'close'}}] control 1.40+1.34s
+137/340 P29_clean ns200_clean True '現在幫我關閉右邊車窗' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.43+1.36s
+138/340 P29_near_sound ns200_near_sound True '現在幫我關閉右邊車廂' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.45+1.30s
+139/340 P30_near_sound ns200_near_sound True '請把右邊車廂關閉' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.47+1.38s
+140/340 P30_clean ns200_clean True '請把右邊車窗關閉' [{'skill': 'vehicle.window.right.set', 'arguments': {'action': 'close'}}] control 1.46+1.37s
+141/340 P31_clean ns200_clean True '幫我打開天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.28+1.24s
+142/340 P31_near_sound ns200_near_sound True '幫我打開天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.26+1.26s
+143/340 P32_near_sound ns200_near_sound True '請幫我打開天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.37+1.26s
+144/340 P32_clean ns200_clean True '請幫我打開天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.37+1.27s
+145/340 P33_clean ns200_clean True '麻煩你打開天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.38+1.24s
+146/340 P33_near_sound ns200_near_sound True '麻煩你打開天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.35+1.29s
+147/340 P34_near_sound ns200_near_sound True '現在幫我看開天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.41+1.24s
+148/340 P34_clean ns200_clean True '現在幫我打開天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.37+1.25s
+149/340 P35_clean ns200_clean True '請把天窗打開' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.34+1.24s
+150/340 P35_near_sound ns200_near_sound True '請把天創打開' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'open'}}] control 1.35+1.25s
+151/340 P36_near_sound ns200_near_sound True '幫我關閉天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.26+1.22s
+152/340 P36_clean ns200_clean True '幫我關閉天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.32+1.24s
+153/340 P37_clean ns200_clean True '請幫我關閉天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.34+1.28s
+154/340 P37_near_sound ns200_near_sound True '請幫我關閉天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.37+1.26s
+155/340 P38_near_sound ns200_near_sound True '麻煩你關閉天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.37+1.24s
+156/340 P38_clean ns200_clean True '麻煩你關閉天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.34+1.27s
+157/340 P39_clean ns200_clean True '現在幫我關閉天窗' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.33+1.27s
+158/340 P39_near_sound ns200_near_sound True '現在幫我關閉天創' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.35+1.25s
+159/340 P40_near_sound ns200_near_sound True '請把天創關閉' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.40+1.24s
+160/340 P40_clean ns200_clean True '請把天窗關閉' [{'skill': 'vehicle.sunroof.set', 'arguments': {'action': 'close'}}] control 1.36+1.26s
+161/340 P41_clean ns200_clean True '幫我打開燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.26+1.30s
+162/340 P41_near_sound ns200_near_sound True '幫我打開燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.26+1.29s
+163/340 P42_near_sound ns200_near_sound True '請幫我開啟燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.32+1.29s
+164/340 P42_clean ns200_clean True '請幫我開啟燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.35+1.30s
+165/340 P43_clean ns200_clean True '麻煩你開啟燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.29+1.27s
+166/340 P43_near_sound ns200_near_sound True '麻煩你起來燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.30+1.26s
+167/340 P44_near_sound ns200_near_sound True '現在幫我打開燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.28+1.25s
+168/340 P44_clean ns200_clean True '現在幫我開啟燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.31+1.27s
+169/340 P45_clean ns200_clean True '請把燈開起' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.29+1.28s
+170/340 P45_near_sound ns200_near_sound True '請把燈燈開起' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.39+1.24s
+171/340 P46_near_sound ns200_near_sound True '幫我關閉警燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.37+1.29s
+172/340 P46_clean ns200_clean True '幫我關閉燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.30+1.25s
+173/340 P47_clean ns200_clean True '請幫我關閉燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.35+1.28s
+174/340 P47_near_sound ns200_near_sound True '請幫我關閉燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.30+1.32s
+175/340 P48_near_sound ns200_near_sound True '麻煩你關閉燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.27s
+176/340 P48_clean ns200_clean True '麻煩你關閉燈燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.27s
+177/340 P49_clean ns200_clean True '現在幫我關閉燈籠' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.30s
+178/340 P49_near_sound ns200_near_sound True '現在幫我關閉警燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.35+1.27s
+179/340 P50_near_sound ns200_near_sound True '請把鏡燈關閉' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.31+1.28s
+180/340 P50_clean ns200_clean True '請把鏡燈關閉' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': False}}] control 1.37+1.28s
+181/340 P51_clean ns200_clean True '幫我打開圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.34+1.27s
+182/340 P51_near_sound ns200_near_sound False '幫我打開燈' [{'skill': 'vehicle.light.low_beam.set', 'arguments': {'enabled': True}}] control 1.28+1.31s
+183/340 P52_near_sound ns200_near_sound True '請幫我開啟圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.37+1.32s
+184/340 P52_clean ns200_clean True '請幫我開啟遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.36+1.27s
+185/340 P53_clean ns200_clean True '麻煩你開起遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.39+1.30s
+186/340 P53_near_sound ns200_near_sound True '麻煩你開啟元東' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.33+1.31s
+187/340 P54_near_sound ns200_near_sound True '現在幫我開啟圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.35+1.23s
+188/340 P54_clean ns200_clean True '現在幫我開起遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.39+1.32s
+189/340 P55_clean ns200_clean True '請把遠燈開啟' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.34+1.29s
+190/340 P55_near_sound ns200_near_sound True '請把圓燈開啟' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': True}}] control 1.34+1.26s
+191/340 P56_near_sound ns200_near_sound True '幫我關閉圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.29+1.28s
+192/340 P56_clean ns200_clean True '幫我關閉圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.30+1.26s
+193/340 P57_clean ns200_clean True '請幫我關閉遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.28s
+194/340 P57_near_sound ns200_near_sound True '請幫我關閉圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.33+1.30s
+195/340 P58_near_sound ns200_near_sound True '麻煩你關閉圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.37+1.29s
+196/340 P58_clean ns200_clean True '麻煩你關閉遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.31s
+197/340 P59_clean ns200_clean True '現在幫我關閉遠燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.34+1.31s
+198/340 P59_near_sound ns200_near_sound True '現在幫我關閉圓燈' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.39+1.29s
+199/340 P60_near_sound ns200_near_sound True '請把元燈關閉' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.38+1.27s
+200/340 P60_clean ns200_clean True '新八遠燈關閉' [{'skill': 'vehicle.light.high_beam.set', 'arguments': {'enabled': False}}] control 1.39+1.32s
+201/340 P61_clean ns200_clean True '幫我調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.31+1.24s
+202/340 P61_near_sound ns200_near_sound True '幫我調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.29+1.23s
+203/340 P62_near_sound ns200_near_sound True '請幫我調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.34+1.21s
+204/340 P62_clean ns200_clean True '請幫我調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.33+1.24s
+205/340 P63_clean ns200_clean True '麻煩你調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.35+1.23s
+206/340 P63_near_sound ns200_near_sound True '麻煩你調高音了' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.35+1.22s
+207/340 P64_near_sound ns200_near_sound False '現在幫我調高陰陽' [{'skill': 'climate.ac.set', 'arguments': {'action': 'increase'}}] control 1.36+1.37s
+208/340 P64_clean ns200_clean True '現在幫我調高音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.35+1.26s
+209/340 P65_clean ns200_clean True '請把音量調高' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.36+1.25s
+210/340 P65_near_sound ns200_near_sound True '請把銀兩條高' [{'skill': 'audio.volume.set', 'arguments': {'action': 'increase'}}] control 1.40+1.26s
+211/340 P66_near_sound ns200_near_sound True '幫我調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.30s
+212/340 P66_clean ns200_clean True '幫我調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.29+1.28s
+213/340 P67_clean ns200_clean False '請幫我調低水量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.37+1.31s
+214/340 P67_near_sound ns200_near_sound True '請幫我調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.32s
+215/340 P68_near_sound ns200_near_sound True '麻煩你調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.34+1.30s
+216/340 P68_clean ns200_clean True '麻煩你調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.33+1.25s
+217/340 P69_clean ns200_clean True '現在幫我調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.36+1.24s
+218/340 P69_near_sound ns200_near_sound True '現在幫我調低音量' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.25s
+219/340 P70_near_sound ns200_near_sound True '請把音量調低' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.31+1.28s
+220/340 P70_clean ns200_clean True '請把音量調低' [{'skill': 'audio.volume.set', 'arguments': {'action': 'decrease'}}] control 1.31+1.27s
+221/340 P71_clean ns200_clean True '幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.29+1.26s
+222/340 P71_near_sound ns200_near_sound True '幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.33+1.28s
+223/340 P72_near_sound ns200_near_sound True '請幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.35+1.30s
+224/340 P72_clean ns200_clean True '請幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.33+1.29s
+225/340 P73_clean ns200_clean True '麻煩你開啟鏡音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.33+1.29s
+226/340 P73_near_sound ns200_near_sound True '麻煩你開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.31+1.25s
+227/340 P74_near_sound ns200_near_sound True '現在幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.32+1.26s
+228/340 P74_clean ns200_clean True '現在幫我開啟靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.39+1.31s
+229/340 P75_clean ns200_clean True '請把靜音開啟' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.29+1.29s
+230/340 P75_near_sound ns200_near_sound True '請把靜音開啟' [{'skill': 'audio.volume.set', 'arguments': {'action': 'mute'}}] control 1.28+1.25s
+231/340 P76_near_sound ns200_near_sound False '幫我取肖靜瑩' [{'skill': 'navigation.start', 'arguments': {'destination': 'jingying_hall'}}] control 1.38+1.67s
+232/340 P76_clean ns200_clean True '幫我取消靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.28+1.29s
+233/340 P77_clean ns200_clean False '請幫我取肖靜瑩' [{'skill': 'navigation.start', 'arguments': {'destination': 'jingying_hall'}}] control 1.41+1.70s
+234/340 P77_near_sound ns200_near_sound True '請幫我取消靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.32+1.36s
+235/340 P78_near_sound ns200_near_sound True '麻煩你取消靜音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.27+1.30s
+236/340 P78_clean ns200_clean True '麻煩你取消敬語' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.33+1.28s
+237/340 P79_clean ns200_clean False '現在幫我取肖靜英' [{'skill': 'navigation.start', 'arguments': {'destination': 'jingying_hall'}}] control 1.35+1.59s
+238/340 P79_near_sound ns200_near_sound True '現在幫我取消敬音' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.43+1.33s
+239/340 P80_near_sound ns200_near_sound True '請把靜音取消' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.31+1.29s
+240/340 P80_clean ns200_clean True '請把音誦取消' [{'skill': 'audio.volume.set', 'arguments': {'action': 'unmute'}}] control 1.31+1.32s
+241/340 P81_clean ns200_clean True '幫我打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.24+1.31s
+242/340 P81_near_sound ns200_near_sound True '幫我打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.25+1.23s
+243/340 P82_near_sound ns200_near_sound True '請幫我打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.26+1.26s
+244/340 P82_clean ns200_clean True '請幫我打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.39+1.28s
+245/340 P83_clean ns200_clean True '麻煩你打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.30+1.26s
+246/340 P83_near_sound ns200_near_sound True '麻煩你打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.30+1.32s
+247/340 P84_near_sound ns200_near_sound True '現在幫我打開冷機' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.35+1.28s
+248/340 P84_clean ns200_clean True '現在幫我打開冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.29+1.24s
+249/340 P85_clean ns200_clean True '請把冷氣打開' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.35+1.30s
+250/340 P85_near_sound ns200_near_sound True '請把冷機打開' [{'skill': 'climate.ac.set', 'arguments': {'action': 'on'}}] control 1.29+1.26s
+251/340 P86_near_sound ns200_near_sound True '幫我關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.28+1.26s
+252/340 P86_clean ns200_clean True '幫我關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.25+1.29s
+253/340 P87_clean ns200_clean True '請幫我關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.29+1.31s
+254/340 P87_near_sound ns200_near_sound True '請幫我關掉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.30+1.28s
+255/340 P88_near_sound ns200_near_sound True '麻煩你關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.32+1.31s
+256/340 P88_clean ns200_clean True '麻煩你關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.31+1.28s
+257/340 P89_clean ns200_clean True '現在幫我關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.31+1.28s
+258/340 P89_near_sound ns200_near_sound True '現在幫我關閉冷氣' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.30+1.25s
+259/340 P90_near_sound ns200_near_sound True '請把冷機關蒂' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.36+1.28s
+260/340 P90_clean ns200_clean True '請把冷氣關閉' [{'skill': 'climate.ac.set', 'arguments': {'action': 'off'}}] control 1.28+1.24s
+261/340 P91_clean ns200_clean True '幫我調高風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.32+1.29s
+262/340 P91_near_sound ns200_near_sound True '幫我調高份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.32+1.32s
+263/340 P92_near_sound ns200_near_sound True '請幫我調高份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.34+1.32s
+264/340 P92_clean ns200_clean True '請幫我調高風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.33+1.30s
+265/340 P93_clean ns200_clean True '麻煩你調高風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.36+1.31s
+266/340 P93_near_sound ns200_near_sound True '麻煩你調高份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.32+1.30s
+267/340 P94_near_sound ns200_near_sound True '現在幫我調高份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.32+1.33s
+268/340 P94_clean ns200_clean True '現在幫我調高風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.34+1.29s
+269/340 P95_clean ns200_clean True '請把風量調高' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.36+1.27s
+270/340 P95_near_sound ns200_near_sound True '請把份量調高' [{'skill': 'climate.fan.set', 'arguments': {'action': 'increase'}}] control 1.28+1.31s
+271/340 P96_near_sound ns200_near_sound True '幫我調低份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.24+1.35s
+272/340 P96_clean ns200_clean True '幫我調低風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.37s
+273/340 P97_clean ns200_clean True '請幫我調低風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.38+1.36s
+274/340 P97_near_sound ns200_near_sound True '請幫我調低份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.30+1.36s
+275/340 P98_near_sound ns200_near_sound True '麻煩你調低份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.35+1.33s
+276/340 P98_clean ns200_clean True '麻煩你調低風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.36s
+277/340 P99_clean ns200_clean True '現在幫我調低風量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.34+1.40s
+278/340 P99_near_sound ns200_near_sound True '現在幫我調低份量' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.34+1.34s
+279/340 P100_near_sound ns200_near_sound True '請把份量調低' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.32+1.36s
+280/340 P100_clean ns200_clean True '請把風量調低' [{'skill': 'climate.fan.set', 'arguments': {'action': 'decrease'}}] control 1.35+1.39s
+281/340 R01 extra60_repair True '散熱風扇都不會轉來怎麼檢查' [] repair 1.46+1.26s
+282/340 R02 extra60_repair False '冷雪風上好像壞掉了' [] repair 1.41+1.28s
+283/340 R03 extra60_repair True 'The radiator fan stops spinnin' [] repair 1.60+1.24s
+284/340 R04 extra60_repair True '動力控制系統的電動水壺不會動' [] repair 1.49+1.32s
+285/340 R05 extra60_repair True '東力控制水幫浦沒作用怎麼查' [] repair 1.55+1.33s
+286/340 R06 extra60_repair True '電池那邊的電動水泵不會轉' [] repair 1.51+1.44s
+287/340 R07 extra60_repair True '理電池水波沒有反義詞怎麼修' [] repair 1.52+1.36s
+288/340 R08 extra60_repair False '奧夫克溫度較高怎麼辦？' [] repair 1.41+1.16s
+289/340 R09 extra60_repair True '充電的時候車在充電機很燙' [] repair 1.45+1.21s
+290/340 R10 extra60_repair True 'The OBC temperature is too hig' [] repair 1.40+1.23s
+291/340 R11 extra60_repair True 'd 電壓轉換器溫度太高要怎麼查' [] repair 1.62+1.28s
+292/340 R12 extra60_repair False '雞雞西過熱警告' [] repair 1.36+1.32s
+293/340 R13 extra60_repair False '母體溫度較高' [] repair 1.28+1.31s
+294/340 R14 extra60_repair True 'MCU temperature warning, what' [] repair 1.61+1.25s
+295/340 R15 extra60_repair True '區動馬達溫度太高怎麼處理' [] repair 1.43+1.31s
+296/340 R16 extra60_repair True '瓦達很燙出現過熱警示' [] repair 1.42+1.28s
+297/340 R17 extra60_repair True '機車組過熱藥檢查那裡' [] repair 1.39+1.18s
+298/340 R18 extra60_repair True 'Battery temperature is too hig' [] repair 1.38+1.23s
+299/340 R19 extra60_repair False '單車踩下去沒什麼作用' [] other 1.32+0.95s
+300/340 R20 extra60_repair False '單車控制一場怎麼查修' [] repair 1.34+1.12s
+301/340 R21 extra60_repair False 'The brakes are not responding' [] repair 1.35+1.11s
+302/340 R22 extra60_repair False '打敗晉道車黨' [] other 1.34+1.05s
+303/340 R23 extra60_repair True '派檔敢推倒第一檔沒反應' [] repair 1.50+1.07s
+304/340 R24 extra60_repair False "I can't shift into drive" [] repair 1.42+1.05s
+305/340 R25 extra60_repair False '高橋一輝' [] other 1.32+0.98s
+306/340 R26 extra60_repair True '除線火電流錦高料怎麼檢查' [] repair 1.53+1.15s
+307/340 R27 extra60_repair True '驅動馬達異常怎麼檢查' [] repair 1.39+1.10s
+308/340 R28 extra60_repair True '車子採油門都不會走' [] repair 1.38+1.10s
+309/340 R29 extra60_repair False 'A car has no power when I pres' [] repair 1.54+1.12s
+310/340 R30 extra60_repair True '冷雪風扇故障' [] repair 1.31+1.26s
+311/340 R31 extra60_repair False '沙車一層' [{'skill': 'navigation.start', 'arguments': {'destination': 'parking'}}] control 1.23+1.41s
+312/340 R32 extra60_repair True '區動馬達過熱區動馬達過熱' [] repair 1.63+1.33s
+313/340 R33 extra60_repair True '電池組溫度過高要怎麼查' [] repair 1.50+1.18s
+314/340 R34 extra60_repair False '與刷馬達故障相比，與刷馬達故障相比，' [] repair 1.63+1.09s
+315/340 R35 extra60_repair False '泰雅原住民登雅迪質量' [] other 1.45+1.11s
+316/340 R36 extra60_repair True '車門所顧帳票怎麼檢查' [] repair 1.42+1.16s
+317/340 O01 extra60_other True '今天天氣怎麼樣？' [] other 1.29+0.97s
+318/340 O02 extra60_other True '叫了個笑話給我聽' [] other 1.39+1.10s
+319/340 O03 extra60_other True '你好請介紹一下你自己' [] other 1.33+1.00s
+320/340 O04 extra60_other True '我昨天把天窗打開了' [] other 1.39+1.06s
+321/340 O05 extra60_other True '不要打開車窗' [] other 1.28+0.94s
+322/340 O06 extra60_other True '如果我打開遠燈會怎麼樣' [] other 1.37+1.07s
+323/340 O07 extra60_other True '這台車可以控制做一家餐廳' [] other 1.48+1.17s
+324/340 O08 extra60_other True '這個系統支援調整冷氣嗎' [] other 1.37+1.04s
+325/340 O09 extra60_other True '台灣最高的山是哪一座' [] other 1.32+0.99s
+326/340 O10 extra60_other True '保我想一個晚餐吃什麼' [] other 1.38+1.06s
+327/340 O11 extra60_other True '他說要把車燈關掉' [] other 1.36+1.06s
+328/340 O12 extra60_other True '電動車跟油車哪個比較省錢' [] other 1.49+1.13s
+329/340 O13 extra60_other True '剛剛的冷氣是誰開的' [] other 1.36+1.05s
+330/340 O14 extra60_other True '一個很短的故事' [] other 1.24+0.92s
+331/340 O15 extra60_other True '謝謝你' [] other 1.22+0.84s
+332/340 O16 extra60_other True "What's the capital of France?" [] other 1.46+1.11s
+333/340 O17 extra60_other True 'Tell me a joke' [] other 1.33+0.95s
+334/340 O18 extra60_other True "I didn't turn on the air condi" [] other 1.48+1.10s
+335/340 O19 extra60_other True 'Does this car support seat hea' [] other 1.40+1.07s
+336/340 O20 extra60_other True 'My friend opened the sunroof l' [] other 1.51+1.13s
+337/340 O21 extra60_other True 'How are you today?' [] other 1.31+1.02s
+338/340 O22 extra60_other True 'What would happen if I turned' [] other 1.61+1.03s
+339/340 O23 extra60_other True "Please don't open the window" [] other 1.39+1.05s
+340/340 O24 extra60_other True 'Explain how an electric motor' [] other 1.49+1.05s
+{"which": "finetune/adapters/qwen35_2b_intent_lora_v2_f16.gguf", "sets": {"tts80_supported": {"n": 60, "ok": 56}, "tts80_negation": {"n": 10, "ok": 10}, "tts80_unsupported": {"n": 10, "ok": 5}, "ns200_clean": {"n": 100, "ok": 94}, "ns200_near_sound": {"n": 100, "ok": 96}, "extra60_repair": {"n": 36, "ok": 22}, "extra60_other": {"n": 24, "ok": 24}}, "total_ok": 307, "n": 340, "mean_wtl_seconds": 1.379, "mean_classify_seconds": 1.275, "errors": []}

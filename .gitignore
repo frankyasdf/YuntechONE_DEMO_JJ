@@ -1,0 +1,43 @@
+# --- Models / large weights (not backed up to GitHub) ---
+Whisper_Models/
+TTS_Models/
+G2PWModel/
+WTL_model/
+WTL_embedding_model/
+WTE_model/
+BERT_Models/
+models/
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+*.engine
+*.far
+*.tar
+*.zip
+
+# --- Environments / caches ---
+.venv*/
+__pycache__/
+*.pyc
+
+# --- Personal / runtime / local tool config ---
+.claude/
+.codex/
+.agents/
+.mcp.json
+runtime_command_state.json
+UI_config.txt
+tmp_file
+
+# --- Audio recordings & copyrighted media ---
+audio/
+audio_db/
+歌單/
+*.wav
+*.mp3
+
+# --- Driver-monitoring test videos (may show real people) ---
+IMS_YOLOV5AGX/build/video/

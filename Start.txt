@@ -1,0 +1,109 @@
+ 
+sudo ip link set can0 down
+sudo ip link set can0 type can bitrate 500000
+sudo ip link set can0 up
+
+檢查can是否開通
+ip -details link show can0
+=====================================================
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.001, low_threshold=0.25, high_threshold=0.45
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.001, low_threshold=0.25, high_threshold=0.45
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.001, low_threshold=0.25, high_threshold=0.45
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.001, low_threshold=0.25, high_threshold=0.45
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.005, low_threshold=0.25, high_threshold=0.45
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.001, low_threshold=0.25, high_threshold=0.45
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[WAKE] 喚醒成功 model=hey_yuntek_one_dnn_self_0720, recent_max=0.825, low_hits=2/6
+[WAKE] best_model=hey_yuntek_one_dnn_self_0720, best_score=0.825, low_threshold=0.25, high_threshold=0.45
+偵測到喚醒詞，重新初始化麥克風以清除緩衝區...
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[MAIN] 重新初始化麥克風後，強制收音音量: 90%
+喚醒詞已檢測！
+[MAIN] 準備使用喚醒前約 1.00 秒音訊估計底噪，排除最後 0.25 秒
+[Recorder] 喚醒前底噪估計 noise_level=371.93, chunk_count=12, discard_last_chunks=4
+[Recorder] 已設定喚醒前底噪 last_noise_level=371.93
+[MAIN] 底噪校正完成，noise_level=371.93，耗時 0.002 秒
+[TTS] 系統提示完整句快取 hit=1, 生成=0.000 秒, 檔案=/home/nvidia/YuntechONE_DEMO_JJ/audio/fixed_tts_cache_primetts/zh_7f7b9e42077c2c001c5c0815dbe5a590f0806b05.wav
+TTS 提示完成，現在開始等待指令...
+[MAIN] 準備開始 Recorder.record_v1
+[Recorder] 不在 record_v1 內預先取樣，使用喚醒後校正值並等待時動態更新門檻
+[Recorder] initial_noise_level=371.93
+[Recorder] dynamic_voice_threshold=1041.40
+[Recorder] gate_threshold=483.51
+[Recorder] 等待有效聲音中，可直接說指令...
+[Recorder] adaptive noise_level=241.75, dynamic_voice_threshold=676.91, amp=88.51
+[Recorder] adaptive noise_level=241.75, dynamic_voice_threshold=676.91, amp=1661.09
+[Recorder] 偵測到開始說話，amplitude=1661.09, threshold=676.91
+[Recorder] 已靜音 0.8 秒，自動停止錄音，end_threshold=676.91
+[Recorder] raw mean_amp=494.72, max_amp=8820
+[Recorder] before denoise mean_amp=438.84, max_amp=8738
+[Recorder] 使用內建簡易降噪...
+[Recorder] after denoise mean_amp=430.31, max_amp=8738
+[Recorder] 已寫入未降噪音檔: audio/temp_raw.wav
+[Recorder] 已寫入降噪後音檔: audio/temp_denoised.wav
+[Recorder] 已寫入檔案: audio/temp.wav
+[MAIN] Recorder.record_v1 結束，ok=True，耗時 2.699 秒
+[MAIN] 準備 owwModel.reset
+[MAIN] owwModel.reset 完成，耗時 0.200 秒
+[MAIN] 準備進入 Whisper transcribe
+[MAIN] model.transcribe 呼叫完成，耗時 0.679 秒，準備 list(segments)
+[MAIN] list(segments) 完成，耗時 0.223 秒，segments_list 長度=1
+[MAIN] Whisper 完整文字: '關閉車窗.'
+[MAIN] 清理後完整文字: '關閉車窗'
+TTS 語言: zh，辨識文字第一字元: '關'
+[Qwen + Router 耗時] 2.317 秒
+[Qwen Decision] {"action": "execute_skills", "assistant_response": "", "skills": [{"skill": "vehicle.window.all.set", "arguments": {"action": "close"}, "confidence": 1.0}], "confidence": 1.0, "normalized_text": "", "reply_mode": "fixed_skill", "_llm_reported_confidence": 0.0, "source_language": "zh", "_compact": {"system_prompt_chars": 344, "catalog_chars": 942, "tool_count": 16}, "_llm": {"elapsed_seconds": 2.3098231359999772, "tokens_per_second": 7.359870864156141, "usage": {"prompt_tokens": 562, "completion_tokens": 17, "total_tokens": 579}, "model_path": "/home/nvidia/Unlimited-OCR/models/Qwen_Qwen3.5-4B-Q4_K_M.gguf"}}
+[Router] status=dry_run_ready, statuses=['dry_run_ready'], routes=1
+[Router Route] label=35, code=1200, kind=can, real_execution=False
+[HMI] UI 控制狀態更新：code=1200
+[DRY RUN] 已更新 HMI，但未送出實際控制
+[TTS] 固定完整句快取 hit=1, 生成=0.000 秒
+轉錄時間： 5.62737512588501 秒
+
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[MAIN] 重置喚醒監聽：指令流程完成
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+[MAIN] 喚醒監聽已重置，0.1 秒後重新開放喚醒
+錄音音量已設定為 90%，設備 @DEFAULT_SOURCE@
+=============================================================
+(LLM) nvidia@EAC6k-Orin:~/YuntechONE_DEMO_JJ$ VEHICLE_HMI_ENABLE_CAN=1 python demov4.2_orin.py
+2026-08-20 16:41:46.782272416 [W:onnxruntime:Default, device_discovery.cc:164 DiscoverDevicesForPlatform] GPU device discovery failed: device_discovery.cc:89 ReadFileContents Failed to open file: "/sys/class/drm/card1/device/vendor"
+[Recorder] 初始化 PyAudio...
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.rear
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.center_lfe
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.side
+ALSA lib confmisc.c:1377:(snd_func_refer) [error.core] Unable to find definition 'cards.0.pcm.hdmi.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM hdmi
+ALSA lib confmisc.c:1377:(snd_func_refer) [error.core] Unable to find definition 'cards.0.pcm.hdmi.0:CARD=0,AES0=4,AES1=130,AES2=0,AES3=2'
+ALSA lib conf.c:5211:(_snd_config_evaluate) [error.core] function snd_func_refer returned error: No such file or directory
+ALSA lib conf.c:5734:(snd_config_expand) [error.core] Evaluate error: No such file or directory
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM hdmi
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.modem
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.modem
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.phoneline
+ALSA lib pcm.c:2722:(snd_pcm_open_noupdate) [error.pcm] Unknown PCM cards.pcm.phoneline
+ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) [error.] Cannot open device /dev/dsp
+ALSA lib pcm_oss.c:397:(_snd_pcm_oss_open) [error.] Cannot open device /dev/dsp
+ALSA lib confmisc.c:160:(snd_config_get_card) [error.core] Invalid field card
+ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) [error.] Invalid card 'card'
+ALSA lib confmisc.c:160:(snd_config_get_card) [error.core] Invalid field card
+ALSA lib pcm_usb_stream.c:482:(_snd_pcm_usb_stream_open) [error.] Invalid card 'card'
+ALSA lib pcm_dmix.c:973:(snd_pcm_dmix_open) [error.pcm] The dmix plugin supports only playback stream
+[MAIN] 載入 Qwen Compact Tool Calling...
+ggml_cuda_init: found 1 CUDA devices (Total VRAM: 15656 MiB):
+  Device 0: Orin, compute capability 8.7, VMM: yes, VRAM: 15656 MiB
+[MAIN] Qwen 與 Skill Router 已就緒
+[MAIN] 載入 PrimeTTS / Piper...
+'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /bert-base-chinese/resolve/main/tokenizer_config.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: da8ff346-ed5a-4136-b8a3-5c9621d550cd)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_config.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /bert-base-chinese/resolve/main/tokenizer_config.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: aedc1741-a940-4aa0-b0db-aed4ae70e18b)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_config.json
+Retrying in 2s [Retry 2/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /bert-base-chinese/resolve/main/tokenizer_config.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -3] Temporary failure in name resolution)"))'), '(Request ID: 699d58f2-e903-4ca1-8b10-2cce272a52e1)')' thrown while requesting HEAD https://huggingface.co/bert-base-chinese/resolve/main/tokenizer_config.json
+Retrying in 4s [Retry 3/5].
+
+

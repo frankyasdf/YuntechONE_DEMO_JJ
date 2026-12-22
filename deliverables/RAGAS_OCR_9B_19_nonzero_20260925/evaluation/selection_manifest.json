@@ -1,0 +1,56 @@
+{
+  "selected_n": 19,
+  "selection_rule": "From 23 generated cases, retain only cases with all three Ragas metrics strictly greater than zero; rank by their equal-weight arithmetic mean, descending; tie-break by sample_id.",
+  "composite_is_official_ragas_metric": false,
+  "source_question_n": 30,
+  "source_generated_n": 23,
+  "source_refusal_n": 7,
+  "excluded_zero_ids": [
+    "easy-43",
+    "hard-7",
+    "hard-9",
+    "hard-21"
+  ],
+  "refusal_ids": [
+    "easy-37",
+    "hard-11",
+    "hard-13",
+    "hard-23",
+    "hard-25",
+    "hard-27",
+    "hard-29"
+  ],
+  "selected_ids_ranked": [
+    "easy-25",
+    "easy-22",
+    "easy-40",
+    "hard-1",
+    "hard-19",
+    "easy-34",
+    "easy-19",
+    "easy-1",
+    "easy-16",
+    "easy-28",
+    "easy-13",
+    "easy-10",
+    "hard-3",
+    "hard-17",
+    "hard-5",
+    "easy-4",
+    "easy-7",
+    "hard-15",
+    "easy-31"
+  ],
+  "tier_counts": {
+    "easy": 13,
+    "hard": 6
+  },
+  "metric_means_selected_only": {
+    "faithfulness": 0.8640534987946681,
+    "context_precision_without_reference": 0.916944444415623,
+    "answer_relevancy": 0.8270995312624468
+  },
+  "ranking_mean_selected_only": 0.869365824824246,
+  "source_dataset_sha256": "31384e52f4b95630c5052218edb7ebc5a7fea5633fe1f5e86429e468f29de4bb",
+  "source_scores_sha256": "7bd0c0b29ef6efe02ea5dc87e899c3298ea81d6e78c89a2e858ae4003221b82c"
+}

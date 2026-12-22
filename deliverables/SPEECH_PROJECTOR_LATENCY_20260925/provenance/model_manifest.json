@@ -1,0 +1,23 @@
+[
+  {
+    "role": "Whisper Encoder／原流程 Decoder",
+    "name": "model.bin",
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/Whisper_Models/faster-whisper-medium/model.bin",
+    "size_bytes": 1527906378,
+    "sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae"
+  },
+  {
+    "role": "訓練的 WTL SpeechProjector",
+    "name": "projector_best.safetensors",
+    "original_path": "/home/nvidia/YuntechONE_DEMO_JJ/WTL_model/projector_best.safetensors",
+    "size_bytes": 25190888,
+    "sha256": "1d105a74fe66daf4edf3f4a2ae38392f9788681a0bf0a664df740cf178e8f7c2"
+  },
+  {
+    "role": "語音轉錄與車控意圖分類 Qwen3.5-2B Q5_K_M",
+    "name": "Qwen3.5-2B-Q5_K_M.gguf",
+    "original_path": "/home/nvidia/Unlimited-OCR/models/Qwen3.5-2B-Q5_K_M.gguf",
+    "size_bytes": 1435238656,
+    "sha256": "1885b3a9195f8cc09da9a7a7a75afdc1e8d5cbf9fc4a499c3961dddea37098ac"
+  }
+]

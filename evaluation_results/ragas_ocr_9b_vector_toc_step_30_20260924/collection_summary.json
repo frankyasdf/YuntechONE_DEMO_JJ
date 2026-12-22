@@ -1,0 +1,9 @@
+{
+  "n": 30,
+  "kinds": {
+    "generated": 23,
+    "refusal": 7
+  },
+  "dataset_sha256": "31384e52f4b95630c5052218edb7ebc5a7fea5633fe1f5e86429e468f29de4bb",
+  "classification_corrections": 0
+}
